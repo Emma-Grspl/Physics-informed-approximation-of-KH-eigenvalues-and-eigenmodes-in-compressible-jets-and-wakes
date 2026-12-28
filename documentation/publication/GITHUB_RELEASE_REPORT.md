@@ -4,7 +4,7 @@
 
 ## Published release
 
-- Remote branch: `main`; final commit: `6d998d7269fc6c4a67ddcad3547047a0d2b84d5e`. The remote HEAD matches the local HEAD.
+- Remote branch: `main`; the dossier commit is `6d998d7269fc6c4a67ddcad3547047a0d2b84d5e`, followed by the publication-report commit. The remote HEAD was checked after the report push and matches the local HEAD.
 - The existing remote commit `a01fa7586c0694fa89d2a46c4b4f2032a979a935` was preserved; no force-push, history deletion, or hard reset was used.
 - Git tree: 37,178 published paths. Git LFS: 8,799 tracked paths and 8,435 uploaded objects (about 4.0 GB); `git lfs fsck` reports `OK`.
 - Local dossier footprint before Git metadata: about 5.7 GB (6.32 GB logical bytes; 6.10 GB allocated in the sealed release audit).
