@@ -1,0 +1,21 @@
+{
+  "campaign": "A42_OFFGRID_V1",
+  "date": "2026-10-15",
+  "seed_subsonic": 20261015,
+  "seed_supersonic": 20261016,
+  "method": "Scrambled Sobol 32 low Mach + 32 high Mach, 16 predeclared diagnostic stress points",
+  "n_primary_subsonic": 32,
+  "n_primary_supersonic": 32,
+  "n_stress": 16,
+  "sample_sha256": "2cf10a2aa263c6e39d3a0a8def5ce0f311bd2a70a75ed4c1b9ef92766de0a17b",
+  "checkpoint_sha256": "d96c4de8f13bbe527963b363ad91d091bf5eef4de700c73b56e15918b2e3adaa",
+  "selection": "fixed before new classical labels and model evaluation; primary and stress reported separately",
+  "no_training": true,
+  "evaluation_rules": {
+    "spectral_mean_primary_lt": 0.02,
+    "spectral_max_primary_lt": 0.05,
+    "modal_max_primary_lt": 0.07,
+    "ci_negative_primary": 0,
+    "all_80_reference_converged": true
+  }
+}

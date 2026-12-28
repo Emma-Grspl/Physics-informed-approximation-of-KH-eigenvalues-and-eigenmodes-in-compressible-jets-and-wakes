@@ -1,0 +1,18 @@
+section,subsection,claim,value,source,figure,table,scientific_reservation
+Introduction,scientific question,Bickley jet/wake surrogate problem,Bickley profiles and protocol,F01,T01,Keep jet/wake and KH problems separate
+Physical problem,base flows,U_J=sech^2(y); U_W=1-sech^2(y),documentation/scientific_protocol/SCIENTIFIC_CHRONOLOGY.md,F01,,No imported KH equation
+Physical problem,spectral variables,c=c_r+i c_i; omega_i=alpha c_i,documentation/scientific_protocol/SCIENTIFIC_CHRONOLOGY.md,F01,,Do not conflate c_i and omega_i
+Reference protocol,historical bank,"4,000 unique C52/C54 coordinates; 6,000 logical observations/model",documentation/final_postprocessing/C54_DENOMINATOR_FREEZE.csv D01-D03,S08,T02,"Historical development, not P2"
+Reference protocol,P2 bank,"2,000 certified coordinates; 1,000 per branch",P2 classical FINAL; F04 provenance,F02,T02,Independent labels at inference; domain development-informed
+Models,budgets,A27=27; B46=46; B50=50 unique anchors,assets_article/generated/Tables/T01_MODEL_REGISTRY.md,F03,T01,Same complete coordinates for spectral/modal supervision
+Models,seeds,A27 12345/23456/34567; B46/B50 12345/34567/54321,T01_MODEL_REGISTRY.md,F04,T01,No best-seed selection
+Direct P2,rates and errors,"Nine rows, n=1,000 each; exact rates/medians/p95",P2 FINAL/SUMMARY.csv,F04,T02,Frozen P2 support only
+Modal P2,population stats,"n=3,000 model/seed observations per model; pressure/derivative errors and overlaps",assets_article/generated/F05/F05_MODAL_STATS.csv,F05,T02,FD4 prediction vs stored ODE q reference
+Shooting P2,method rates,"Exact method/model/seed rates, n=1,000 logical attempts/row",assets_article/generated/F06/F06_METHOD_RATES.csv,F06,T02,Random banks shared per branch
+P9,matched ablation,"Nine pairs, n=1,000 per arm; full paired metrics",assets_article/generated/F07/F07_PAIRED_METRICS.csv,F07,T04,"Scratch arms, not canonical models"
+P3,direct timing,Median spectral-only 0.000782357 s; native FD4 0.0114255885 s; native AD 0.022390157 s; common AD 0.007749015 s; n=9,assets_article/generated/F08/F08_TIMING_SUMMARY.csv,F08,T03,Matched CPU contracts only
+P3,replay exception,11805 strict failure; certified deltas and leave-one-out policy,documentation/final_postprocessing/P3_REPLAY_VARIATION_REPORT.md,S07,T04,Failure remains disclosed
+P10,interface rows,"1,248 grid; 1,234 supported; 618 supported seam rows",BRANCH_B_DEVELOPMENT_PROVENANCE.md; P10 FINAL,S05,T04,No global continuity certificate
+P11,cost status,Three complete B50 stage chains; anchor/full construction costs not established,assets_article/generated/Tables/T03_COST_EVIDENCE.md,S08,T03,No end-to-end speed-up
+Exclusions,P7/P8,INSUFFICIENT_EVIDENCE; no scientific conclusion,documentation/audit_scientifique/CAMPAIGN_STATUS.csv,,T04,Remain excluded
+P4-P6,post-processing diagnostics,"9,000 direct rows; 601 direct gate failures; 27,000 logical shooting attempts; 11,645 shooting failures",results/robustness/PARTIII_P4_P5_P6_POSTPROCESS_RUN_V1_20261222/FINAL/P5_FAILURE_COUNTS.csv; SCIENTIFIC_CHRONOLOGY.md,S04,T04,Post-processing only; derivative contracts remain separate

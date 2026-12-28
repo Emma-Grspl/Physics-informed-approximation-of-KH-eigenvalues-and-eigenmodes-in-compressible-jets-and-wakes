@@ -1,0 +1,1 @@
+Read-only provisional plan. Do not delete files. Restore archival checkpoints to their original paths before replaying full training-history audits. Preflight verifies live files and canonical tar member hashes; runtime isolation test still required.

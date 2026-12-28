@@ -1,0 +1,8 @@
+# Part III P2 preparation V1
+Read-only coordinate audit. No training, inference, eigenvalue solver or checkpoint reads. No release modification. No extraction from STORE archives.
+
+MATRIX_PLAN.json is grounded in the actual P0 coordinate exports; source hashes refer to the sealed release. Atlas matrices are bound to physical Mach/alpha by strict_joint and atlas source; fixed physics uses sampled X rows; benchmark geometry is bound by C31/C47; PHYSICS/X and old are bound by N50 worker geometry_input. All 24 arrays are verified against actual NPZ bytes and the prior coordinate export.
+
+STORE scan is restricted to Part_III_ARCHIVES. Scans regular members with supported data extensions and leaves weights/logs untouched. Uses prior member indexes for the three previously inspected TARs; no full archive rehash. Other archive candidates are read and hashed as encountered. Explicit coordinate columns/arrays and known filename/array conventions are candidate geometry, not proof of actual historical use. All STORE geometry is unassigned for conservative exclusion across both branches; P0 coordinates should also be used as a conservative cross-branch union when reusing identical CSV bytes. Nested archives, unsupported formats, oversized candidates (>64 MiB), ambiguous keys, ID-only tables and parsing issues must be reviewed before coordinate freeze. No hidden filtering. `STORE_COLLECTION_COMPLETE_REVIEW_REQUIRED` is a collection status, not proof of complete independent holdout.
+
+Run prepare.py on a front-end where STORE is accessible, using NumPy. Do not execute simultaneous scans. `P2_PREP_REVIEW.zip` contains only coordinate candidates and provenance/diagnostics; no spectral or modal labels. Return this archive before freeze.

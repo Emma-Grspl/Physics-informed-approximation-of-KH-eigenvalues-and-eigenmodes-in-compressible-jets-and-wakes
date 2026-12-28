@@ -1,0 +1,5 @@
+# F01 provenance and proposed caption
+
+Sources: `code/campaigns/PARTIII_P1_V3_FULL_V1/runtime/code/src/base_flows/profiles.py`, P2 modes `results/classical_references/PARTIII_P2_CLASSICAL_FULL_RUN_V1_20261216/FINAL/MODES_A_1000.npz` and `MODES_B_1000.npz`, and `SPECTRUM_CERTIFIED.csv`. Deterministic T06 examples are the smallest certified P2 sample IDs (`10000` for A, `11200` for B), fixed mode index 0: branch A has M=0.0113179513 and alpha=0.4309339993; branch B has M=0.3610031423 and alpha=0.5697034328. Curves use the mathematical normalization \$\Re[p(y)]/\max|p|\$. Legends are placed outside the plotting regions.
+
+Proposed caption: *Bickley jet and wake profiles and deterministic classical pressure-mode examples. The selected P2 references are black solid curves for branch A (odd convention; M=0.0113179513, alpha=0.4309339993) and branch B (even convention; M=0.3610031423, alpha=0.5697034328); jet and wake profiles use distinct line styles. Parity labels state the branch convention and do not provide an independent validation; no reflected curves are shown.*

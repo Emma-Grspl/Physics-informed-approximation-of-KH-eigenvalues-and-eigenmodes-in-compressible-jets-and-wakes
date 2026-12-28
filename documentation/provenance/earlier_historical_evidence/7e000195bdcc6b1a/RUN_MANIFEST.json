@@ -1,0 +1,749 @@
+{
+  "adam_lr": 2e-06,
+  "allowed_step_fractions": [
+    1.0,
+    0.5,
+    0.25,
+    0.125,
+    0.0625,
+    0.03125
+  ],
+  "distillation_weight": 100.0,
+  "history": [
+    {
+      "decision": "CERTIFIED_REPLAY",
+      "dev_only": {
+        "c11_joint_positive": 160,
+        "c11_modal": 229,
+        "c11_negative_ci": 0,
+        "c11_spectral": 887,
+        "pde_mse_fixed": 1.7118521206373187e-05,
+        "robin_mse_fixed": 1.2113863483970336e-05
+      },
+      "step": 1,
+      "train_gate": {
+        "extra128_by_alpha": [
+          19,
+          24,
+          25,
+          21,
+          21
+        ],
+        "extra128_negative_ci": 0,
+        "extra128_pass": 110,
+        "modal_train34_pass": 34,
+        "pde_mse": 1.7118521206373187e-05,
+        "robin_mse": 1.2113863483970336e-05,
+        "teacher512_negative_ci": 0,
+        "teacher_change_max": 0.0,
+        "teacher_change_p95": 0.0,
+        "train34_pass": 26
+      }
+    },
+    {
+      "accepted_fraction": null,
+      "candidates": [
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": false
+          },
+          "extra128": 108,
+          "fraction": 1.0,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.5959831602444317e-05,
+          "robin_mse": 1.111235789768231e-05,
+          "teacher_p95": 0.001110794916677505,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": false
+          },
+          "extra128": 108,
+          "fraction": 0.5,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.653132453067548e-05,
+          "robin_mse": 1.1517681291701177e-05,
+          "teacher_p95": 0.0005553824654089391,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 108,
+          "fraction": 0.25,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.6822959631332673e-05,
+          "robin_mse": 1.1791421001029458e-05,
+          "teacher_p95": 0.0002776874705033985,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.125,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.697024957099101e-05,
+          "robin_mse": 1.1946494784765372e-05,
+          "teacher_p95": 0.0001388427929555042,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.0625,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.7044262671600218e-05,
+          "robin_mse": 1.2028635030261485e-05,
+          "teacher_p95": 6.942116068539839e-05,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.03125,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.7081361259058602e-05,
+          "robin_mse": 1.207086234081495e-05,
+          "teacher_p95": 3.471052136726191e-05,
+          "train34": 26
+        }
+      ],
+      "decision": "REJECT_ROLLBACK",
+      "dev_only": {
+        "c11_joint_positive": 160,
+        "c11_modal": 229,
+        "c11_negative_ci": 0,
+        "c11_spectral": 887,
+        "pde_mse_fixed": 1.7118521206373187e-05,
+        "robin_mse_fixed": 1.2113863483970336e-05
+      },
+      "preclip_grad_norm": 0.3615963868809578,
+      "projection": {
+        "encoder": {
+          "conflict": true,
+          "cosine": -0.6087439017130069
+        },
+        "spectral_head": {
+          "conflict": true,
+          "cosine": -0.8375979794483965
+        }
+      },
+      "step": 2,
+      "teacher_raw_mse_at_step_start": 0.0,
+      "train_gate": {
+        "extra128_by_alpha": [
+          19,
+          24,
+          25,
+          21,
+          21
+        ],
+        "extra128_negative_ci": 0,
+        "extra128_pass": 110,
+        "modal_train34_pass": 34,
+        "pde_mse": 1.7118521206373187e-05,
+        "robin_mse": 1.2113863483970336e-05,
+        "teacher512_negative_ci": 0,
+        "teacher_change_max": 0.0,
+        "teacher_change_p95": 0.0,
+        "train34_pass": 26
+      },
+      "train_negative_minibatch": 0
+    },
+    {
+      "accepted_fraction": null,
+      "candidates": [
+        {
+          "checks": {
+            "anchors_not_worse": false,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": false
+          },
+          "extra128": 108,
+          "fraction": 1.0,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.5936796893209513e-05,
+          "robin_mse": 1.1039996877790528e-05,
+          "teacher_p95": 0.0012986935759445176,
+          "train34": 25
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": false
+          },
+          "extra128": 108,
+          "fraction": 0.5,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.651905567269598e-05,
+          "robin_mse": 1.1454216653996334e-05,
+          "teacher_p95": 0.0006493460780185384,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 108,
+          "fraction": 0.25,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.681663791469748e-05,
+          "robin_mse": 1.1752566884973288e-05,
+          "teacher_p95": 0.0003246728428678992,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.125,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.6967041961489752e-05,
+          "robin_mse": 1.1925250859694678e-05,
+          "teacher_p95": 0.00016233637006623358,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.0625,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.704264718772664e-05,
+          "robin_mse": 1.2017554474382705e-05,
+          "teacher_p95": 8.116817189942723e-05,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.03125,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.7080550598415225e-05,
+          "robin_mse": 1.2065206880595477e-05,
+          "teacher_p95": 4.058408262973566e-05,
+          "train34": 26
+        }
+      ],
+      "decision": "REJECT_ROLLBACK",
+      "dev_only": {
+        "c11_joint_positive": 160,
+        "c11_modal": 229,
+        "c11_negative_ci": 0,
+        "c11_spectral": 887,
+        "pde_mse_fixed": 1.7118521206373187e-05,
+        "robin_mse_fixed": 1.2113863483970336e-05
+      },
+      "preclip_grad_norm": 0.25491890480636675,
+      "projection": {
+        "encoder": {
+          "conflict": true,
+          "cosine": -0.6670070806131919
+        },
+        "spectral_head": {
+          "conflict": true,
+          "cosine": -0.6948410518068913
+        }
+      },
+      "step": 3,
+      "teacher_raw_mse_at_step_start": 0.0,
+      "train_gate": {
+        "extra128_by_alpha": [
+          19,
+          24,
+          25,
+          21,
+          21
+        ],
+        "extra128_negative_ci": 0,
+        "extra128_pass": 110,
+        "modal_train34_pass": 34,
+        "pde_mse": 1.7118521206373187e-05,
+        "robin_mse": 1.2113863483970336e-05,
+        "teacher512_negative_ci": 0,
+        "teacher_change_max": 0.0,
+        "teacher_change_p95": 0.0,
+        "train34_pass": 26
+      },
+      "train_negative_minibatch": 0
+    },
+    {
+      "accepted_fraction": null,
+      "candidates": [
+        {
+          "checks": {
+            "anchors_not_worse": false,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": false
+          },
+          "extra128": 108,
+          "fraction": 1.0,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.599008708384502e-05,
+          "robin_mse": 1.0995118149648474e-05,
+          "teacher_p95": 0.0012971554030255393,
+          "train34": 25
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": false
+          },
+          "extra128": 108,
+          "fraction": 0.5,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.6546804201153296e-05,
+          "robin_mse": 1.1438531564674616e-05,
+          "teacher_p95": 0.0006485844319995899,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 108,
+          "fraction": 0.25,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.6830787036085436e-05,
+          "robin_mse": 1.1746440762278708e-05,
+          "teacher_p95": 0.00032429388025898985,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.125,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.697418511349357e-05,
+          "robin_mse": 1.1922620520766906e-05,
+          "teacher_p95": 0.00016214735389867904,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.0625,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.7046235896307505e-05,
+          "robin_mse": 1.2016347935982426e-05,
+          "teacher_p95": 8.107378010417395e-05,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.03125,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.7082349233951487e-05,
+          "robin_mse": 1.2064630824924801e-05,
+          "teacher_p95": 4.053691580496004e-05,
+          "train34": 26
+        }
+      ],
+      "decision": "REJECT_ROLLBACK",
+      "dev_only": {
+        "c11_joint_positive": 160,
+        "c11_modal": 229,
+        "c11_negative_ci": 0,
+        "c11_spectral": 887,
+        "pde_mse_fixed": 1.7118521206373187e-05,
+        "robin_mse_fixed": 1.2113863483970336e-05
+      },
+      "preclip_grad_norm": 0.8635456705035581,
+      "projection": {
+        "encoder": {
+          "conflict": true,
+          "cosine": -0.5336783969184989
+        },
+        "spectral_head": {
+          "conflict": true,
+          "cosine": -0.8633591114705161
+        }
+      },
+      "step": 4,
+      "teacher_raw_mse_at_step_start": 0.0,
+      "train_gate": {
+        "extra128_by_alpha": [
+          19,
+          24,
+          25,
+          21,
+          21
+        ],
+        "extra128_negative_ci": 0,
+        "extra128_pass": 110,
+        "modal_train34_pass": 34,
+        "pde_mse": 1.7118521206373187e-05,
+        "robin_mse": 1.2113863483970336e-05,
+        "teacher512_negative_ci": 0,
+        "teacher_change_max": 0.0,
+        "teacher_change_p95": 0.0,
+        "train34_pass": 26
+      },
+      "train_negative_minibatch": 2
+    },
+    {
+      "accepted_fraction": null,
+      "candidates": [
+        {
+          "checks": {
+            "anchors_not_worse": false,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": false
+          },
+          "extra128": 107,
+          "fraction": 1.0,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.5716388747064714e-05,
+          "robin_mse": 1.0936579958472738e-05,
+          "teacher_p95": 0.001575260646720051,
+          "train34": 25
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": false
+          },
+          "extra128": 108,
+          "fraction": 0.5,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.6401385558688503e-05,
+          "robin_mse": 1.1385661045201383e-05,
+          "teacher_p95": 0.000787671846639198,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": false,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 108,
+          "fraction": 0.25,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.675593554716081e-05,
+          "robin_mse": 1.1713720546639586e-05,
+          "teacher_p95": 0.00039384626287330233,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.125,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.6936223833822725e-05,
+          "robin_mse": 1.1904645724577646e-05,
+          "teacher_p95": 0.0001969257111642728,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.0625,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.7027121372417414e-05,
+          "robin_mse": 1.2006951922695996e-05,
+          "teacher_p95": 9.846349986889912e-05,
+          "train34": 26
+        },
+        {
+          "checks": {
+            "anchors_not_worse": true,
+            "ci_extra_not_worse": true,
+            "ci_teacher_not_worse": true,
+            "extra128_alpha_bins_allow_one": true,
+            "extra128_not_worse": false,
+            "modal_train_not_worse": true,
+            "pde_under_115pct_step1": true,
+            "robin_under_115pct_step1": true,
+            "teacher_95pct_change_below_4e-4": true
+          },
+          "extra128": 109,
+          "fraction": 0.03125,
+          "modal34": 34,
+          "passed": false,
+          "pde_mse": 1.7072758500894626e-05,
+          "robin_mse": 1.2059830078205877e-05,
+          "teacher_p95": 4.9231910925499165e-05,
+          "train34": 26
+        }
+      ],
+      "decision": "REJECT_ROLLBACK",
+      "dev_only": {
+        "c11_joint_positive": 160,
+        "c11_modal": 229,
+        "c11_negative_ci": 0,
+        "c11_spectral": 887,
+        "pde_mse_fixed": 1.7118521206373187e-05,
+        "robin_mse_fixed": 1.2113863483970336e-05
+      },
+      "preclip_grad_norm": 0.9526292483476644,
+      "projection": {
+        "encoder": {
+          "conflict": true,
+          "cosine": -0.7759038176439422
+        },
+        "spectral_head": {
+          "conflict": true,
+          "cosine": -0.903967980902215
+        }
+      },
+      "step": 5,
+      "teacher_raw_mse_at_step_start": 0.0,
+      "train_gate": {
+        "extra128_by_alpha": [
+          19,
+          24,
+          25,
+          21,
+          21
+        ],
+        "extra128_negative_ci": 0,
+        "extra128_pass": 110,
+        "modal_train34_pass": 34,
+        "pde_mse": 1.7118521206373187e-05,
+        "robin_mse": 1.2113863483970336e-05,
+        "teacher512_negative_ci": 0,
+        "teacher_change_max": 0.0,
+        "teacher_change_p95": 0.0,
+        "train34_pass": 26
+      },
+      "train_negative_minibatch": 0
+    }
+  ],
+  "limitations": "No V55 TEST labels in training. C11 validation labels are development-only and not used in gradients/gates. Prior B35 studies did inspect C11. No model checkpoint saved; guards on TRAIN cannot certify generalization; physical check sample only.",
+  "method": "protected",
+  "partition_sha256": {
+    "phys": "308ab0cfbf6be0ca44bd210f99fb6dbeaf603f659c8472b7288d632f0f3d8a72",
+    "spectral_extra": "a3d1d40cf8e551fce203f1ac7365918134a3fba0210f907a646cb522a7c672e3",
+    "validation": "636dfc6cdf94f2c4f1955682c2c64aca26ed4eb7fdb39f3710b6f6372bea620a"
+  },
+  "protocol": "C31_B38_GUARDED_SPECTRAL_PILOT_V1",
+  "source_sha256": {
+    "b35a": "8f84cb4e5d5d126aac822467566b6f526a37ed771ff6a61d6740984874a5bf51",
+    "v3_pcgrad": "9ce7fbc70cc94391af6411b100b7e0a14521d6951d08b33a81121a0308794ec8",
+    "v68": "bcc31f9b94f64574bcc6e38cea6fb634e9eb36ebc2b33ce57f99af4d563c35e1"
+  },
+  "status": "COMPLETE_DIAGNOSTIC_ONLY_NO_CHECKPOINT",
+  "steps_after_certified_step1": 4,
+  "teacher_coordinate_sha256": "145b878220ab13c542761dff41067bd98b738f0acd9d392c103f06a614a64e29",
+  "teacher_p95_radius": 0.0004
+}

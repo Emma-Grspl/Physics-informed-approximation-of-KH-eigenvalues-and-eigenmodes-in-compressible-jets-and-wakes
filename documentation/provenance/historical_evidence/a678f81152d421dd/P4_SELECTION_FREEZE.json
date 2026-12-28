@@ -1,0 +1,35 @@
+{
+  "stage": "P4_final",
+  "selected_budget": 32,
+  "original_selection_criterion": {
+    "rule": "smallest budget with 100% target recovery on the oracle-certifiable validation subset for all 3 seeds and both branches",
+    "status": "unsatisfied_by_all_tested_budgets"
+  },
+  "amended_selection_criterion": {
+    "rule": "among tested budgets, minimize total validation not_certified count subject to zero certified_non_target; if tied, choose the smallest budget",
+    "reason": "the residual validation failures are caused by an interaction between a localized extreme-low-alpha surrogate bias and the basin of convergence of the local shooting corrector; no certified branch confusion was observed"
+  },
+  "selected_validation_metrics": {
+    "budget": 32,
+    "A_not_certified_total": 8,
+    "A_certified_non_target": 0,
+    "A_mean_seed_recovery_oracle": 0.9948320413436692,
+    "A_worst_seed_recovery_oracle": 0.9883720930232558,
+    "A_direct_mae_mean": 0.014120907112968683,
+    "B_not_certified_total": 0,
+    "B_certified_non_target": 0,
+    "B_mean_seed_recovery_oracle": 1.0,
+    "B_worst_seed_recovery_oracle": 1.0,
+    "B_direct_mae_mean": 0.010488470666223325
+  },
+  "residual_failure_structure": {
+    "branch": "A",
+    "n_failures": 8,
+    "alpha_min": 0.001,
+    "alpha_max": 0.002,
+    "interpretation": "extreme-low-alpha localized surrogate bias combined with local-corrector non-certification"
+  },
+  "sealed_test_used": false,
+  "selection_scope": "single_global_model_baseline",
+  "architecture_status": "global baseline frozen; localized low-alpha architecture diagnostic pending"
+}

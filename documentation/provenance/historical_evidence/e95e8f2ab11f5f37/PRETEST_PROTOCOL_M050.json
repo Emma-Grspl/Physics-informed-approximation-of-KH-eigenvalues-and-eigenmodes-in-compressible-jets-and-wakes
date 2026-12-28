@@ -1,0 +1,72 @@
+{
+  "experiment": "jet_M050_final_sealed_test",
+  "Mach": 0.5,
+
+  "selection_basis": "validation_only",
+  "sealed_test_used_for_selection": false,
+
+  "branches": [
+    "A",
+    "B"
+  ],
+
+  "pinn": {
+    "selected_anchor_budget": 16,
+    "seeds": [
+      12345,
+      23456,
+      34567
+    ],
+    "checkpoint_policy": "use existing final checkpoints without retraining or tuning"
+  },
+
+  "linear_baselines": {
+    "equal_budget": 16,
+    "validation_selected_budget": 32
+  },
+
+  "selection_criterion": {
+    "description": "smallest anchor budget with capture_rate == 1 on both branches; for PINN this must hold for all three seeds",
+    "pinn_selected_budget": 16,
+    "linear_selected_budget": 32
+  },
+
+  "shooting": {
+    "protocol": "exactly the same local solver, search windows, retries, tolerances and branch-match criterion as used during validation",
+    "branch_match_complex_error_tolerance": 1e-5,
+    "no_post_test_changes": true
+  },
+
+  "reported_metrics": [
+    "raw_complex_mae",
+    "raw_complex_max",
+    "raw_complex_error_per_point",
+    "inside_local_cr_window",
+    "technical_acceptance_rate",
+    "branch_capture_rate",
+    "corrected_complex_error",
+    "correction_norm",
+    "optimizer_nfev",
+    "n_attempts",
+    "runtime_seconds"
+  ],
+
+  "test_policy": {
+    "open_once": true,
+    "no_model_selection_on_test": true,
+    "no_hyperparameter_changes_after_opening": true,
+    "no_anchor_budget_changes_after_opening": true,
+    "no_shooting_protocol_changes_after_opening": true
+  },
+
+  "sealed_test_files": {
+    "A": {
+      "file": "assets/learning/jet_pilot_M050/splits/test_reference_A_M050_SEALED.csv",
+      "sha256": "49a6f6ca1f360393a6dd1ff670f5174eec52796a78b37d9010b43eeab7a88f7e"
+    },
+    "B": {
+      "file": "assets/learning/jet_pilot_M050/splits/test_reference_B_M050_SEALED.csv",
+      "sha256": "8067ba7580722313926c1fe33b57460fae0a8a3fcb583f270419a3ca18c05488"
+    }
+  }
+}

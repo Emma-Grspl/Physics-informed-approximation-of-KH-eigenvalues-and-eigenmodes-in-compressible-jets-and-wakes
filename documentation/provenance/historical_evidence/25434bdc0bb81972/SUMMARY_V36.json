@@ -1,0 +1,83 @@
+{
+  "branches": {
+    "A": {
+      "modal_status_breakdown": {
+        "NO_STORED_ROOT": 2,
+        "RECONSTRUCTED_FROM_V33_ROOT": 651,
+        "REUSED_V33_QC_MODE": 1347
+      },
+      "n": 2000,
+      "no_stored_root": 2,
+      "offline_eigenpair_agreement": 1998,
+      "offline_eigenpair_agreement_percent": 99.9,
+      "offline_pairs_on_v33_failures": 651,
+      "original_failure_reason_breakdown": {
+        "NO_ACCEPTED_ROOT": 2,
+        "PARITY_OR_MODAL_QC_FAILED": 651
+      },
+      "original_v33_full_numeric_qc": 1347,
+      "phase_l2_on_all_reconstructed": {
+        "max": 3.5134929576323827e-07,
+        "mean": 1.5883265778219436e-09,
+        "n": 651,
+        "p50": 3.7818182828528937e-13,
+        "p95": 3.170634290970604e-11
+      },
+      "phase_l2_on_offline_agreements": {
+        "max": 3.5134929576323827e-07,
+        "mean": 3.782258431473433e-09,
+        "n": 1998,
+        "p50": 2.2725209072474288e-12,
+        "p95": 2.2376582908891077e-08
+      },
+      "scored_csv_sha256": "79e0de1d369c1da192f7454a4eda23658ecccda627b64e0c4523bcb542ab7640",
+      "stored_roots_with_abs_error_lt_1e_5": 1998,
+      "v36_failed_modes_reconstructed": 651,
+      "v36_original_modes_reused": 1347,
+      "v36_reconstruction_exceptions": 0
+    },
+    "B": {
+      "modal_status_breakdown": {
+        "NO_STORED_ROOT": 22,
+        "RECONSTRUCTED_FROM_V33_ROOT": 997,
+        "REUSED_V33_QC_MODE": 981
+      },
+      "n": 2000,
+      "no_stored_root": 22,
+      "offline_eigenpair_agreement": 1953,
+      "offline_eigenpair_agreement_percent": 97.65,
+      "offline_pairs_on_v33_failures": 972,
+      "original_failure_reason_breakdown": {
+        "INDEPENDENT_QC_FAILED": 95,
+        "INVALID_SEED_NONPOSITIVE_CI_OR_NONFINITE": 3,
+        "NO_ACCEPTED_ROOT": 19,
+        "PARITY_OR_MODAL_QC_FAILED": 902
+      },
+      "original_v33_full_numeric_qc": 981,
+      "phase_l2_on_all_reconstructed": {
+        "max": 0.0005162383631057571,
+        "mean": 8.280912220206317e-06,
+        "n": 997,
+        "p50": 1.6274668837422807e-06,
+        "p95": 3.272343265834092e-05
+      },
+      "phase_l2_on_offline_agreements": {
+        "max": 6.624323351095109e-05,
+        "mean": 2.3795382418798186e-06,
+        "n": 1953,
+        "p50": 1.2968321885324451e-11,
+        "p95": 1.347079039971101e-05
+      },
+      "scored_csv_sha256": "0c1546d8979534844679827692e6322ea88641fe8c3df405c3215691ac25c758",
+      "stored_roots_with_abs_error_lt_1e_5": 1953,
+      "v36_failed_modes_reconstructed": 997,
+      "v36_original_modes_reused": 981,
+      "v36_reconstruction_exceptions": 0
+    }
+  },
+  "campaign": "C31_V36_V19_MODAL_REPLAY_V1",
+  "caveat": "Offline V19 agreement is NOT a replacement for numerical/independent QC. Original V33 QC retained separately. No new full end-to-end shooting timing was performed.",
+  "references": "V19 frozen certified eigenpairs, used for OFFLINE scoring only",
+  "source_v33": "C31_V33_V19_PINN_SEEDED_4000_V1",
+  "success_definition_offline": "abs eigenvalue error <1e-5 AND phase-aligned modal L2 <0.07"
+}

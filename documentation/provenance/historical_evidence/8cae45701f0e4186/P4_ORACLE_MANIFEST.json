@@ -1,0 +1,132 @@
+{
+  "stage": "P4_oracle_shooting",
+  "purpose": "Test the classical local corrector from the frozen classical reference itself, independently of PINN seeds.",
+  "n_tasks": 13,
+  "sealed_test_used": false,
+  "sources": {
+    "A": {
+      "source": "subsonic/assets/learning/jet_global_v1/splits/validation_reference_A.csv",
+      "source_sha256": "56a6f9fb8309ae986e02473f1d7478d614430cfdb3b630623ae187b6168620c8",
+      "oracle_input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_A.csv",
+      "oracle_input_sha256": "3c735b86e54ffa50a51875eb63da312249dfbcce7c3b55a400c55176b33d4d9f",
+      "n_rows": 516,
+      "validation_Mach": [
+        0.15,
+        0.65,
+        0.95,
+        1.05,
+        1.4,
+        1.7
+      ]
+    },
+    "B": {
+      "source": "subsonic/assets/learning/jet_global_v1/splits/validation_reference_B.csv",
+      "source_sha256": "f69838698074e0a536914cea9e1b37efbc8c4a04210b4ff90b0a5696c671826c",
+      "oracle_input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_B.csv",
+      "oracle_input_sha256": "4d0207dc38d1c6111441290b4e4fa278a29dfbafeb1150fa449064d0b4e2c45c",
+      "n_rows": 285,
+      "validation_Mach": [
+        0.15,
+        0.65,
+        0.95,
+        1.05,
+        1.35,
+        1.46,
+        1.49
+      ]
+    }
+  },
+  "tasks": [
+    {
+      "task": 0,
+      "branch": "A",
+      "Mach": "0.15",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_A.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_A_M0p150.csv"
+    },
+    {
+      "task": 1,
+      "branch": "A",
+      "Mach": "0.65",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_A.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_A_M0p650.csv"
+    },
+    {
+      "task": 2,
+      "branch": "A",
+      "Mach": "0.95",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_A.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_A_M0p950.csv"
+    },
+    {
+      "task": 3,
+      "branch": "A",
+      "Mach": "1.05",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_A.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_A_M1p050.csv"
+    },
+    {
+      "task": 4,
+      "branch": "A",
+      "Mach": "1.4",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_A.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_A_M1p400.csv"
+    },
+    {
+      "task": 5,
+      "branch": "A",
+      "Mach": "1.7",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_A.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_A_M1p700.csv"
+    },
+    {
+      "task": 6,
+      "branch": "B",
+      "Mach": "0.15",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_B.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_B_M0p150.csv"
+    },
+    {
+      "task": 7,
+      "branch": "B",
+      "Mach": "0.65",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_B.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_B_M0p650.csv"
+    },
+    {
+      "task": 8,
+      "branch": "B",
+      "Mach": "0.95",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_B.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_B_M0p950.csv"
+    },
+    {
+      "task": 9,
+      "branch": "B",
+      "Mach": "1.05",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_B.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_B_M1p050.csv"
+    },
+    {
+      "task": 10,
+      "branch": "B",
+      "Mach": "1.35",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_B.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_B_M1p350.csv"
+    },
+    {
+      "task": 11,
+      "branch": "B",
+      "Mach": "1.46",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_B.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_B_M1p460.csv"
+    },
+    {
+      "task": 12,
+      "branch": "B",
+      "Mach": "1.49",
+      "input": "subsonic/assets/learning/jet_global_v1/P4_oracle/oracle_validation_B.csv",
+      "output": "subsonic/results/learning/jet_global_v1/P4_oracle/shards/oracle_B_M1p490.csv"
+    }
+  ]
+}

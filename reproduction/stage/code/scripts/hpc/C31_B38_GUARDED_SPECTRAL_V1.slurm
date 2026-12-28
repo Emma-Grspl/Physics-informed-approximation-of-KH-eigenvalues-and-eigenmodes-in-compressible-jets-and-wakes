@@ -1,0 +1,19 @@
+#!/bin/bash
+#SBATCH --job-name=C31B38PILOT
+#SBATCH --account=fdb@v100
+#SBATCH --partition=gpu_p13
+#SBATCH --constraint=v100-32g
+#SBATCH --gres=gpu:1
+#SBATCH --nodes=1
+#SBATCH --ntasks=1
+#SBATCH --cpus-per-task=4
+#SBATCH --hint=nomultithread
+#SBATCH --time=00:30:00
+set -euo pipefail
+METHOD="${1:?guard or protected required}"
+case "$METHOD" in guard|protected) ;; *) echo "B38_STOP unknown method $METHOD" >&2;exit 2;;esac
+cd "$SLURM_SUBMIT_DIR"
+module purge
+module load pytorch-gpu/py3/2.1.1
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+exec python -B code/scripts/analysis/c31_b38_guarded_spectral_pilot_v1.py pilot --method "$METHOD"

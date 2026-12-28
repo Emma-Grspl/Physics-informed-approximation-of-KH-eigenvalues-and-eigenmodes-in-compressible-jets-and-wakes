@@ -1,0 +1,57 @@
+{
+  "status": "POST_HOC_PROTOCOL",
+  "thresholds": {
+    "ci_abs": 0.01,
+    "ci_reg": 0.1,
+    "omega_i_abs": 0.002,
+    "c_complex_rel": 0.02,
+    "p_rel": 0.35,
+    "p_overlap": 0.9,
+    "q_overlap": 0.8,
+    "ci_regularization": 0.05,
+    "cr_regularization": 0.05,
+    "complex_floor": 1e-12
+  },
+  "strict_complex": true,
+  "other_thresholds_inclusive": true,
+  "pressure_mask": "abs(y)<=12 (1e-12 coordinate tolerance); abs(reference pressure)>0.02*full_grid_max",
+  "inner_product": "unweighted discrete Hermitian; uniform full reflected grid",
+  "native_grids": {
+    "A": {
+      "n": 376,
+      "lo": 0.0,
+      "hi": 15.0,
+      "h": 0.04
+    },
+    "B": {
+      "n": 376,
+      "lo": 0.0,
+      "hi": 15.0,
+      "h": 0.04
+    }
+  },
+  "full_grid": {
+    "n": 751,
+    "lo": -15.0,
+    "hi": 15.0,
+    "h": 0.04
+  },
+  "parity_extension": "A odd, B even; no conjugation, center counted once; no interpolation; original arrays unchanged",
+  "parent_failed_script_sha256": "cd7dae40183f3be0612797372c7367faca1d80cda9cb16f2c4a35c45c1f3faca",
+  "alignment": "single optimal complex factor from pressure; same factor for derivative",
+  "derivative_primary": "central fourth order h=0.04 before mask",
+  "derivative_sensitivity": [
+    "central second order h=0.04",
+    "central fourth order h=0.08 on same evaluation nodes"
+  ],
+  "derivative_status": "FINITE_DIFFERENCE_APPROXIMATION_NOT_VERIFIED_AGAINST_PART_I_EVALUATOR",
+  "shooting_qc": "original unchanged; certified=harmonized joint AND original numeric_qc_pass",
+  "all_evaluations_denominator": 2000,
+  "missing_predictions_fail": true,
+  "reference_status": "V55_CONSOLIDATED_QC_PROVISIONAL",
+  "independent_blind_validation": false,
+  "selection_unchanged": true,
+  "seed_budget_for_shooting": "original benchmark primary seeds; random has no model budget/seed",
+  "source_manuscript": "Part I Evaluation protocol and success criteria, supplied 2026-11-29",
+  "script_sha256": "0386cde0d604e1738d84833ee48567f4369cf8e28f30545dfddeecf1271c8049"
+}

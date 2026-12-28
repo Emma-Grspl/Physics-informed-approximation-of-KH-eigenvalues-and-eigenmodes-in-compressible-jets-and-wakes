@@ -1,0 +1,46 @@
+{
+  "status": "FROZEN",
+  "freeze_date": "2026-12-24",
+  "reference": "C52 native reference bank",
+  "coordinate_sets": {
+    "A": 2000,
+    "B": 2000,
+    "total_unique": 4000
+  },
+  "direct": {
+    "A27": {
+      "seeds": 3,
+      "denominator_per_seed": 2000,
+      "aggregate_denominator": 6000
+    },
+    "B46": {
+      "seeds": 3,
+      "denominator_per_seed": 2000,
+      "aggregate_denominator": 6000
+    },
+    "B50": {
+      "seeds": 3,
+      "denominator_per_seed": 2000,
+      "aggregate_denominator": 6000
+    }
+  },
+  "shooting_c54": {
+    "methods": [
+      "PINN_SEEDED",
+      "RANDOM",
+      "RANDOM_LOGUNIFORM_V1"
+    ],
+    "branches": 2,
+    "seeds_per_method": 3,
+    "attempts_per_branch_seed": 2000,
+    "logical_total": 36000,
+    "physical_total_not_substituted": 26055
+  },
+  "aliases": [
+    "augmented",
+    "original",
+    "original_certified are alternative scoring views of the same coordinate rows",
+    "P2 physical_total is not a C54 logical denominator"
+  ],
+  "source": "C54_DENOMINATOR_FREEZE.csv"
+}

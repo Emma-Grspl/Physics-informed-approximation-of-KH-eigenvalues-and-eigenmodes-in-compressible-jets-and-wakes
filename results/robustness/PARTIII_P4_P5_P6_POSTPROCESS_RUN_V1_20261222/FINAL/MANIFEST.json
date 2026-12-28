@@ -1,0 +1,80 @@
+{
+  "artifacts": {
+    "P4_P10_SEAM_AGREEMENT.csv": "d176acc79b943e57720cd97220764dc39a19f41985b0a7d4063edd95f4a049ef",
+    "P4_P2_RAW_BASELINE_SPECTRAL_ONLY.csv": "a8ccc51a8cd7c5ef49003d3102d4cc5f0a04e6a3244c9a5fe061b55d69b90013",
+    "P4_THRESHOLD_POOLED.csv": "5e7feedd4d4f106bc8c98e382f8ef106f3e88b067863108272c6de8abb561456",
+    "P4_THRESHOLD_REGION.csv": "81b624208b19234335245b1314b946c4bb38184226dcd56be55e641b632d04a3",
+    "P4_THRESHOLD_SEED.csv": "afc136491f065d8505b40a2e1f86d3c3f2211c635bbd079a776c977ddc5a6717",
+    "P5_FAILURE_COUNTS.csv": "7b5a262e0f967ef16527750c9ccef42e1859f43dcc72d201f5fd35e4d5429830",
+    "P5_FAILURE_POINTWISE.csv": "4f2fb979a3582e88892e92d1c32c6579e6c27e461b4910c4f489a704ac083f6e",
+    "P5_FIVE_B46_FAILURES.csv": "7bab2b188122093861f4473f8bc94c98b0e9a8c684329f5b0b58d41978c73e39",
+    "P5_OTHER_P2_PIPELINE_FAILURE_COUNTS.csv": "4eefbc57850e97a66d5269ee7192b8687dba17a830eab8753d0d7d86dfac288d",
+    "P5_P2_DIRECT_SHOOT_PAIRED.csv": "df232fd2df7b7821bc4a95bc204326beb4065361009d1156982ed8be3086db40",
+    "P5_SEARCH_WINDOW_CAPTURE.csv": "e47d00695236280979f96a728ddcc0af84027319bc1a20739a26c08889302d73",
+    "P6_DIRECT_FIELD_REGIONS.csv": "d7af9f47f7e2a6a03f4adeadd6c71b8e8a663316932d43750de060fc70dbee51",
+    "P6_DIRECT_FIELD_REPLAY.csv": "0d309659fa7a6910704ee1cd7521974011ad7ff8ac110ad5df6fae72dc5cb70b",
+    "P6_P1_HISTORICAL_DERIVATIVES.csv": "1ac3f65c28469de2d6876bbf356c2579e7e1467e911d966b2a0a87976a3c4aa2",
+    "P6_P1_HISTORICAL_GATES.csv": "ee5d18a696b960f21583b2242a6fc074dcda7c7758bb5eb68a5d458521e00831",
+    "P6_P2_DIRECT_DERIVATIVES.csv": "fc8cb96a9271973e4f361b08790cf262d630cfe07849a90f5e8d324f4b946f0e",
+    "P6_P2_DIRECT_GATES.csv": "28260c09e646d60f8296b68d59a9d2c2715f7b5e9b9c5f060978a68af386f93a",
+    "P6_P2_SHOOT_DERIVATIVES.csv": "68452628d7bd6497be7bd1bc643789692dbcd17959eb830c70264e9d6f682350",
+    "P6_P2_SHOOT_GATES.csv": "809897265897b6098ef6b34771e40df5b8a4931fc6695d66ec2acd25b086732d",
+    "P6_REFERENCE_FD4_POINTWISE.csv": "4805d74d415fc032905ecbb6e11e116766a186cce06ff5aaac5f27dabdbabbcb",
+    "P6_REFERENCE_FD4_REGIONS.csv": "0c81494a157ec8d1d2d2a1e8734f27f41643f5f384c1f0a5ecd18fb347f8be9d"
+  },
+  "counts": {
+    "P10_supported_seam": 618,
+    "P1_failures": 77546,
+    "P1_rows": 180000,
+    "P2_PINN_shoot_failures": 5,
+    "P2_direct": 9000,
+    "P2_direct_failures": 601,
+    "P2_direct_recomputed_from_arrays": 9000,
+    "P2_reference_FD4_diagnostics": 2000,
+    "P2_shoot_all_pipelines": 81000,
+    "P2_shoot_primary": 27000,
+    "P2_shoot_primary_failures": 11645
+  },
+  "new_inference": 0,
+  "new_shooting": 0,
+  "scope": [
+    "P1 historical separate; strict/permissive retrospective using pre-existing P2 thresholds",
+    "P2 new test unchanged; all logical attempts including failures and aliases retained",
+    "P10 seam agreement not reference accuracy",
+    "P2 derivatives primary native FD4 vs exact reference ODE; AD/stored derivative and common241 controls",
+    "P6 direct full field replay; shooting derivative metrics from scored tables, not new solves",
+    "No independent-seed inference or test tuning; finite error quantiles explicitly counted"
+  ],
+  "source_manifests": {
+    "DIRECT": "d6fd4fc4d2be2596ce1fc158cb4d16a099baaea43b2dd6c37da8795e7c9bcaa7",
+    "P1": "4c185fe994e14f383b3b0c8515f7a2364aa7d626e5c5f1262b30f773f6c6ebe7",
+    "P10": "d85c4210285739fad6847b8b9808ef2346aed8945f40ea004bbb3ce74ab6d38f",
+    "REF": "90001970822b0ebd88f86546d2193a11455013aecbfc15137f9ae6acf46b4922",
+    "SHOOT": "967bb48778e63727f0d29d90f318a8835d38ea6b080e822a2fb34c037acfe41e"
+  },
+  "status": "P456_POSTPROCESS_COMPLETE",
+  "thresholds": {
+    "canonical": [
+      0.01,
+      0.1,
+      0.002,
+      0.35,
+      0.8
+    ],
+    "permissive": [
+      0.02,
+      0.2,
+      0.004,
+      0.5,
+      0.7
+    ],
+    "strict": [
+      0.005,
+      0.05,
+      0.001,
+      0.1,
+      0.95
+    ]
+  },
+  "training_updates": 0
+}

@@ -1,0 +1,1909 @@
+{
+  "status": "MODAL_REFINEMENT_COMPLETE",
+  "seed": 34567,
+  "supervision": {
+    "spectral": 30,
+    "modal": 30,
+    "unique_coordinates": 30,
+    "spectral_only": 0
+  },
+  "parent_checkpoint_sha256": "4cefa011576277d2c0b4a97b8074759d258278437e023dbd268836ae7ea8feae",
+  "source_selection_sha256": "9ccea63749ae443971b5802bed87669499adb839692e1d35b7a22df1676a0d78",
+  "source_physics_manifest_sha256": "4f0550fd98560562aecfcaa07e723d659b2ccc79031f0831d7aad136677e8afc",
+  "trainer_sha256": "968e0a9ebc64db86ef2461a93d85b5561f4f9c4a45c1b00a47ca8ccbc8c35aa0",
+  "local_source_sha256": "1d3bda62806666673aff11e2dbc6974cbea248e1c8a07b5a019655c690c5844c",
+  "spectral_parameters_frozen": true,
+  "spectral_predictions_replayed": true,
+  "validation_labels_used": false,
+  "reference_test_labels_used": false,
+  "schedule": [
+    [
+      0.01,
+      0.01
+    ],
+    [
+      0.03,
+      0.02
+    ],
+    [
+      0.1,
+      0.03
+    ],
+    [
+      0.3,
+      0.05
+    ]
+  ],
+  "history": [
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.016481688213193398,
+          "modal_max": 0.027967511234706154,
+          "modal_direct_max": 0.031778727674643056,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.045918324254423e-06,
+            "robin": 9.351822854077459e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.017429183484226805,
+          "modal_max": 0.03150737609366295,
+          "modal_direct_max": 0.043345189192052186,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 0.0001170766081929796,
+            "robin": 1.3763015491809667e-05,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.010433193199126785,
+        "median": 0.00884405545684144,
+        "p95": 0.016904315644149504,
+        "max": 0.022093912772851484
+      },
+      "overlap_modal_direct": {
+        "mean": 0.01124506186804846,
+        "median": 0.009800307504467127,
+        "p95": 0.016933149965656785,
+        "max": 0.022282871771202983
+      },
+      "routed_fixed_physics": {
+        "pde": 0.000254259954232362,
+        "robin": 1.2430000986838128e-05
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 0.8934327013635177,
+        "robin": 0.4480857855720455
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": true,
+      "block": 0,
+      "phase": 0,
+      "accepted": true,
+      "backtracking_scale": 0.0,
+      "checkpoint": "checkpoint_block000.pt",
+      "checkpoint_sha256": "a68f88113cc3a60a555adab119b2239a7461b892503964ee78416922c5f32c2f"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.011134930448194705,
+          "modal_max": 0.022031423128331198,
+          "modal_direct_max": 0.02452322632375038,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.1560169096463855e-06,
+            "robin": 8.220137584904069e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.012386129120162782,
+          "modal_max": 0.023231365283747845,
+          "modal_direct_max": 0.032817369549839846,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 0.0001015592811161489,
+            "robin": 7.876338832012422e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.003635889844751043,
+        "median": 0.0028520854891861272,
+        "p95": 0.006942726850826178,
+        "max": 0.014371247731543921
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003973250896837895,
+        "median": 0.0031969382425948408,
+        "p95": 0.0073780476571847844,
+        "max": 0.014381201254673888
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00032649023830995545,
+        "robin": 7.453224444165389e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.1472394717553802,
+        "robin": 0.26867929726191836
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 1,
+      "phase": 1,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block001.pt",
+      "checkpoint_sha256": "5401e90ae5fb874b96dc614383b396d013ddb20f8a654c2868a744b1a33d3ef4"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.010458823149918323,
+          "modal_max": 0.02007766695599564,
+          "modal_direct_max": 0.025040549992411763,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.1166771098980075e-06,
+            "robin": 6.005193766327471e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.011069249904744918,
+          "modal_max": 0.019489330828916025,
+          "modal_direct_max": 0.03085846292923138,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 0.00016946657704271367,
+            "robin": 6.649068563843874e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.003619784088309005,
+        "median": 0.0032676411492190945,
+        "p95": 0.0047941330813231955,
+        "max": 0.010381667442236116
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0039682551128197435,
+        "median": 0.003618164678844251,
+        "p95": 0.005727298634781392,
+        "max": 0.010391078174822897
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0003193543922512883,
+        "robin": 6.648008722635677e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.1221651408802835,
+        "robin": 0.23965229078632339
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 2,
+      "phase": 1,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block002.pt",
+      "checkpoint_sha256": "29b969f7ea0e64c739dbe679ae46058def39759bbb743644d7880c165013cb0a"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009932741085994509,
+          "modal_max": 0.020400321022119746,
+          "modal_direct_max": 0.02283456704084367,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.351968345735495e-06,
+            "robin": 6.29403557172612e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010347627053827139,
+          "modal_max": 0.020403971043894686,
+          "modal_direct_max": 0.027850729121917477,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 0.00013699689214059487,
+            "robin": 6.066750738271801e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0034093993050021434,
+        "median": 0.002953708413611468,
+        "p95": 0.0056752229785685376,
+        "max": 0.012393385037094452
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0036322815739462345,
+        "median": 0.003273099632239833,
+        "p95": 0.005911766705896761,
+        "max": 0.012419203267643116
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0003484747749434059,
+        "robin": 5.848969860906432e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.224489953499347,
+        "robin": 0.21084795227986142
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 3,
+      "phase": 1,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block003.pt",
+      "checkpoint_sha256": "fb2e09dd37d0e343a3352b88ed98fb57e4661984213b232a7d57edc7878239de"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009640742258175884,
+          "modal_max": 0.018505561707781632,
+          "modal_direct_max": 0.023657157698619962,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.360948010020537e-06,
+            "robin": 5.678923650611311e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010301916095096703,
+          "modal_max": 0.01820425084842866,
+          "modal_direct_max": 0.029099562686090194,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 9.951253675004161e-05,
+            "robin": 5.2527912899605125e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.003321938062782991,
+        "median": 0.0028986341537878164,
+        "p95": 0.005063469386111191,
+        "max": 0.012296315422763873
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003834720956155671,
+        "median": 0.0034692293444631254,
+        "p95": 0.0058214093896881884,
+        "max": 0.012327838014455552
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0003474150309563161,
+        "robin": 5.294347082068482e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.2207661664169573,
+        "robin": 0.19085450386301056
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 4,
+      "phase": 1,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block004.pt",
+      "checkpoint_sha256": "5e97da2a39e257d961a99d614d3ccb9ec1d3d3675711c7478550bcd4f0cbb3e2"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009563659121108521,
+          "modal_max": 0.019685445310886212,
+          "modal_direct_max": 0.023211263355206683,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.442075208438615e-06,
+            "robin": 5.6416262673770915e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010094110188266642,
+          "modal_max": 0.016613750288661657,
+          "modal_direct_max": 0.02693676761677291,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 9.895678582557007e-05,
+            "robin": 5.1943872704432595e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0033561117302861585,
+        "median": 0.0029614770189498154,
+        "p95": 0.00565847888905223,
+        "max": 0.01130526877974262
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0037758642009894034,
+        "median": 0.0034457279075261107,
+        "p95": 0.006126631088964212,
+        "max": 0.011318405566241654
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00033325040136285815,
+        "robin": 4.979117420632444e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.1709937068894474,
+        "robin": 0.17949087399445754
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 5,
+      "phase": 1,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block005.pt",
+      "checkpoint_sha256": "26a398a23f4827ef97f174f5d648b967355dbaa74ba8aedd63c6ebcc9f76c1d3"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009410161588263938,
+          "modal_max": 0.016740235061865543,
+          "modal_direct_max": 0.025633030434846132,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.320445914328531e-06,
+            "robin": 4.316551465358227e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010975317276219292,
+          "modal_max": 0.017778842763199364,
+          "modal_direct_max": 0.028785571746909315,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 8.532434496136427e-05,
+            "robin": 3.609609662488003e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0031823651165627936,
+        "median": 0.00257054447901658,
+        "p95": 0.005703176280662116,
+        "max": 0.012679173302523328
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003909642356235019,
+        "median": 0.0031088194080531014,
+        "p95": 0.007705492607264173,
+        "max": 0.01269968049440683
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0002944355901814104,
+        "robin": 3.9107627390918424e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.0346040748238965,
+        "robin": 0.14097804143277118
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 6,
+      "phase": 2,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block006.pt",
+      "checkpoint_sha256": "903746ab60fb55f509786f908df9f9c45728b79b38e9599828aad374fdaae901"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009357415179587368,
+          "modal_max": 0.01813957067142655,
+          "modal_direct_max": 0.02402917508575611,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.4487224295515435e-06,
+            "robin": 4.430158114483126e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.00995256029338588,
+          "modal_max": 0.017807438535509243,
+          "modal_direct_max": 0.028762292457238846,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 8.433173648107476e-05,
+            "robin": 3.5895100372949402e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.002914278351778598,
+        "median": 0.00263448069352599,
+        "p95": 0.004833510214795207,
+        "max": 0.00963679864522418
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0031898307852093557,
+        "median": 0.0028085648498815006,
+        "p95": 0.005263588854876666,
+        "max": 0.009675782005122842
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00035107729919871023,
+        "robin": 3.7248030193827326e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.233634847286497,
+        "robin": 0.13427442916605892
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 7,
+      "phase": 2,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block007.pt",
+      "checkpoint_sha256": "e9388fe53dca2dc8618c320bf5cfe9ad70c3720f97ce9e6eb2b77692898a8251"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009077919616591209,
+          "modal_max": 0.018405722546693145,
+          "modal_direct_max": 0.024548829950351264,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.6809895093704524e-06,
+            "robin": 4.0522352698668746e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010080841002076612,
+          "modal_max": 0.01768924880342785,
+          "modal_direct_max": 0.028485464853100287,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 0.00010402753401739856,
+            "robin": 3.5194674707701595e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.003160315274008574,
+        "median": 0.0027204024463083416,
+        "p95": 0.005135001413066533,
+        "max": 0.011303013534189565
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003486684778924296,
+        "median": 0.0030907213206395508,
+        "p95": 0.005626811007802705,
+        "max": 0.011437732949588063
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0003399204242577814,
+        "robin": 3.3503427232178145e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.1944312025468322,
+        "robin": 0.12077560996642507
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 8,
+      "phase": 2,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block008.pt",
+      "checkpoint_sha256": "f06f41535ee020ba2d658829fc762afcab4b925af38acfd7c59331e4a3b3d637"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009125090709093451,
+          "modal_max": 0.018795754518485176,
+          "modal_direct_max": 0.02367723555522234,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.637418553391293e-06,
+            "robin": 3.807471259239156e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010461063766982212,
+          "modal_max": 0.017393052040229,
+          "modal_direct_max": 0.02819446649412697,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 7.2447335225159e-05,
+            "robin": 3.1668620086822088e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0026748146011323776,
+        "median": 0.0023477390240581866,
+        "p95": 0.00445650785124474,
+        "max": 0.009740302275085178
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0029827043158292084,
+        "median": 0.002562938268304259,
+        "p95": 0.004898972109343861,
+        "max": 0.00981513363930478
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0002790494098552915,
+        "robin": 3.3199004584339544e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 0.9805392627148372,
+        "robin": 0.11967820489423625
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": true,
+      "block": 9,
+      "phase": 2,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block009.pt",
+      "checkpoint_sha256": "251088afa9635a873e75df3721bffd114d5caeba46293a61a837c3571d00589e"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.008999606089460297,
+          "modal_max": 0.01731711984548092,
+          "modal_direct_max": 0.024237396667414597,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.439392577628858e-06,
+            "robin": 3.183834679059465e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.009866665891623952,
+          "modal_max": 0.01769286285610431,
+          "modal_direct_max": 0.027919821322125525,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 9.101152909698809e-05,
+            "robin": 2.846409737434232e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.003299744164777912,
+        "median": 0.002931349226513994,
+        "p95": 0.005205111010822049,
+        "max": 0.009605094035625806
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003650348232638812,
+        "median": 0.0033356821617560074,
+        "p95": 0.005955053298742676,
+        "max": 0.009847780621123115
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00031830776430377905,
+        "robin": 2.984673687850814e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.118487441663791,
+        "robin": 0.10759370457918552
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 10,
+      "phase": 2,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block010.pt",
+      "checkpoint_sha256": "552c8a44704211a03845f346e6a6a8a25ee345fe239fd66b38bdc0d02b2036d0"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.00921879532491577,
+          "modal_max": 0.017883932698631096,
+          "modal_direct_max": 0.023315325076479865,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.493419621156026e-06,
+            "robin": 3.044160787383854e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010601282322847277,
+          "modal_max": 0.017471581315265414,
+          "modal_direct_max": 0.02680693126721904,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 7.645981855791005e-05,
+            "robin": 2.7454951354989202e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0028298629953069938,
+        "median": 0.0025082069009326113,
+        "p95": 0.004713692985301796,
+        "max": 0.009477434126095013
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0032051994713939245,
+        "median": 0.0028992409360797363,
+        "p95": 0.005521188186143413,
+        "max": 0.009771839983634371
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00026112259094632857,
+        "robin": 2.7695566056020386e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 0.9175470141201083,
+        "robin": 0.09983900633809324
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": true,
+      "block": 11,
+      "phase": 3,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block011.pt",
+      "checkpoint_sha256": "e5bf83dc8a322ae835682652aa123291d6215af3b64c0baf082b2a3976b172b5"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.00896905164350114,
+          "modal_max": 0.017111751976041957,
+          "modal_direct_max": 0.02436663484235983,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.418942371615506e-06,
+            "robin": 2.969049739085543e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.01106397144536395,
+          "modal_max": 0.01892862028449637,
+          "modal_direct_max": 0.02737584626421474,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 8.800883956425707e-05,
+            "robin": 2.5759957529047636e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0027524164763187997,
+        "median": 0.0023435896010080342,
+        "p95": 0.004584089688571524,
+        "max": 0.009778179984671018
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0030526123867748887,
+        "median": 0.002538311371741911,
+        "p95": 0.0055657226920973885,
+        "max": 0.009898701336295704
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0002447980495916619,
+        "robin": 2.6401384078608557e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 0.8601849370873581,
+        "robin": 0.09517364429479323
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": true,
+      "block": 12,
+      "phase": 3,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block012.pt",
+      "checkpoint_sha256": "3b6aff8361f59f98674d9f9e7b4300857a3cffb4f01bd51c855a7a080a73bd42"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009076224785803555,
+          "modal_max": 0.01781560049483187,
+          "modal_direct_max": 0.024281038851404892,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.326628442723262e-06,
+            "robin": 3.163456215754654e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.01080278591041832,
+          "modal_max": 0.01937056018698158,
+          "modal_direct_max": 0.027467804327758496,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 8.35243523687168e-05,
+            "robin": 2.571152438427898e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.003703406310912127,
+        "median": 0.0030402587564555307,
+        "p95": 0.006576637177560088,
+        "max": 0.014269058741110674
+      },
+      "overlap_modal_direct": {
+        "mean": 0.004021628468120809,
+        "median": 0.0033198317281985567,
+        "p95": 0.007095355056889139,
+        "max": 0.014307108765441072
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0002619452121291127,
+        "robin": 2.561040927452294e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 0.9204375859671481,
+        "robin": 0.09232228035015887
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": true,
+      "block": 13,
+      "phase": 3,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block013.pt",
+      "checkpoint_sha256": "fd0db7b29d840fc9750ea763af4a0ffc5c467adc6200d16ed675db99421fa4eb"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009296245211651882,
+          "modal_max": 0.018349119833242094,
+          "modal_direct_max": 0.023700657011037355,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.450550406785307e-06,
+            "robin": 2.6064666149555927e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010212788151752056,
+          "modal_max": 0.017320691857278792,
+          "modal_direct_max": 0.028061212087881048,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 7.94051675618694e-05,
+            "robin": 2.514487610954478e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0028071399271465823,
+        "median": 0.0023859875966255268,
+        "p95": 0.004175736313504458,
+        "max": 0.009410053938758298
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003096397044742593,
+        "median": 0.002628167371171465,
+        "p95": 0.004624351911169547,
+        "max": 0.009749231661845947
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00029682641958107364,
+        "robin": 2.6367081102463393e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.0430051035092407,
+        "robin": 0.09504998641230601
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 14,
+      "phase": 3,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block014.pt",
+      "checkpoint_sha256": "4075cb06b502e7b96901ff53130ac036fb92ea0703b27ad4ad1217e00bc24221"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.0090381585291529,
+          "modal_max": 0.01687085172813066,
+          "modal_direct_max": 0.024307011483565556,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.204170568554534e-06,
+            "robin": 2.719333619340067e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010102237079340815,
+          "modal_max": 0.017357198556265274,
+          "modal_direct_max": 0.028140374386127553,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 0.00011623879522198754,
+            "robin": 2.4372104599455434e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.002775511588063465,
+        "median": 0.002372904846689791,
+        "p95": 0.004889714168592469,
+        "max": 0.010644166426179543
+      },
+      "overlap_modal_direct": {
+        "mean": 0.00306012312247799,
+        "median": 0.0025641986677077963,
+        "p95": 0.0056663342629322735,
+        "max": 0.010843648919890852
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0002941063833765587,
+        "robin": 2.367214215255302e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.0334472897302551,
+        "robin": 0.08533507297249247
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 15,
+      "phase": 3,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block015.pt",
+      "checkpoint_sha256": "78010e11a2c380982d79316c239b6458aaeabf62f94c72356dc6f7e873352e5a"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009402409371203131,
+          "modal_max": 0.018165742595647672,
+          "modal_direct_max": 0.023817579043773334,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.217349116790959e-06,
+            "robin": 2.382240590759375e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.01046200941805842,
+          "modal_max": 0.018887597020991614,
+          "modal_direct_max": 0.027904946808797324,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 8.145556383967785e-05,
+            "robin": 2.3277177854053017e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0030107506301834722,
+        "median": 0.0026936354002583722,
+        "p95": 0.005174511025758597,
+        "max": 0.010744401341268259
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003233725466229314,
+        "median": 0.002811064257725174,
+        "p95": 0.00555141519813158,
+        "max": 0.01103556352938531
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0002880084447103134,
+        "robin": 2.293554761510373e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.0120200153024712,
+        "robin": 0.08267974299858069
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 16,
+      "phase": 4,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block016.pt",
+      "checkpoint_sha256": "48acfa2c6bba48c4110feca1c50856c93de859c1ffae03d3e92d829133dc42d9"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009044339023482641,
+          "modal_max": 0.01834265732501049,
+          "modal_direct_max": 0.025355545914307276,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.102929341513163e-06,
+            "robin": 2.6683892495999035e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.010375127491561548,
+          "modal_max": 0.017495635360971946,
+          "modal_direct_max": 0.0284157645417757,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 6.547632755694979e-05,
+            "robin": 2.5310319956272958e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.002793784923962315,
+        "median": 0.002223669451957716,
+        "p95": 0.004676946039759559,
+        "max": 0.012484352280099878
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003047395198176467,
+        "median": 0.002429604981571544,
+        "p95": 0.005355429881044571,
+        "max": 0.01252097090730604
+      },
+      "routed_fixed_physics": {
+        "pde": 0.0003120999808961744,
+        "robin": 2.2790114577636392e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.0966741887035263,
+        "robin": 0.0821554753262717
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 17,
+      "phase": 4,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block017.pt",
+      "checkpoint_sha256": "204229d7b81fd7c66730e3ec9fcb0f0ad7bac41bdfb21df0eaf45579f792e8dd"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.00958196286934581,
+          "modal_max": 0.016261488764475043,
+          "modal_direct_max": 0.02448807473571014,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.044610577907751e-06,
+            "robin": 2.3871764323827613e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.01068464240441559,
+          "modal_max": 0.017694554727771507,
+          "modal_direct_max": 0.02862855534138023,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 6.317611327237614e-05,
+            "robin": 2.2032130635621834e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0029813412345965308,
+        "median": 0.002498186176686397,
+        "p95": 0.005042827217348928,
+        "max": 0.009758436293172738
+      },
+      "overlap_modal_direct": {
+        "mean": 0.003285298682800096,
+        "median": 0.002577157502745665,
+        "p95": 0.006052485019975014,
+        "max": 0.010677757881630194
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00029267837917064247,
+        "robin": 2.2638309776945986e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 1.0284294895064563,
+        "robin": 0.08160823825490707
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": false,
+      "block": 18,
+      "phase": 4,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block018.pt",
+      "checkpoint_sha256": "6664d721fc0e7168c77f343929268825c6df7bed3be2e18a5e0742e64e55f986"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009252242158661828,
+          "modal_max": 0.01782463619980896,
+          "modal_direct_max": 0.024220166775569586,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.0059774983687415e-06,
+            "robin": 2.229708361396187e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.01071641620342204,
+          "modal_max": 0.01851862703272932,
+          "modal_direct_max": 0.029378606970453348,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 9.929176903004016e-05,
+            "robin": 2.220122974446587e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0029167508861116655,
+        "median": 0.0024705356105967496,
+        "p95": 0.004748904504286432,
+        "max": 0.011931557298418778
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0031869116939430508,
+        "median": 0.0026989492428534977,
+        "p95": 0.005026479528834865,
+        "max": 0.012304003730252715
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00026183903220835207,
+        "robin": 2.213999719729789e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 0.9200644850841476,
+        "robin": 0.07981188454625907
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": true,
+      "block": 19,
+      "phase": 4,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block019.pt",
+      "checkpoint_sha256": "766a13bbf45a5e31fdb8b00b77ad91daf13134a1549ae36d30c9618cb1e6cc52"
+    },
+    {
+      "local": [
+        {
+          "train_spectral": 16,
+          "train_modal": 16,
+          "train_positive": 16,
+          "train_joint": 16,
+          "train_joint_positive": 16,
+          "old34_joint_positive": 10,
+          "new8_joint_positive": 6,
+          "spectral_mean": 0.009125980552397476,
+          "spectral_max": 0.018102682665741204,
+          "modal_mean": 0.009244390160133172,
+          "modal_max": 0.01947323405406701,
+          "modal_direct_max": 0.025737664423426062,
+          "ci_absolute_mean": 0.005281784061631874,
+          "ci_absolute_max": 0.015034984728949971,
+          "ci_relative_median": 0.17842156452799598,
+          "ci_relative_max": 98.22611680066755,
+          "phys_negative": 0,
+          "phys_min_ci": 4.403410171625183e-05,
+          "fixed_physics": {
+            "pde": 6.17558615747606e-06,
+            "robin": 2.4164513775247833e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        },
+        {
+          "train_spectral": 20,
+          "train_modal": 20,
+          "train_positive": 20,
+          "train_joint": 20,
+          "train_joint_positive": 20,
+          "old34_joint_positive": 19,
+          "new8_joint_positive": 1,
+          "spectral_mean": 0.009246274506945878,
+          "spectral_max": 0.01779788827183672,
+          "modal_mean": 0.011057215337069513,
+          "modal_max": 0.021841847706862157,
+          "modal_direct_max": 0.029127013994061556,
+          "ci_absolute_mean": 0.003337745915177592,
+          "ci_absolute_max": 0.010119745973597036,
+          "ci_relative_median": 0.06400680073603032,
+          "ci_relative_max": 79.42600342172712,
+          "phys_negative": 0,
+          "phys_min_ci": 0.0002717362918136894,
+          "fixed_physics": {
+            "pde": 9.187543324538658e-05,
+            "robin": 2.2013774723515875e-06,
+            "ci_negative": 0.0
+          },
+          "failed_gids": []
+        }
+      ],
+      "all_local_pass": true,
+      "overlap_modal_aligned": {
+        "mean": 0.0035894158389353226,
+        "median": 0.003269061004636315,
+        "p95": 0.0056170520884112635,
+        "max": 0.01118450430091567
+      },
+      "overlap_modal_direct": {
+        "mean": 0.0037408564760530215,
+        "median": 0.0032982975084873403,
+        "p95": 0.005684638592114354,
+        "max": 0.011240518186595074
+      },
+      "routed_fixed_physics": {
+        "pde": 0.00025532543901645376,
+        "robin": 2.1671249936490978e-06
+      },
+      "routed_physics_ratio_B34": {
+        "pde": 0.8971766607761859,
+        "robin": 0.07812211006582406
+      },
+      "frozen_spectrum": true,
+      "physics_gate_pass": true,
+      "block": 20,
+      "phase": 4,
+      "accepted": true,
+      "backtracking_scale": 1.0,
+      "checkpoint": "checkpoint_block020.pt",
+      "checkpoint_sha256": "cddb3d92498c42e9c1dfce81297b18e20411e8e4df4269b509d313c34dfc4f05"
+    }
+  ],
+  "selected": {
+    "local": [
+      {
+        "train_spectral": 16,
+        "train_modal": 16,
+        "train_positive": 16,
+        "train_joint": 16,
+        "train_joint_positive": 16,
+        "old34_joint_positive": 10,
+        "new8_joint_positive": 6,
+        "spectral_mean": 0.009125980552397476,
+        "spectral_max": 0.018102682665741204,
+        "modal_mean": 0.00896905164350114,
+        "modal_max": 0.017111751976041957,
+        "modal_direct_max": 0.02436663484235983,
+        "ci_absolute_mean": 0.005281784061631874,
+        "ci_absolute_max": 0.015034984728949971,
+        "ci_relative_median": 0.17842156452799598,
+        "ci_relative_max": 98.22611680066755,
+        "phys_negative": 0,
+        "phys_min_ci": 4.403410171625183e-05,
+        "fixed_physics": {
+          "pde": 6.418942371615506e-06,
+          "robin": 2.969049739085543e-06,
+          "ci_negative": 0.0
+        },
+        "failed_gids": []
+      },
+      {
+        "train_spectral": 20,
+        "train_modal": 20,
+        "train_positive": 20,
+        "train_joint": 20,
+        "train_joint_positive": 20,
+        "old34_joint_positive": 19,
+        "new8_joint_positive": 1,
+        "spectral_mean": 0.009246274506945878,
+        "spectral_max": 0.01779788827183672,
+        "modal_mean": 0.01106397144536395,
+        "modal_max": 0.01892862028449637,
+        "modal_direct_max": 0.02737584626421474,
+        "ci_absolute_mean": 0.003337745915177592,
+        "ci_absolute_max": 0.010119745973597036,
+        "ci_relative_median": 0.06400680073603032,
+        "ci_relative_max": 79.42600342172712,
+        "phys_negative": 0,
+        "phys_min_ci": 0.0002717362918136894,
+        "fixed_physics": {
+          "pde": 8.800883956425707e-05,
+          "robin": 2.5759957529047636e-06,
+          "ci_negative": 0.0
+        },
+        "failed_gids": []
+      }
+    ],
+    "all_local_pass": true,
+    "overlap_modal_aligned": {
+      "mean": 0.0027524164763187997,
+      "median": 0.0023435896010080342,
+      "p95": 0.004584089688571524,
+      "max": 0.009778179984671018
+    },
+    "overlap_modal_direct": {
+      "mean": 0.0030526123867748887,
+      "median": 0.002538311371741911,
+      "p95": 0.0055657226920973885,
+      "max": 0.009898701336295704
+    },
+    "routed_fixed_physics": {
+      "pde": 0.0002447980495916619,
+      "robin": 2.6401384078608557e-06
+    },
+    "routed_physics_ratio_B34": {
+      "pde": 0.8601849370873581,
+      "robin": 0.09517364429479323
+    },
+    "frozen_spectrum": true,
+    "physics_gate_pass": true,
+    "block": 12,
+    "phase": 3,
+    "accepted": true,
+    "backtracking_scale": 1.0,
+    "checkpoint": "checkpoint_block012.pt",
+    "checkpoint_sha256": "3b6aff8361f59f98674d9f9e7b4300857a3cffb4f01bd51c855a7a080a73bd42"
+  }
+}

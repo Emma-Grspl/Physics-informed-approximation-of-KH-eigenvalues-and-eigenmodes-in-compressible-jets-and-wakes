@@ -1,0 +1,54 @@
+{
+  "status": "FROZEN",
+  "purpose": "C26 B34 final output projection",
+  "selected_seed": 34567,
+  "steps": 10000,
+  "anchors": 34,
+  "checkpoint": "results/learning/global_pinn/C26_B34_wcr08_v1_train/B_N034_seed34567_steps10000/checkpoint.pt",
+  "checkpoint_sha256": "b2e3dd84fc87d323463e05f2c2fb3fc645a2a0eba36d52f35f86a9bbc5ae3509",
+  "projection": "ci_final = max(0, ci_raw)",
+  "cr_transformation": "identity",
+  "model_weights_modified": false,
+  "modes_recomputed_after_projection": false,
+  "pde_residual_revalidated_after_projection": false,
+  "projection_module": "code/models/kh_growth_output_projection_v1.py",
+  "projection_module_sha256": "24ae93a5e561e1a03876005189170f07070da27f45481983617c6381f36d338f",
+  "holdout_points": 5369,
+  "full_domain_points": 5403,
+  "raw_negative_count": 28,
+  "projected_negative_count": 0,
+  "reference_ci_min_at_corrected_points": 3.936873935455632e-05,
+  "reference_ci_max_at_corrected_points": 8.923478950390452e-05,
+  "raw_spectral_mean": 0.015248185177618846,
+  "final_spectral_mean": 0.015248116997716032,
+  "raw_spectral_max": 0.04480984345582261,
+  "final_spectral_max": 0.04480984345582261,
+  "raw_ci_mae": 0.003918782809267371,
+  "final_ci_mae": 0.003917417350630487,
+  "spectral_pass": true,
+  "modal_pass_on_original_modes": true,
+  "nonnegative_output_pass": true,
+  "input_sources": [
+    {
+      "seed": 12345,
+      "raw_audit": "results/learning/global_pinn/C26_B34_wcr08_v1_audit/B_N034_seed12345_steps10000/pointwise.csv",
+      "raw_audit_sha256": "0c66b57dfbb169d611192d26540a6d1962327adb70e35dba8336a90a894a57ee",
+      "projected_audit": "results/learning/global_pinn/FINAL_AB_B_PROJECTION_V1/B_N034_seed12345_steps10000/pointwise_projected.csv",
+      "projected_audit_sha256": "cdb5009f298e153379797d8d2a17cafaac57f8422a58d6156eb7446cee3bc74a"
+    },
+    {
+      "seed": 23456,
+      "raw_audit": "results/learning/global_pinn/C26_B34_wcr08_v1_audit/B_N034_seed23456_steps10000/pointwise.csv",
+      "raw_audit_sha256": "4f8ffc9bd6d1f173c763bbd727965dfdb3f1abc7b39035d1eca1865c87b28707",
+      "projected_audit": "results/learning/global_pinn/FINAL_AB_B_PROJECTION_V1/B_N034_seed23456_steps10000/pointwise_projected.csv",
+      "projected_audit_sha256": "2ca775f7d697ea73a4933e8ae603bc81e8a2082227190ec62f965dddb845d046"
+    },
+    {
+      "seed": 34567,
+      "raw_audit": "results/learning/global_pinn/C26_B34_wcr08_v1_audit/B_N034_seed34567_steps10000/pointwise.csv",
+      "raw_audit_sha256": "7d691a2d82804cc643a4cc2de0122d8834a17b4e7fd1e7eceee9839f92353573",
+      "projected_audit": "results/learning/global_pinn/FINAL_AB_B_PROJECTION_V1/B_N034_seed34567_steps10000/pointwise_projected.csv",
+      "projected_audit_sha256": "3b0c2ae3161331467240cd3b8c2c303fb9b44bcfde5d59baae5845bde72eacbd"
+    }
+  ]
+}

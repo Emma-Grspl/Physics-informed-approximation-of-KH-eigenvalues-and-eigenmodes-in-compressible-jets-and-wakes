@@ -1,0 +1,11 @@
+# Scientific binary artefacts are stored through Git LFS.
+*.npz filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+*.ckpt filter=lfs diff=lfs merge=lfs -text
+*.sqlite filter=lfs diff=lfs merge=lfs -text
+# Four retained text manifests exceed GitHub's regular-file limit.
+reproduction/stage/_release/evidence/PARTIII_ARCHIVE_AUDIT_V1_20261214_154412/RESOLUTION.csv filter=lfs diff=lfs merge=lfs -text
+documentation/provenance/earlier_mac/PARTIII_HARMONIZATION_AUDIT_V1_20261215_141810/REVIEW/MANIFEST_REFERENCES.csv filter=lfs diff=lfs merge=lfs -text
+documentation/provenance/earlier_mac_unique/documentation/PARTIII_HARMONIZATION_AUDIT_V1_20261215_141810/REVIEW/MANIFEST_REFERENCES.csv filter=lfs diff=lfs merge=lfs -text
+documentation/consolidation/HISTORICAL_REMOTE_ARCHIVE_INDEX.csv filter=lfs diff=lfs merge=lfs -text

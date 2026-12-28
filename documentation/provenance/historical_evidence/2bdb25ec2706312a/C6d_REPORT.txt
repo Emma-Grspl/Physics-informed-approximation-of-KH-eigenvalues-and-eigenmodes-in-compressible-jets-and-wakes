@@ -1,0 +1,24 @@
+C6d — complete jet growth ridges
+========================================================================
+
+A canonical rows: 39
+B canonical rows: 74
+
+B terminal interpretation:
+  last certified Mach : 1.493
+  alpha ridge bracket : [0.050, 0.051]
+  first unresolved    : 1.494
+  interpretation      : numerical resolution front only
+
+Sonic join audit:
+branch  alpha_sub_M1  alpha_sup_M1  abs_delta_alpha_M1  omega_sub_M1  omega_sup_M1  abs_delta_omega_M1  rel_delta_omega_M1  slope_alpha_left  slope_alpha_right  slope_omega_left  slope_omega_right  slope_alpha_relative_jump  slope_omega_relative_jump  overlap_alpha_pass  overlap_omega_pass  alpha_slope_pass  omega_slope_pass  sonic_join_pass
+     A      0.836131      0.836141            0.000009      0.142505      0.142505        2.139334e-08        1.501236e-07         -0.131830          -0.138896         -0.033314          -0.034487                   0.050873                   0.034019                True                True              True              True             True
+     B      0.338239      0.338239            0.000000      0.022398      0.022398        0.000000e+00        0.000000e+00         -0.343187          -0.357958         -0.044104          -0.046086                   0.041265                   0.043011                True                True              True              True             True
+
+Global diagnostics:
+branch  Mach_min  Mach_max_resolved  n_numeric  max_positive_step_alpha  max_positive_step_omega  first_unresolved_Mach
+     A       0.0              1.900         39                      0.0            -4.924225e-05                    NaN
+     B       0.0              1.493         73                      0.0            -7.389260e-07                  1.494
+
+SONIC VERDICT: PASS
+A dedicated C7 sonic refinement is not numerically motivated by the current ridge data.

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_RECOVERY_153_V1/recover.py", line 64, in <module>
+    a=argparse.ArgumentParser();a.add_argument('mode',choices=['retry','report']);x=a.parse_args();main(x.mode,Path(os.environ['KIT']).resolve(),Path(os.environ['OUT']).resolve())
+                                                                                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_RECOVERY_153_V1/recover.py", line 50, in main
+    b.commit=declared_commit;b.shooting_worker(out,153)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_CPU_BENCHMARK_V1/bench.py", line 351, in shooting_worker
+    compare_shooting(result,x,arrays,j)
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_RECOVERY_153_V1/recover.py", line 26, in check
+    b.need(rawp<=1e-6 and dp<=1e-6,'pressure replay exceeds unchanged P3 limit')
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_CPU_BENCHMARK_V1/bench.py", line 17, in need
+    if not bool(ok):raise RuntimeError('P3_STOP: '+str(msg))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: P3_STOP: pressure replay exceeds unchanged P3 limit

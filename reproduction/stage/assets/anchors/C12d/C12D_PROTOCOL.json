@@ -1,0 +1,74 @@
+{
+  "stage": "C12d_anchor_ablation_protocol",
+  "purpose": "determine the minimum number of joint spectral+modal anchors required for a global physics-informed model on each physical branch",
+  "reference": {
+    "spectral": "classical_ref/spectral/C11/reference_jet_all_full.csv",
+    "modal_index": "classical_ref/modal/C11/C11_MODAL_INDEX.csv",
+    "status": "C11 CLOSED / PASS"
+  },
+  "branches": [
+    "A",
+    "B"
+  ],
+  "model_strategy": "one global PINN per physical branch; no domain decomposition in the baseline ablation",
+  "anchor_definition": "one (Mach, alpha) location jointly supervising cr_ref, ci_ref and the full canonical pressure mode p_ref(y)",
+  "budgets": [
+    16,
+    32,
+    48,
+    64,
+    96,
+    128
+  ],
+  "nested_anchor_sets": true,
+  "screening": {
+    "seed": 12345,
+    "purpose": "first-pass comparison of all anchor budgets under identical training settings"
+  },
+  "confirmation": {
+    "seeds": [
+      12345,
+      23456,
+      34567
+    ],
+    "purpose": "repeat only the smallest passing budget and adjacent budgets after screening"
+  },
+  "fixed_across_budget_ablation": [
+    "network architecture",
+    "physics collocation strategy",
+    "number of physics points",
+    "boundary-condition sampling",
+    "optimizer",
+    "learning-rate schedule",
+    "number of optimization steps",
+    "loss definitions",
+    "loss weights",
+    "initialization seed during screening",
+    "evaluation reference"
+  ],
+  "evaluation": {
+    "primary_set": "all C11 points of the branch that are not anchors for that run",
+    "spectral_metrics": [
+      "cr MAE",
+      "cr max absolute error",
+      "ci MAE",
+      "ci max absolute error"
+    ],
+    "modal_metrics": [
+      "phase-invariant pressure relL2",
+      "normalized pressure overlap",
+      "mean",
+      "p95",
+      "max/min as applicable"
+    ],
+    "regional_audits": [
+      "low alpha",
+      "near sonic Mach=1",
+      "supersonic",
+      "support boundary",
+      "high-complexity regions"
+    ]
+  },
+  "selection_rule": "select the smallest anchor budget that satisfies the final spectral and modal accuracy criteria; do not select the budget solely from the C12c IDW proxy",
+  "domain_decomposition_policy": "only test MoE/XPINN/domain decomposition after the global-PINN baseline, and compare at equal total classical-anchor budget"
+}

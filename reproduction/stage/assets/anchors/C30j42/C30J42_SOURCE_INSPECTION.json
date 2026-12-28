@@ -1,0 +1,536 @@
+{
+  "files_sha256": {
+    "code/scripts/classical/c11a_produce_pressure_modes.py": "309003189410bc370c64f5b7156045d569bd6c75701360bbdcb1520fa9d5a706",
+    "code/scripts/classical/c11f_produce_recovered_modes.py": "b5ab755e95479b21eea11827cf541f54533f4c359fb0dd9447c79cc2700efbbd",
+    "code/scripts/classical/c11a_build_modal_manifest.py": "2dff1fe63e0e62b02050d0f7148bdaf11ba1aac4b7454de328f35baee6914655",
+    "code/src/classical_solver/riccati_shooting.py": "bf1585dffe600c20cd7ae243d1de3e0fa6ad2b8f4ddc6685e3e6622203301298",
+    "code/src/classical_solver/modal_reconstruction.py": "2a0851b451025accfbfb233f4d97c64d975910da014b933b7a50a1fbbac72724",
+    "code/src/classical_solver/mode_symmetry.py": "73046b8c7ccfbf9e0ef82d5fbd8a280f3a79659a88bfe9010820dcca93d5c95f",
+    "code/src/base_flows/profiles.py": "3a1c02059fb6fb47af74470467753289b7fdea09a870ef9aa3efa5c4e92122f2",
+    "code/scripts/learning/c28s_train_relative_v1.py": "a54d0ebbacbc15ebe35917d421bab22b657203ffc4dcdbb371b6eacb2757097b",
+    "code/scripts/learning/c30f0_train_modehead_v1.py": "57526724cee476fbea9e5498d14ff3ee8c4a3d26c9eefa825ac5ff81f76cb16e",
+    "code/scripts/learning/c28s_spectral_audit_v2.py": "da1a894698a208f4bd6e06a3514c814a0f6f6a863b35acdc9145786deac863dc",
+    "code/scripts/learning/c28s_modal_audit_impl_wrel0200_v1.py": "2b03056e385d918770d600dc98a036f148cf4d3bb14573c4aa7a43766011ff81",
+    "code/scripts/learning/c28s_full_modal_audit_wrel0200_v1.py": "b95600c64e51a4b5cd56c7aa0b955718d9c929b654f4df30c44aa75f6c27a56b",
+    "code/scripts/learning/c30f0_spectral_audit_v1.py": "39d2cfe5197026555ae87a3990b3b7c37737615cb91d4e944624cf24b2fac215",
+    "code/scripts/learning/c30f0_modal_audit_impl_v1.py": "da8d5f3af86824a16dd051813ebed31a085986eeb28508748cb1be2427b71bb9",
+    "code/scripts/learning/c30f0_full_modal_audit_v1.py": "324c49d8aa2d85ec5a8bdd56105c298cad60588963471506275355d6a5fbd5bc",
+    "code/models/global_kh_pinn_A_corefactor_spectral_v1.py": "d897d791c47e44f4076970d1be7847d11f69cb365c37528b9aea1b163c9e610b",
+    "assets/anchors/C12d/C12D_ANCHORS_A_N030.csv": "16af7c2cc4c6dc5c9f549ef05a50a4889c3ac467f361c4889431adc0e2b9a1bf",
+    "assets/anchors/C30f1/C30F1_MODAL_CANDIDATES_A_N012_V1.csv": "9557b121215e33dcfa931a3ca4d0971943c38f8083a29074f5d5f3f240cd4057",
+    "assets/manifests/classical_global_v1/C11_MODAL_SLICE_MANIFEST.csv": "4f8ba5679bc792cb343ef9e6d7ab0ef775c9aa3f6d0bbc608c0365962d804830",
+    "assets/manifests/classical_global_v1/C11_MODAL_PRODUCTION_INDEX.csv": "5af98018b9cecbd7c93f5f286bbf2b348aa988dd095a7a151a58e8143b4ff0bc",
+    "code/scripts/hpc/C11a_modal_production.slurm": "6e021ea593138a4004753d709a879b3383304ab2ab3fb378547f04e5ddcefac6"
+  },
+  "ast_signatures": {
+    "code/scripts/classical/c11a_produce_pressure_modes.py": [
+      {
+        "name": "parse_args",
+        "lineno": 80,
+        "signature": ""
+      },
+      {
+        "name": "canonicalize",
+        "lineno": 112,
+        "signature": "frame, expected_parity"
+      },
+      {
+        "name": "produce_slice",
+        "lineno": 449,
+        "signature": "slice_info, spectrum, index, resume"
+      },
+      {
+        "name": "main",
+        "lineno": 966,
+        "signature": ""
+      }
+    ],
+    "code/scripts/classical/c11f_produce_recovered_modes.py": [
+      {
+        "name": "parse_args",
+        "lineno": 41,
+        "signature": ""
+      },
+      {
+        "name": "main",
+        "lineno": 65,
+        "signature": ""
+      }
+    ],
+    "code/scripts/classical/c11a_build_modal_manifest.py": [
+      {
+        "name": "main",
+        "lineno": 31,
+        "signature": ""
+      }
+    ],
+    "code/src/classical_solver/riccati_shooting.py": [
+      {
+        "name": "coefficients",
+        "lineno": 116,
+        "signature": "y: float | np.ndarray, *, Mach: float, c: complex, base_flow: BaseFlowProtocol"
+      },
+      {
+        "name": "asymptotic_gamma",
+        "lineno": 146,
+        "signature": "*, side: str, Mach: float, alpha: float, c: complex, base_flow: BaseFlowProtocol"
+      },
+      {
+        "name": "gamma_rhs",
+        "lineno": 217,
+        "signature": "y: float, state: np.ndarray, *, Mach: float, alpha: float, c: complex, base_flow: BaseFlowProtocol"
+      },
+      {
+        "name": "endpoint_gamma",
+        "lineno": 269,
+        "signature": "*, side: str, Mach: float, alpha: float, c: complex, settings: SolverSettings, method: str, base_flow: BaseFlowProtocol"
+      },
+      {
+        "name": "matching_residual",
+        "lineno": 359,
+        "signature": "*, Mach: float, alpha: float, c: complex, base_flow: BaseFlowProtocol, settings: SolverSettings=DEFAULT_FALLBACKS[0], method: str='DOP853'"
+      },
+      {
+        "name": "solver_parameterization",
+        "lineno": 565,
+        "signature": "seed_ci: float, config: dict[str, Any]"
+      },
+      {
+        "name": "solve_once",
+        "lineno": 592,
+        "signature": "*, Mach: float, alpha: float, seed_cr: float, seed_ci: float, settings: SolverSettings, config: dict[str, Any], base_flow: BaseFlowProtocol, parameterization: str | None=None"
+      },
+      {
+        "name": "fallback_settings",
+        "lineno": 1035,
+        "signature": "config: dict[str, Any]"
+      },
+      {
+        "name": "solve_with_fallbacks",
+        "lineno": 1062,
+        "signature": "*, Mach: float, alpha: float, seed_cr: float, seed_ci: float, config: dict[str, Any], base_flow: BaseFlowProtocol"
+      }
+    ],
+    "code/src/classical_solver/modal_reconstruction.py": [
+      {
+        "name": "rhs_kappa_q_modulus",
+        "lineno": 26,
+        "signature": "y: float, state: np.ndarray, *, Mach: float, alpha: float, c: complex, base_flow: BaseFlowProtocol"
+      },
+      {
+        "name": "make_eval_grid",
+        "lineno": 94,
+        "signature": "start: float, stop: float, dy: float"
+      },
+      {
+        "name": "integrate_branch",
+        "lineno": 123,
+        "signature": "*, side: str, Mach: float, alpha: float, c: complex, settings: SolverSettings, output_dy: float, method: str, base_flow: BaseFlowProtocol"
+      },
+      {
+        "name": "reconstruct_mode",
+        "lineno": 263,
+        "signature": "left: dict[str, Any], right: dict[str, Any]"
+      },
+      {
+        "name": "_interp_complex",
+        "lineno": 499,
+        "signature": "x_new: np.ndarray, x: np.ndarray, z: np.ndarray"
+      },
+      {
+        "name": "parity_diagnostics",
+        "lineno": 520,
+        "signature": "frame: pd.DataFrame, *, core_y: float=10.0, n_samples: int=2001"
+      }
+    ],
+    "code/src/classical_solver/mode_symmetry.py": [
+      {
+        "name": "_interp_complex",
+        "lineno": 7,
+        "signature": "x_new: np.ndarray, x: np.ndarray, z: np.ndarray"
+      },
+      {
+        "name": "classify_pressure_parity_from_center",
+        "lineno": 18,
+        "signature": "frame: pd.DataFrame"
+      },
+      {
+        "name": "symmetrize_mode_from_positive_half",
+        "lineno": 102,
+        "signature": "frame: pd.DataFrame, *, parity: str"
+      }
+    ],
+    "code/src/base_flows/profiles.py": [
+      {
+        "name": "_stable_sech2",
+        "lineno": 11,
+        "signature": "y: ArrayLike"
+      }
+    ],
+    "code/scripts/learning/c28s_train_relative_v1.py": [
+      {
+        "name": "T",
+        "lineno": 78,
+        "signature": "x, device"
+      },
+      {
+        "name": "load_anchors",
+        "lineno": 86,
+        "signature": "branch, budget"
+      },
+      {
+        "name": "modal_loss",
+        "lineno": 193,
+        "signature": "model, M_anchor, alpha_anchor, yref, Pref, modal_indices, device"
+      },
+      {
+        "name": "full_anchor_mode_metrics",
+        "lineno": 293,
+        "signature": "model, M_anchor, alpha_anchor, yref, Pref, device"
+      },
+      {
+        "name": "main",
+        "lineno": 413,
+        "signature": ""
+      }
+    ],
+    "code/scripts/learning/c30f0_train_modehead_v1.py": [
+      {
+        "name": "T",
+        "lineno": 78,
+        "signature": "x, device"
+      },
+      {
+        "name": "load_anchors",
+        "lineno": 86,
+        "signature": "branch, budget"
+      },
+      {
+        "name": "modal_loss",
+        "lineno": 193,
+        "signature": "model, M_anchor, alpha_anchor, yref, Pref, modal_indices, device"
+      },
+      {
+        "name": "full_anchor_mode_metrics",
+        "lineno": 293,
+        "signature": "model, M_anchor, alpha_anchor, yref, Pref, device"
+      },
+      {
+        "name": "main",
+        "lineno": 413,
+        "signature": ""
+      }
+    ],
+    "code/scripts/learning/c28s_spectral_audit_v2.py": [
+      {
+        "name": "sha",
+        "lineno": 28,
+        "signature": "p"
+      },
+      {
+        "name": "evaluate",
+        "lineno": 32,
+        "signature": "model, data, device"
+      },
+      {
+        "name": "summarize",
+        "lineno": 69,
+        "signature": "z"
+      },
+      {
+        "name": "main",
+        "lineno": 92,
+        "signature": ""
+      }
+    ],
+    "code/scripts/learning/c28s_modal_audit_impl_wrel0200_v1.py": [
+      {
+        "name": "sha256",
+        "lineno": 39,
+        "signature": "path"
+      },
+      {
+        "name": "main",
+        "lineno": 54,
+        "signature": ""
+      }
+    ],
+    "code/scripts/learning/c28s_full_modal_audit_wrel0200_v1.py": [
+      {
+        "name": "FinalGlobalKHPINN",
+        "lineno": 41,
+        "signature": "*args, **kwargs"
+      },
+      {
+        "name": "final_read_csv",
+        "lineno": 95,
+        "signature": "path, *args, **kwargs"
+      }
+    ],
+    "code/scripts/learning/c30f0_spectral_audit_v1.py": [
+      {
+        "name": "sha",
+        "lineno": 28,
+        "signature": "p"
+      },
+      {
+        "name": "evaluate",
+        "lineno": 32,
+        "signature": "model, data, device"
+      },
+      {
+        "name": "summarize",
+        "lineno": 69,
+        "signature": "z"
+      },
+      {
+        "name": "main",
+        "lineno": 92,
+        "signature": ""
+      }
+    ],
+    "code/scripts/learning/c30f0_modal_audit_impl_v1.py": [
+      {
+        "name": "sha256",
+        "lineno": 39,
+        "signature": "path"
+      },
+      {
+        "name": "main",
+        "lineno": 54,
+        "signature": ""
+      }
+    ],
+    "code/scripts/learning/c30f0_full_modal_audit_v1.py": [
+      {
+        "name": "FinalGlobalKHPINN",
+        "lineno": 41,
+        "signature": "*args, **kwargs"
+      },
+      {
+        "name": "final_read_csv",
+        "lineno": 95,
+        "signature": "path, *args, **kwargs"
+      }
+    ],
+    "code/models/global_kh_pinn_A_corefactor_spectral_v1.py": []
+  },
+  "schemas": {
+    "assets/anchors/C12d/C12D_ANCHORS_A_N030.csv": {
+      "columns": [
+        "anchor_order",
+        "global_index",
+        "branch",
+        "Mach",
+        "alpha",
+        "cr_ref",
+        "ci_ref",
+        "modal_slice_file",
+        "modal_row_in_slice",
+        "modal_source",
+        "selection_reason",
+        "diagnostic_complexity_score",
+        "near_sonic",
+        "low_alpha",
+        "support_boundary"
+      ],
+      "first_three_rows": [
+        {
+          "anchor_order": "1",
+          "global_index": "0",
+          "branch": "A",
+          "Mach": "0.0",
+          "alpha": "0.001",
+          "cr_ref": "0.001007390148915",
+          "ci_ref": "0.0257608908153426",
+          "modal_slice_file": "mode_pressure_A_slice_0000.npz",
+          "modal_row_in_slice": "0",
+          "modal_source": "C11a_original",
+          "selection_reason": "geometry_corner_lowM_lowa",
+          "diagnostic_complexity_score": "0.5432747002712873",
+          "near_sonic": "False",
+          "low_alpha": "True",
+          "support_boundary": "True"
+        },
+        {
+          "anchor_order": "2",
+          "global_index": "156",
+          "branch": "A",
+          "Mach": "0.0",
+          "alpha": "1.998",
+          "cr_ref": "0.6663292423565288",
+          "ci_ref": "0.0002218997642736",
+          "modal_slice_file": "mode_pressure_A_slice_0000.npz",
+          "modal_row_in_slice": "156",
+          "modal_source": "C11a_original",
+          "selection_reason": "geometry_corner_lowM_higha",
+          "diagnostic_complexity_score": "0.0142644613634374",
+          "near_sonic": "False",
+          "low_alpha": "False",
+          "support_boundary": "True"
+        },
+        {
+          "anchor_order": "3",
+          "global_index": "3556",
+          "branch": "A",
+          "Mach": "1.9",
+          "alpha": "0.05",
+          "cr_ref": "0.0532811166060829",
+          "ci_ref": "0.1684480594067873",
+          "modal_slice_file": "mode_pressure_A_slice_0038.npz",
+          "modal_row_in_slice": "0",
+          "modal_source": "C11a_original",
+          "selection_reason": "geometry_corner_highM_lowa",
+          "diagnostic_complexity_score": "0.6419882733875908",
+          "near_sonic": "False",
+          "low_alpha": "True",
+          "support_boundary": "True"
+        }
+      ],
+      "size_bytes": 5165
+    },
+    "assets/anchors/C30f1/C30F1_MODAL_CANDIDATES_A_N012_V1.csv": {
+      "columns": [
+        "candidate_id",
+        "Mach",
+        "alpha",
+        "branch",
+        "role"
+      ],
+      "first_three_rows": [
+        {
+          "candidate_id": "0",
+          "Mach": "1.675",
+          "alpha": "1.025",
+          "branch": "A",
+          "role": "modal_training_candidate"
+        },
+        {
+          "candidate_id": "1",
+          "Mach": "1.675",
+          "alpha": "1.075",
+          "branch": "A",
+          "role": "modal_training_candidate"
+        },
+        {
+          "candidate_id": "2",
+          "Mach": "1.675",
+          "alpha": "1.125",
+          "branch": "A",
+          "role": "modal_training_candidate"
+        }
+      ],
+      "size_bytes": 530
+    },
+    "assets/manifests/classical_global_v1/C11_MODAL_SLICE_MANIFEST.csv": {
+      "columns": [
+        "slice_id",
+        "branch",
+        "Mach",
+        "start_row",
+        "stop_row",
+        "n_modes",
+        "alpha_min",
+        "alpha_max",
+        "slice_file"
+      ],
+      "first_three_rows": [
+        {
+          "slice_id": "0",
+          "branch": "A",
+          "Mach": "0.0",
+          "start_row": "0",
+          "stop_row": "157",
+          "n_modes": "157",
+          "alpha_min": "0.001",
+          "alpha_max": "1.998",
+          "slice_file": "mode_pressure_A_slice_0000.npz"
+        },
+        {
+          "slice_id": "1",
+          "branch": "A",
+          "Mach": "0.05",
+          "start_row": "157",
+          "stop_row": "314",
+          "n_modes": "157",
+          "alpha_min": "0.001",
+          "alpha_max": "1.998",
+          "slice_file": "mode_pressure_A_slice_0001.npz"
+        },
+        {
+          "slice_id": "2",
+          "branch": "A",
+          "Mach": "0.1",
+          "start_row": "314",
+          "stop_row": "470",
+          "n_modes": "156",
+          "alpha_min": "0.001",
+          "alpha_max": "1.997",
+          "slice_file": "mode_pressure_A_slice_0002.npz"
+        }
+      ],
+      "size_bytes": 7411
+    },
+    "assets/manifests/classical_global_v1/C11_MODAL_PRODUCTION_INDEX.csv": {
+      "columns": [
+        "mode_row",
+        "global_index",
+        "branch",
+        "Mach",
+        "alpha",
+        "cr",
+        "ci",
+        "expected_parity",
+        "slice_id",
+        "slice_file",
+        "row_in_slice"
+      ],
+      "first_three_rows": [
+        {
+          "mode_row": "0",
+          "global_index": "0",
+          "branch": "A",
+          "Mach": "0.0",
+          "alpha": "0.001",
+          "cr": "0.001007390148915",
+          "ci": "0.0257608908153426",
+          "expected_parity": "odd",
+          "slice_id": "0",
+          "slice_file": "mode_pressure_A_slice_0000.npz",
+          "row_in_slice": "0"
+        },
+        {
+          "mode_row": "1",
+          "global_index": "1",
+          "branch": "A",
+          "Mach": "0.0",
+          "alpha": "0.002",
+          "cr": "0.0020182990937788",
+          "ci": "0.0363537444482236",
+          "expected_parity": "odd",
+          "slice_id": "0",
+          "slice_file": "mode_pressure_A_slice_0000.npz",
+          "row_in_slice": "1"
+        },
+        {
+          "mode_row": "2",
+          "global_index": "2",
+          "branch": "A",
+          "Mach": "0.0",
+          "alpha": "0.003",
+          "cr": "0.0030301271386073",
+          "ci": "0.0444315514372309",
+          "expected_parity": "odd",
+          "slice_id": "0",
+          "slice_file": "mode_pressure_A_slice_0000.npz",
+          "row_in_slice": "2"
+        }
+      ],
+      "size_bytes": 889943
+    },
+    "classical_ref/spectral/C10/reference_jet_all_full.csv": {
+      "missing": true
+    }
+  },
+  "collection_purpose": "exact C30-J42 adapters; no checkpoint or NPZ included"
+}

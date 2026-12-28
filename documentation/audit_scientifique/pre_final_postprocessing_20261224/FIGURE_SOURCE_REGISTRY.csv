@@ -1,0 +1,9 @@
+figure_id,purpose,source_paths,population_or_grid,article_location,required_caveat,status
+F1,physical support and C52 reference coverage,results/classical_references/PARTIII_P2_CLASSICAL_FULL_RUN_V1_20261216; assets/manifests,"2,000 points, A/B",main results,"support is retained support, not global domain",READY_SOURCE
+F2,direct spectral/modal accuracy,results/direct_predictions/PARTIII_P2_DIRECT_PREDICTIONS_RUN_V1_20261218/FINAL; C54 reports,"9,000 direct predictions",main results,frozen supported evaluation; model development history,READY_SOURCE
+F3,shooting convergence and failure attribution,results/shooting/PARTIII_P2_SHOOTING_RUN_V1_20261219/FINAL,"27,000 logical lines / 26,055 physical",main + supplement,keep five PINN failures and method-specific denominators,READY_SOURCE
+F4,P3 timing,results/benchmarks/PARTIII_P3_CPU_BENCHMARK_RUN_V1_20261220/FINAL/TIMINGS.csv; results/benchmarks/PARTIII_P3_CPU_BENCHMARK_RUN_V1_20261220/FINAL/SHOOTING_PANEL_SUMMARY_WITHOUT_11805.csv,"6,048 repeats + 217 warmups",main timing,11805 excluded/flagged; CPU scope only,READY_AFTER_POSTPROCESS
+F5,P9 paired ablation,results/ablations/PARTIII_P9_MATCHED_ABLATION_RUN_V1_20261223/FINAL,"9 pairs, 18 arms, 30 trainings",main/supplement,no test selection; retain unfavorable arms,READY_SOURCE
+F6,P10 interface/seam,results/interface/PARTIII_P10_INTERFACE_RUN_V1_20261222/FINAL,"1,248 grid / 1,234 supported / 618 seam",supplement,agreement is not continuity certification,READY_SOURCE
+F7,P11 cost ledger,results/computational_cost/PARTIII_P11_COST_AUDIT_RUN_V1_2_20261222,three versions/scenarios,supplement,no complete break-even or global speedup,READY_AFTER_POSTPROCESS
+F8,KH comparison,ARTICLE_KH/documentation/cross_regime_audit/KH_SUBSONIC_SUPERSONIC_PROTOCOL_MATRIX_V2.csv; KH_CROSS_REGIME_PROTOCOL_AUDIT_V2.md,regime-specific,supplement,do not pool rates/timings or say only Mach changes,READY_SOURCE

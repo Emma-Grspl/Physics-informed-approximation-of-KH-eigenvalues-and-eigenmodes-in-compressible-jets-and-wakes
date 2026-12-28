@@ -1,0 +1,30 @@
+{
+  "stage": "C10d_output_grid_convergence",
+  "status": "CLOSED_PASS",
+  "selected_output_dy": 0.04,
+  "reference_output_dy": 0.005,
+  "selection_target": "complex_pressure_mode_p_y",
+  "criteria": {
+    "pressure_relative_L2": 0.001,
+    "one_minus_pressure_overlap": 1e-05
+  },
+  "observed_at_selected_output_dy": {
+    "max_pressure_relative_L2": 0.0007227572520773,
+    "min_pressure_overlap": 0.9999999993664208,
+    "n_points": 67,
+    "n_success": 67
+  },
+  "pressure_prime": {
+    "role": "diagnostic_only",
+    "reason": "The final C10 modal target is pressure p(y). Pressure-prime comparisons are contaminated for odd-pressure branch A by the Riccati reconstruction near the pressure node p(0)=0 and are therefore not used to select the storage grid."
+  },
+  "frozen_modal_numerics": {
+    "extent": 15.0,
+    "matching_y": 1.0,
+    "max_step": 0.4,
+    "rtol": 1e-12,
+    "atol": 1e-14,
+    "output_dy": 0.04,
+    "method": "DOP853"
+  }
+}

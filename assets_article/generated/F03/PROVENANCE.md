@@ -1,0 +1,5 @@
+# F03 provenance and caption
+
+Sources: `FINAL_TRAIN_COORDINATES.csv`, P11 `FINAL/ANCHOR_BUDGETS.csv`, C11 A/B support files, P10 `PROTOCOL.json`, the model registry and Branch-B development provenance. Panel (a) plots the 27 unique A27 training-anchor coordinates on C11-A. Panel (b) plots unique B46/B50 coordinates on C11-B and assigns them with the frozen B-only router alpha <= 0.1 -> expert 0 and alpha > 0.1 -> expert 1. Panel (c) reports unique budgets, expert assignments and shared expert-coordinate counts; shared coordinates are included in both expert assignment totals.
+
+Caption: *Neural surrogate construction and expert partitioning. A27 and B46/B50 are shown as independent model constructions over their frozen C11 supports. The B-only partition follows the alpha=0.1 router; Mach-dependent support envelopes are not router transitions. Counts distinguish unique training coordinates, expert assignments and shared coordinates. Geometry, support, architectures and partition choices were informed by development; local interface diagnostics do not certify global continuity between B experts.*

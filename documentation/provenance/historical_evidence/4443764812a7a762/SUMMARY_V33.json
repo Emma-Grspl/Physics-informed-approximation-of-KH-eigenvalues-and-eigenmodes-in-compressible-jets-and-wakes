@@ -1,0 +1,126 @@
+{
+  "V19_reference": "4000 VALIDEE; classical reference errors not reported",
+  "branches": {
+    "A": {
+      "csv_sha256": "86327c798f302be5695944977ab171e78659afc8c76c06511d0e2a51ec53c430",
+      "modal_phase_l2_on_numeric_qc": {
+        "max": 1.427031382626594e-07,
+        "mean": 4.842577389696982e-09,
+        "n": 1347,
+        "p50": 4.731506629542746e-12,
+        "p95": 3.055782715486879e-08
+      },
+      "n_numeric_qc": 1347,
+      "n_points": 2000,
+      "n_target_eigenpair_match": 1347,
+      "n_wrong_root_but_numeric_qc": 0,
+      "spectral_abs_on_numeric_qc": {
+        "max": 3.2044570402516285e-10,
+        "mean": 5.47777344028313e-12,
+        "n": 1347,
+        "p50": 2.3777405411913745e-12,
+        "p95": 9.81078517063175e-12
+      },
+      "spectral_rel_on_numeric_qc": {
+        "max": 4.819292070682324e-10,
+        "mean": 9.534698933990779e-12,
+        "n": 1347,
+        "p50": 4.684443911497444e-12,
+        "p95": 1.7945473853635097e-11
+      },
+      "target_success_fraction": 0.6735,
+      "time_all_points_ms": {
+        "max": 180870.9556715,
+        "mean": 3788.45768157525,
+        "n": 2000,
+        "p50": 3127.5669822500004,
+        "p95": 5324.6741801749995
+      },
+      "time_target_only_ms": {
+        "max": 105411.43604999999,
+        "mean": 3971.441129727543,
+        "n": 1347,
+        "p50": 3241.9858905,
+        "p95": 5625.141413700001
+      }
+    },
+    "B": {
+      "csv_sha256": "7754c1f44ebc4f593a5f6e70b1118c9e2c2729d6198738fa705f4fdc81307dae",
+      "modal_phase_l2_on_numeric_qc": {
+        "max": 5.713825133898197e-09,
+        "mean": 2.3456271735320327e-11,
+        "n": 981,
+        "p50": 4.637171913556167e-13,
+        "p95": 2.430001448552897e-11
+      },
+      "n_numeric_qc": 981,
+      "n_points": 2000,
+      "n_target_eigenpair_match": 981,
+      "n_wrong_root_but_numeric_qc": 0,
+      "spectral_abs_on_numeric_qc": {
+        "max": 1.3657677302575305e-08,
+        "mean": 4.586840360042135e-11,
+        "n": 981,
+        "p50": 9.887294133925406e-13,
+        "p95": 4.5504360156133954e-11
+      },
+      "spectral_rel_on_numeric_qc": {
+        "max": 2.0481013646858502e-08,
+        "mean": 6.869941090996198e-11,
+        "n": 981,
+        "p50": 1.4367406608112986e-12,
+        "p95": 6.823090615986532e-11
+      },
+      "target_success_fraction": 0.4905,
+      "time_all_points_ms": {
+        "max": 109899.304274,
+        "mean": 7787.166019435249,
+        "n": 2000,
+        "p50": 2338.09421625,
+        "p95": 35637.50927884999
+      },
+      "time_target_only_ms": {
+        "max": 89355.007314,
+        "mean": 2385.2881962798165,
+        "n": 981,
+        "p50": 2010.3215985000002,
+        "p95": 3270.710191
+      }
+    }
+  },
+  "campaign": "C31_V33_V19_PINN_SEEDED_4000_V1",
+  "classical_historical_timing": {
+    "A": {
+      "latency_ms": {
+        "max": 249266.936267,
+        "mean": 6998.627152123686,
+        "n": 1997,
+        "p50": 3547.7000909999997,
+        "p95": 6114.444113199995
+      },
+      "n_matched": 1997,
+      "n_original_geometry_mismatch": 0,
+      "n_ref_values_accessed": 0,
+      "n_uncovered_of_2000": 3,
+      "note": "Historical V9 reference construction by continuation, source V9 only, not an autonomous fresh-start benchmark"
+    },
+    "B": {
+      "latency_ms": {
+        "max": 177361.917692,
+        "mean": 6062.486247228313,
+        "n": 1879,
+        "p50": 1856.203443,
+        "p95": 18433.8217084
+      },
+      "n_matched": 1879,
+      "n_original_geometry_mismatch": 0,
+      "n_ref_values_accessed": 0,
+      "n_uncovered_of_2000": 121,
+      "note": "Historical V9 reference construction by continuation, source V9 only, not an autonomous fresh-start benchmark"
+    }
+  },
+  "method": "C31 onepoint v2 root solver initialized with V20 PINN predicted eigenvalue",
+  "reused_legacy": false,
+  "success_definition": "numeric/parity/modal QC AND eigenvalue abs error <1e-5 AND phase modal L2 <7%",
+  "timing_caveat": "PINN spectral seed latency from separately measured V20 perpoint p50 added to numerical solver elapsed. Not an uninterrupted end-to-end stopwatch."
+}

@@ -1,0 +1,78 @@
+{
+  "branch": "B",
+  "campaign": "C31_V25_SEED_ROBUSTNESS_EVAL_V1",
+  "checkpoint": "results/learning/global_pinn/C26_B34_wcr08_v1_train/B_N034_seed12345_steps10000/checkpoint.pt",
+  "checkpoint_sha256": "83ec34058b001927920d0b91b28d2c7ddd88dbb9054f371d9f0ba7ad0153c52e",
+  "metrics": {
+    "branch": "B",
+    "checkpoint_sha256": "83ec34058b001927920d0b91b28d2c7ddd88dbb9054f371d9f0ba7ad0153c52e",
+    "ci_absolute_error": {
+      "max": 0.03900244970569133,
+      "mean": 0.005207404586321577,
+      "p50": 0.004908409772590843,
+      "p95": 0.009245792238367334
+    },
+    "cr_absolute_error": {
+      "max": 0.03829283398729055,
+      "mean": 0.011791147265446285,
+      "p50": 0.011188562276369773,
+      "p95": 0.022719212114419247
+    },
+    "global_accepted": false,
+    "modal_overlap": {
+      "max": 0.9999844460552388,
+      "mean": 0.9998083849838812,
+      "p50": 0.9999091682241098,
+      "p95": 0.999979564193965
+    },
+    "modal_phase_relative_l2": {
+      "max": 0.06415683327573735,
+      "mean": 0.021338574095874193,
+      "p50": 0.015107559231641917,
+      "p95": 0.05261526317530517
+    },
+    "n_ci_clipped": 48,
+    "n_finite": 2000,
+    "n_modal_phase_l2_below_5pct": 1847,
+    "n_nonfinite": 0,
+    "n_spectral_relative_below_2pct": 1075,
+    "n_strict_reference_match": 0,
+    "n_total": 2000,
+    "per_point_full_p50_ms": {
+      "max": 6.0660445,
+      "mean": 5.7295636837499995,
+      "p50": 5.7396910000000005,
+      "p95": 5.82765965
+    },
+    "per_point_full_p95_ms": {
+      "max": 9.213260199999999,
+      "mean": 5.89026516235,
+      "p50": 5.84627025,
+      "p95": 6.293951249999999
+    },
+    "per_point_spectrum_p50_ms": {
+      "max": 0.2707855,
+      "mean": 0.25629379399999996,
+      "p50": 0.255898,
+      "p95": 0.262625225
+    },
+    "per_point_spectrum_p95_ms": {
+      "max": 0.39749535,
+      "mean": 0.274666148375,
+      "p50": 0.27266645,
+      "p95": 0.29699426
+    },
+    "scored_csv_sha256": "7d729485327182d65ffd95b4ea343e72879f51011760f09caf1fa3f4ff2fbd83",
+    "seed": 12345,
+    "spectral_relative_error": {
+      "max": 0.05059968703848933,
+      "mean": 0.019667628407348054,
+      "p50": 0.018925248969168477,
+      "p95": 0.03452123263018826
+    },
+    "timing_definition": "warm CPU, torch float64, one thread, checkpoint loaded once/branch; per-point 3 unmeasured warmups, alternating spectrum/full timings; spectrum includes PyTorch overhead/input creation; full is historical V2 predict_full: 376-node model forward + separate spectrum call; reference reading/scoring excluded"
+  },
+  "n_repetitions": 50,
+  "reference": "C31 V19 frozen 2000 points; direct PINN V20 routines",
+  "seed": 12345
+}

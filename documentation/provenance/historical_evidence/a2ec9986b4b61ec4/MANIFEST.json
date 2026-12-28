@@ -1,0 +1,258 @@
+{
+  "budget": {
+    "modal": 50,
+    "spectral": 50,
+    "spectral_only": 0,
+    "unique_coordinates": 50
+  },
+  "difference_caveat": "Seed 34567 first difference at C41 spatial_adapter, six tensors; optimizer-level cause unestablished. All pointwise classifications equal.",
+  "environment": {
+    "loaded_modules": "cuda/11.8.0:nccl/2.18.5-1-cuda:cudnn/8.7.0.84-cuda:gcc/8.5.0:openmpi/4.1.5-cuda:intel-mkl/2020.4:magma/2.7.1-cuda:sox/14.4.2:sparsehash/2.0.3:libjpeg-turbo/2.1.3:ffmpeg/4.4.4:pytorch-gpu/py3/2.1.1",
+    "numpy": "1.24.4",
+    "pandas": "2.1.3",
+    "platform": "Linux-5.14.0-570.154.1.el9_6.x86_64-x86_64-with-glibc2.34",
+    "python": "3.11.6 | packaged by conda-forge | (main, Oct  3 2023, 10:40:35) [GCC 12.3.0]",
+    "scipy": "1.11.4",
+    "scope": "freeze_process_not_original_gpu_environment",
+    "torch": "2.1.1",
+    "torch_cuda": "11.8"
+  },
+  "files": 2485,
+  "historical_release_provenance_missing": [],
+  "historical_weights_used_for_canonical_training": false,
+  "mean_pct": 99.88333333333333,
+  "new_shooting": 0,
+  "new_training": 0,
+  "prediction_difference_seed34567": {
+    "0": {
+      "ci_max_abs": 0.0,
+      "cr_max_abs": 0.0,
+      "n": 1427,
+      "p_relative_L2": {
+        "max": 0.0002127346657296008,
+        "mean": 7.0614831794936035e-06,
+        "p95": 4.178591703359235e-05
+      },
+      "q_relative_L2": {
+        "max": 0.00966663749510658,
+        "mean": 0.0013382581552018236,
+        "p95": 0.006471854111079628
+      }
+    },
+    "1": {
+      "ci_max_abs": 0.0,
+      "cr_max_abs": 0.0,
+      "n": 573,
+      "p_relative_L2": {
+        "max": 0.0,
+        "mean": 0.0,
+        "p95": 0.0
+      },
+      "q_relative_L2": {
+        "max": 0.0,
+        "mean": 0.0,
+        "p95": 0.0
+      }
+    }
+  },
+  "python_open_audit_not_os_sandbox": true,
+  "reference_scope": "DEVELOPMENT_NOT_BLIND",
+  "rule": {
+    "development_ref_informed": true,
+    "hi": 1.25,
+    "kind": "MACH_SMOOTHSTEP_CI_ONLY",
+    "lo": 1.0
+  },
+  "sample_std_pct": 0.02886751345948785,
+  "scope": "executed N50 training/evaluation and direct preparation inputs; not a recursive freeze of all historical campaigns or installed software",
+  "seeds": [
+    {
+      "different_b0_tensors": [],
+      "eval_manifest_sha256": "c80d7f7b3d000ede67503ee9fe07277d8756527b99856983407dc5c890fd76a4",
+      "report": {
+        "accepted": true,
+        "budget": {
+          "modal": 50,
+          "spectral": 50,
+          "spectral_only": 0,
+          "unique_coordinates": 50
+        },
+        "checkpoint": "results/learning/global_pinn/B_CANONICAL_N050_REPLAY_V1/seed12345/03_N50_ISOLATED/Part_III/results/learning/global_pinn/C41_B50_B1_LOCAL_CI_V1/N050_seed12345/CANDIDATE.pt",
+        "checkpoint_sha256": "852bc1e5b330365eef4022b014dc99dfa959e252199641d550bb50d205e0379b",
+        "eval_manifest_sha256": "c80d7f7b3d000ede67503ee9fe07277d8756527b99856983407dc5c890fd76a4",
+        "historical_joint": 1998,
+        "joint": 1998,
+        "local_guard": true,
+        "modal": 2000,
+        "new_shooting": 0,
+        "off_anchor_guard": true,
+        "optimizer_steps": 0,
+        "pct": 99.9,
+        "reference_scope": "DEVELOPMENT_NOT_BLIND",
+        "rule": {
+          "development_ref_informed": true,
+          "hi": 1.25,
+          "kind": "MACH_SMOOTHSTEP_CI_ONLY",
+          "lo": 1.0
+        },
+        "same_joint_flags": true,
+        "seed": 12345,
+        "spectral": 1998,
+        "stage03_manifest_sha256": "4565822d6d07c0f5047290254ea20782df2c57234563a265ec707a4357850581",
+        "status": "CANONICAL_N50_EVAL_COMPLETE",
+        "tensor_comparison": {
+          "expert_0": {
+            "equal_tensors": 30,
+            "exact": true,
+            "max_abs_difference": 0.0,
+            "total_tensors": 30
+          },
+          "expert_1": {
+            "equal_tensors": 24,
+            "exact": true,
+            "max_abs_difference": 0.0,
+            "total_tensors": 24
+          },
+          "local_ci": {
+            "equal_tensors": 2,
+            "exact": true,
+            "max_abs_difference": 0.0,
+            "total_tensors": 2
+          }
+        }
+      },
+      "stage01_checkpoint_sha256": "b0c8441d769388f7a664a5fab74ef843e117b184d2c72939d3ec1000991153fb",
+      "stage02_checkpoint_sha256": "69813857a08fe74a1fc8e54b97b5388ddb5c6f54c80f376a4b464b5af3a70061",
+      "stage03_manifest_sha256": "4565822d6d07c0f5047290254ea20782df2c57234563a265ec707a4357850581"
+    },
+    {
+      "different_b0_tensors": [
+        "spatial_adapter.0.bias",
+        "spatial_adapter.0.weight",
+        "spatial_adapter.2.bias",
+        "spatial_adapter.2.weight",
+        "spatial_adapter.4.bias",
+        "spatial_adapter.4.weight"
+      ],
+      "eval_manifest_sha256": "c92faa4bcc303f06080c2bfd849ff9de632a71936be9be8acf04e66659dd51c5",
+      "report": {
+        "accepted": true,
+        "budget": {
+          "modal": 50,
+          "spectral": 50,
+          "spectral_only": 0,
+          "unique_coordinates": 50
+        },
+        "checkpoint": "results/learning/global_pinn/B_CANONICAL_N050_REPLAY_V1/seed34567/03_N50_ISOLATED/Part_III/results/learning/global_pinn/C41_B50_B1_LOCAL_CI_V1/N050_seed34567/CANDIDATE.pt",
+        "checkpoint_sha256": "37b38f432c31adff9d1b0b7e26cc99d3accb5d1ac9159d2572b071ee73a70ef1",
+        "eval_manifest_sha256": "c92faa4bcc303f06080c2bfd849ff9de632a71936be9be8acf04e66659dd51c5",
+        "historical_joint": 1997,
+        "joint": 1997,
+        "local_guard": true,
+        "modal": 1997,
+        "new_shooting": 0,
+        "off_anchor_guard": true,
+        "optimizer_steps": 0,
+        "pct": 99.85,
+        "reference_scope": "DEVELOPMENT_NOT_BLIND",
+        "rule": {
+          "development_ref_informed": true,
+          "hi": 1.25,
+          "kind": "MACH_SMOOTHSTEP_CI_ONLY",
+          "lo": 1.0
+        },
+        "same_joint_flags": true,
+        "seed": 34567,
+        "spectral": 2000,
+        "stage03_manifest_sha256": "258d94305cee22b03d8460a828a1f65241663c8414a254dde0d43ab5518294b8",
+        "status": "CANONICAL_N50_EVAL_COMPLETE",
+        "tensor_comparison": {
+          "expert_0": {
+            "equal_tensors": 24,
+            "exact": false,
+            "max_abs_difference": 0.0019860314629542852,
+            "total_tensors": 30
+          },
+          "expert_1": {
+            "equal_tensors": 24,
+            "exact": true,
+            "max_abs_difference": 0.0,
+            "total_tensors": 24
+          },
+          "local_ci": {
+            "equal_tensors": 2,
+            "exact": true,
+            "max_abs_difference": 0.0,
+            "total_tensors": 2
+          }
+        }
+      },
+      "stage01_checkpoint_sha256": "cb38d2f9882d8397b625e572b08b71cedef5c6545d9e8566916c71b667efed8a",
+      "stage02_checkpoint_sha256": "e5a79a77d5d227ff3208f395c83ea12e0f5b32b57a363eed4e5eadb65623418b",
+      "stage03_manifest_sha256": "258d94305cee22b03d8460a828a1f65241663c8414a254dde0d43ab5518294b8"
+    },
+    {
+      "different_b0_tensors": [],
+      "eval_manifest_sha256": "06565a12b9a3b0421e57f1aa19c4b8d628a5695c26ff2f1c12982165daee0f7f",
+      "report": {
+        "accepted": true,
+        "budget": {
+          "modal": 50,
+          "spectral": 50,
+          "spectral_only": 0,
+          "unique_coordinates": 50
+        },
+        "checkpoint": "results/learning/global_pinn/B_CANONICAL_N050_REPLAY_V1/seed54321/03_N50_ISOLATED/Part_III/results/learning/global_pinn/C41_B50_B1_LOCAL_CI_V1/N050_seed54321/CANDIDATE.pt",
+        "checkpoint_sha256": "7135192e666ccd16db7db02a31d6eb99a5f833c50e882a45a7c2cdbae76e4a13",
+        "eval_manifest_sha256": "06565a12b9a3b0421e57f1aa19c4b8d628a5695c26ff2f1c12982165daee0f7f",
+        "historical_joint": 1998,
+        "joint": 1998,
+        "local_guard": true,
+        "modal": 1998,
+        "new_shooting": 0,
+        "off_anchor_guard": true,
+        "optimizer_steps": 0,
+        "pct": 99.9,
+        "reference_scope": "DEVELOPMENT_NOT_BLIND",
+        "rule": {
+          "development_ref_informed": true,
+          "hi": 1.25,
+          "kind": "MACH_SMOOTHSTEP_CI_ONLY",
+          "lo": 1.0
+        },
+        "same_joint_flags": true,
+        "seed": 54321,
+        "spectral": 2000,
+        "stage03_manifest_sha256": "c4a102dde81d05929d685ecaf88d8bfdf93d562bc351388ca5b210755fe49151",
+        "status": "CANONICAL_N50_EVAL_COMPLETE",
+        "tensor_comparison": {
+          "expert_0": {
+            "equal_tensors": 30,
+            "exact": true,
+            "max_abs_difference": 0.0,
+            "total_tensors": 30
+          },
+          "expert_1": {
+            "equal_tensors": 24,
+            "exact": true,
+            "max_abs_difference": 0.0,
+            "total_tensors": 24
+          },
+          "local_ci": {
+            "equal_tensors": 2,
+            "exact": true,
+            "max_abs_difference": 0.0,
+            "total_tensors": 2
+          }
+        }
+      },
+      "stage01_checkpoint_sha256": "ffe483696c751a4ee210a908d4c417f631e0ac3d94cd9ae2c8d21c72b2fe1657",
+      "stage02_checkpoint_sha256": "ba8b28b3f8decb17fd1f83936fe58c439d42a8855036583563dca374b2d339a1",
+      "stage03_manifest_sha256": "c4a102dde81d05929d685ecaf88d8bfdf93d562bc351388ca5b210755fe49151"
+    }
+  ],
+  "source_repo": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III",
+  "stage02_historical_guard_caveat": "Some B42 intermediate parent guards were false; final N50 local and off-anchor guards passed for all seeds.",
+  "status": "CANONICAL_N50_DEVELOPMENT_FREEZE_V1",
+  "total_joint": 5993
+}

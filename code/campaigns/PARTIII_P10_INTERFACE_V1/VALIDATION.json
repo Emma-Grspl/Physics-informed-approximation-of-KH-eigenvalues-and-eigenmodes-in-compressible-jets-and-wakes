@@ -1,0 +1,17 @@
+{
+  "status": "LOCAL_TESTS_PASS",
+  "scope": "Geometry reconstruction using the actual sealed C11 coordinates; synthetic full-size worker and report using artificial predictions; syntax checks and mocked Slurm submission. No real checkpoint execution or Jean Zay submission.",
+  "frozen_geometry": {"mach_points":104,"alpha_levels":12,"grid_points":1248,"grid_supported":1234,"seam_supported":103,"P2_overlap_points":77,"P2_overlap_lower_route":5},
+  "expected": {"groups":6,"predictions":15900,"same_coordinate_pairs":7950,"crossing_rows":7488,"P2_reference_scores":924,"P2_routed_score_replays":462,"compact_review_probes_per_group":236},
+  "tests": [
+    "Exact geometry reconstructed from original SHA-bound C11 file",
+    "Complex pressure alignment is invariant to gauge and phase",
+    "Large disagreements and unsuccessful predictions do not become false passes",
+    "Synthetic full worker commits all rows, including a forced-expert prediction error without relabelling",
+    "Synthetic six-group report, all manifest artifact hashes checked",
+    "Correct original P2 reference grid tolerance and exact P2 scoring functions used",
+    "Matched crossing, overlap and interior control counts verified",
+    "Shell syntax and mocked single CPU job submission"
+  ],
+  "real_torch_checkpoint_test": false
+}

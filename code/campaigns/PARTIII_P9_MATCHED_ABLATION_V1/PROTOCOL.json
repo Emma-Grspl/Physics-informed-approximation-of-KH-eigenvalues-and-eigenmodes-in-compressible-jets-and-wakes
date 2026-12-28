@@ -1,0 +1,24 @@
+{
+  "status": "P9_MATCHED_PROTOCOL_FROZEN_BEFORE_PILOT",
+  "date": "2026-12-23",
+  "scope": "New paired scratch-training study of the physical-loss block; not replay of historical model selection, not comparison of matched historical training chains.",
+  "models": [{"model":"A27","seed":12345},{"model":"A27","seed":23456},{"model":"A27","seed":34567},{"model":"B46","seed":12345},{"model":"B46","seed":34567},{"model":"B46","seed":54321},{"model":"B50","seed":12345},{"model":"B50","seed":34567},{"model":"B50","seed":54321}],
+  "arms": ["DATA_ONLY","PINN"],
+  "seed_policy": "Set torch CPU seed to model seed+expert index; create one scratch state per expert and copy it bitwise into both arms. No historical fitted weights. Both arms share parity, gauge, spectral parameterization and router. B0 enriched LINEAR; B1 shared spectral trunk and trainable second ci affine row with the historical smoothstep 1.0 to 1.25, copied from the fresh primary ci affine row at initialization. Gate architecture is historical development-informed in both arms.",
+  "optimizer": "Adam betas=(0.9,0.999), eps=1e-8, no weight decay, no clipping, float64",
+  "steps_per_expert_per_arm": 14000,
+  "learning_rate_schedule": [[2000,0.001],[5000,0.0003],[8000,0.0001],[11000,0.00003],[14000,0.00001]],
+  "model_selection": "Last step only, no early stopping, no selection using references, no physics-based guards distinguishing arms.",
+  "supervised_sampling": "All assigned anchors on every step, 128 subsampled positive-half native pressure points including endpoints; both arms use identical eigenvalue labels and gauge-normalized pressure labels. No ODE derivative labels added; derivative accuracy is evaluated independently in P2.",
+  "physics_sampling": "Only PINN: frozen C11 coordinate-only support by branch/expert; independently resampled 512 coordinates and y values (384 uniform [0,4], 128 uniform [4,15], shuffled), Robin at y=15 on same coordinates. Common random sequence per model seed and expert. No labels from C11 beyond selected paired anchors.",
+  "weights": {
+    "A":{"pde":1.0,"robin":0.3,"cr_anchor":3.0,"ci_anchor":6.0,"mode_anchor":0.5,"ci_negative":1.0,"relative":0.2},
+    "B":{"pde":100.0,"robin":3.0,"cr_anchor":8.0,"ci_anchor":6.0,"mode_anchor":0.6,"ci_negative":100.0,"relative":0.0}
+  },
+  "weight_provenance": "C31 historical W_A42 and W_B34 in C31_WEIGHT_SOURCE.py.txt. These weights are a fixed common recipe for the new matched comparison, not asserted to be the exact final historical loss schedules.",
+  "loss": "Supervised cr and ci absolute MSE, mode mean per-anchor squared relative L2 over sampled pressure, optional relative complex eigenvalue error squared / (cr_ref^2+ci_ref^2+1e-6). PINN adds multiplied pressure PDE residual squared, Robin residual squared (historical detached c in kappa), and negative-growth squared on unlabelled coordinates. DATA_ONLY calls none of these terms and does not use support arrays. Hard constraints shared; removing loss terms does not remove all physics-related architectural inductive bias.",
+  "pilot": {"tasks":[0,3,6],"steps_per_expert_per_arm":100,"gate":"All expected steps, finite loss/gradients/weights, bit-identical paired initial state, changed weights, valid final pressure gauge/parity; no test evaluation or performance selection. Pilot weights discarded."},
+  "evaluation": "Freeze all 18 final arm weights before inference on the 2000 frozen P2 coordinates. Route as P2; freeze all 18000 numerical predictions including errors before opening labels. Original P2 scoring (native FD4 vs exact ODE derivative, canonical thresholds, AD/common241/strict/permissive controls). Same coordinates and seeds; report per-seed, per-model, region and within-pair both/pass-only/neither counts. Compare canonical historical PINNs descriptively, not as the paired causal arm.",
+  "new_shooting":0,
+  "no_test_tuning":true
+}

@@ -1,0 +1,113 @@
+{
+  "baseline_manifest_sha256": "11f1ba332b913d73c19785d23ab56363457691468f5294635fd7ac10f107486d",
+  "chunk_size": 50,
+  "groups": [
+    [
+      "A",
+      20261126
+    ],
+    [
+      "A",
+      20261127
+    ],
+    [
+      "A",
+      20261128
+    ],
+    [
+      "B",
+      20261126
+    ],
+    [
+      "B",
+      20261127
+    ],
+    [
+      "B",
+      20261128
+    ]
+  ],
+  "hardware": "CPU single-thread",
+  "input_sha256": {
+    "A": "7d25b7ade96c6ed84605030bc0d090548303360a7b805b900e338da945e45fbc",
+    "B": "e2b3cafc3b7d566ed84a471f13c222c93338f0b1551d08eefd54a6ba15ba3441"
+  },
+  "kernel": "code/scripts/analysis/c31_final_ab_benchmark_fix1.py",
+  "kernel_sha256": "3122d45eb468ab6584a079fd1e0a5eab8000c2f9450240c74fa1a82e7265bdee",
+  "modal_qc": {
+    "boundary_amplitude_limit": 0.01,
+    "boundary_qc_on_native_grid": true,
+    "canonicalization_extent": 40.0,
+    "canonicalization_n_points": 2001,
+    "independent_residual_limit": 1e-06,
+    "matching_limit": 1e-07,
+    "modal_domain": 40.0,
+    "modal_dy": 0.04,
+    "modal_method": "DOP853",
+    "raw_center_limit": 0.02,
+    "root_residual_limit": 1e-08
+  },
+  "n_chunks_per_group": 40,
+  "n_points": 12000,
+  "n_tasks": 240,
+  "pilot_tasks": [
+    0,
+    40,
+    80,
+    120,
+    160,
+    200
+  ],
+  "random_bounds": {
+    "ci": [
+      0.0001,
+      0.4
+    ],
+    "cr": [
+      -0.3,
+      1.3
+    ]
+  },
+  "random_masters": [
+    20261126,
+    20261127,
+    20261128
+  ],
+  "random_seed_scheme": "numpy.SeedSequence([master, sample_id]); one initial complex seed per point; unchanged FIX1 solver fallbacks",
+  "reference_labels_read": false,
+  "root_config": {
+    "ci_factor": 30,
+    "ci_upper": 0.4,
+    "cr_global_lower": -0.3,
+    "cr_global_upper": 1.3,
+    "cr_half_width": 0.075,
+    "max_nfev": 100,
+    "method": "DOP853",
+    "root_tolerance": 1e-09
+  },
+  "runtime_sources_sha256": {
+    "code/models/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/models/global_kh_pinn.py": "d0fba3e49b1eea5ca3277c6cf05bfaf5f6c97421d0da83c099db3987e1ed7765",
+    "code/models/global_kh_pinn_A_corefactor.py": "5dbb73df95d875c45859cc51ff09cbc7ea0b04de6d7553a1e8860e51aa8976ce",
+    "code/models/global_kh_pinn_A_corefactor_spectral_v1.py": "d897d791c47e44f4076970d1be7847d11f69cb365c37528b9aea1b163c9e610b",
+    "code/models/global_kh_pinn_c24a_v1.py": "95c4220b2df8c4a34eb9a9667460a90bddd22bdf01e8807f62448c469bc0e37a",
+    "code/models/global_kh_pinn_spatial_v2.py": "c798818813ed8b7fc790ecda9e7ed00839fa812985762dfe35cbd1bdc7faddd4",
+    "code/models/kh_growth_output_projection_v1.py": "24ae93a5e561e1a03876005189170f07070da27f45481983617c6381f36d338f",
+    "code/scripts/analysis/c31_final_ab_benchmark_v1.py": "a07eb74c2c457df63b530523de5408913c06126dd9e732e74dc279538aee6265",
+    "code/scripts/classical/c11a_produce_pressure_modes.py": "309003189410bc370c64f5b7156045d569bd6c75701360bbdcb1520fa9d5a706",
+    "code/src/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/src/base_flows/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/src/base_flows/profiles.py": "3a1c02059fb6fb47af74470467753289b7fdea09a870ef9aa3efa5c4e92122f2",
+    "code/src/classical_solver/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "code/src/classical_solver/modal_reconstruction.py": "2a0851b451025accfbfb233f4d97c64d975910da014b933b7a50a1fbbac72724",
+    "code/src/classical_solver/mode_symmetry.py": "73046b8c7ccfbf9e0ef82d5fbd8a280f3a79659a88bfe9010820dcca93d5c95f",
+    "code/src/classical_solver/riccati_shooting.py": "bf1585dffe600c20cd7ae243d1de3e0fa6ad2b8f4ddc6685e3e6622203301298",
+    "code/src/learning/jet_direct_physics.py": "5719ff25b14c381064b21e160aedf93662687cc6ac64f219c8249a7ba81cd6c3",
+    "code/src/learning/jet_direct_pinn.py": "f355199eaed67d11ba51bb061f02dfb366ecb2c00846bd640f5209efb65b545d"
+  },
+  "scoring": "separate posthoc harmonized FD4 and numerical QC",
+  "source_protocol_sha256": "27d7f00e7f1ea734b8880f539ca65fb524fa60b94a68d0f4ae3ea756dc99b2c6",
+  "status": "C47_RANDOM_PROTOCOL_LOCKED",
+  "trainer_updates": 0,
+  "worker_sha256": "9909d76b39eb107f5b4fb2b5d21c60c4dff676f8fc8cdc748e67f278b03e05bf"
+}

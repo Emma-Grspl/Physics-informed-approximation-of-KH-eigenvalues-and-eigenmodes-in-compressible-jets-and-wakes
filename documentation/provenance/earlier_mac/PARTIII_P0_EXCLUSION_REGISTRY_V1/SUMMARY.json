@@ -1,0 +1,20 @@
+{
+  "status": "CANDIDATE_REGISTRY_NOT_FROZEN_HOLDOUT",
+  "counts": {
+    "A": 7901,
+    "B": 11426,
+    "UNASSIGNED": 5432
+  },
+  "source_sets": 464,
+  "unresolved_npz_matrices": 24,
+  "input_targeted_review_sha256": "30c04120ea13093cb7b939e5c83672cff4827c557c4597bdf1540fd2de0a4e63",
+  "deduplication": "exact float64 coordinate equality within branch",
+  "limitations": [
+    "CSV and NPZ source candidates do not prove historical use.",
+    "UNASSIGNED coordinates must be conservatively excluded from both branches or resolved before freeze.",
+    "NPZ PATH_HINT branch labels require confirmation or conservative exclusion from both branches.",
+    "Unresolved matrix conventions are separate; do not assume columns are physical until verified.",
+    "STORE-only, nested and ID-only sources are not exhausted.",
+    "Physical support included as conservative exclusion, not as classical supervision."
+  ]
+}

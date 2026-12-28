@@ -1,0 +1,294 @@
+{
+  "stage": "P4",
+  "experiment": "global_anchor_budget",
+  "n_configs": 30,
+  "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "seeds": [
+    12345,
+    23456,
+    34567
+  ],
+  "architecture": {
+    "spectral_width": 96,
+    "spectral_depth": 3,
+    "modal_width": 256,
+    "modal_depth": 7,
+    "n_frequencies": 12,
+    "mapping_scale": 3.0
+  },
+  "spectral_bounds": {
+    "A": {
+      "cr_min": 0.0,
+      "cr_max": 0.7,
+      "ci_floor": 1e-07,
+      "ci_max": 0.3
+    },
+    "B": {
+      "cr_min": 0.6,
+      "cr_max": 1.0,
+      "ci_floor": 1e-07,
+      "ci_max": 0.12
+    }
+  },
+  "training_protocol": {
+    "prefit_steps": 2000,
+    "modal_steps": 4000,
+    "joint_steps": 4000,
+    "n_interior": 1024,
+    "n_boundary": 96,
+    "spectral_lr": 0.0002,
+    "modal_lr": 0.0001,
+    "joint_spectral_lr": 5e-05,
+    "joint_modal_lr": 5e-05
+  },
+  "validation_used_for_model_selection": true,
+  "sealed_test_used": false,
+  "configs": [
+    {
+      "branch": "A",
+      "budget": 8,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N008_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N008_seed12345",
+      "sha256": "97477f8777c024cf838910b75a44a3339da7b95e70f31169318c0fc9a51628a5"
+    },
+    {
+      "branch": "A",
+      "budget": 8,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N008_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N008_seed23456",
+      "sha256": "5a4742db559f9d652cc32e3de875c7550f25092e9f87341cf73fdc4d15aae910"
+    },
+    {
+      "branch": "A",
+      "budget": 8,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N008_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N008_seed34567",
+      "sha256": "590961c2b51c013a4be23e239e69cc6b78af1f8284aa357c7b8fb713c0a8dcdc"
+    },
+    {
+      "branch": "A",
+      "budget": 16,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N016_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N016_seed12345",
+      "sha256": "8ff15bafb963d925b143e41db93655927b4aad65464d48b099bbd67c09aeddbb"
+    },
+    {
+      "branch": "A",
+      "budget": 16,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N016_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N016_seed23456",
+      "sha256": "ecbe04f2a89387c166df3071aa2d0e0e7983841739a0b121df12b52c52ca5903"
+    },
+    {
+      "branch": "A",
+      "budget": 16,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N016_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N016_seed34567",
+      "sha256": "a34c9dfe8a45e40f5eb74f5ccfe0fb5d2b1fdd19c6a9ff4aca7b9741cc6f5333"
+    },
+    {
+      "branch": "A",
+      "budget": 32,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N032_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N032_seed12345",
+      "sha256": "f22fa1b19fd696344413c3495dbe4f813889c56906b2a6bf2519640a465f6bff"
+    },
+    {
+      "branch": "A",
+      "budget": 32,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N032_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N032_seed23456",
+      "sha256": "98fc52146f597f88e7d1282ff306f881f738a3a482c961e014891bd0272f9958"
+    },
+    {
+      "branch": "A",
+      "budget": 32,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N032_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N032_seed34567",
+      "sha256": "6694b3897150f4dc8a7c5dc6e527c3b1edab412a3a14edabbd945d1a53291318"
+    },
+    {
+      "branch": "A",
+      "budget": 64,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N064_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N064_seed12345",
+      "sha256": "803ac715a3c206dab650968b0f5dd7bc2f5283284988df72be28fd6626b7865c"
+    },
+    {
+      "branch": "A",
+      "budget": 64,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N064_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N064_seed23456",
+      "sha256": "17dcf6dce4baf8fa45fe25f9b1a7e94d8dab9840284df63b96ee03940fc1558a"
+    },
+    {
+      "branch": "A",
+      "budget": 64,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N064_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N064_seed34567",
+      "sha256": "6eea052be9534ee3bda4d854fcf314227353edef5ba0a2461f18444052d63670"
+    },
+    {
+      "branch": "A",
+      "budget": 128,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N128_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N128_seed12345",
+      "sha256": "f42809f8b25a96c9bcf6ec6cf0c6ce1d8d45872a2aa904135066af819b5b246e"
+    },
+    {
+      "branch": "A",
+      "budget": 128,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N128_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N128_seed23456",
+      "sha256": "605fd3b9f83d4fab0d2c01d287838a822e587aa2848f34e8bbdd900b615364e1"
+    },
+    {
+      "branch": "A",
+      "budget": 128,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_A_N128_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/A_N128_seed34567",
+      "sha256": "31b2a9d021c6a40c39e26cab0ccdc72eb6db0a9dc5819eaa87fdbf1d25b3d366"
+    },
+    {
+      "branch": "B",
+      "budget": 8,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N008_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N008_seed12345",
+      "sha256": "71307514ec6324aa1d5abe4cf2837f5935c35a32159ebcad07f66b0eadf5c69a"
+    },
+    {
+      "branch": "B",
+      "budget": 8,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N008_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N008_seed23456",
+      "sha256": "c50fac5157ab1aac94f5b1a7e9730ec289dbec28e00f5356f005d53cff5c3880"
+    },
+    {
+      "branch": "B",
+      "budget": 8,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N008_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N008_seed34567",
+      "sha256": "15ceadd2e9d18b89cf214e3a021582c5eaa60cc054b003301b7eed249d3476a2"
+    },
+    {
+      "branch": "B",
+      "budget": 16,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N016_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N016_seed12345",
+      "sha256": "2a0fc24954fa4c834c8f842f6e62c90be50e4d4579de7c0873ad2d880491c7b5"
+    },
+    {
+      "branch": "B",
+      "budget": 16,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N016_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N016_seed23456",
+      "sha256": "9be058062aa89eec97ef50bd3f05e7787b1b5d65a2bb96b9146622601a82a7de"
+    },
+    {
+      "branch": "B",
+      "budget": 16,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N016_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N016_seed34567",
+      "sha256": "20df7fd08c7b6d8e9bdd8d05505dc4254195ab02e740e4bec54b8c564791c823"
+    },
+    {
+      "branch": "B",
+      "budget": 32,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N032_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N032_seed12345",
+      "sha256": "1f89c6cdd14a754db9d7d9a0a06738e05a527ca21e786391f2d1c52a6e8d0334"
+    },
+    {
+      "branch": "B",
+      "budget": 32,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N032_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N032_seed23456",
+      "sha256": "ffa3541095a68797bfb4895c3df386b2e139b4f3f6b1a01851c09d6cdda22264"
+    },
+    {
+      "branch": "B",
+      "budget": 32,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N032_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N032_seed34567",
+      "sha256": "8f20238d21873d2b687bd603fa1cff57f99e98e68add19c91457d6ef08f18507"
+    },
+    {
+      "branch": "B",
+      "budget": 64,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N064_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N064_seed12345",
+      "sha256": "8973ac0199525308576d7ebbf7174d50630c3eebc7d426c833c6d8c4cca89156"
+    },
+    {
+      "branch": "B",
+      "budget": 64,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N064_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N064_seed23456",
+      "sha256": "21b01243e9d488f38a1b562540988a4a2e2d1f403caaea46d46ad14c5ed195cd"
+    },
+    {
+      "branch": "B",
+      "budget": 64,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N064_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N064_seed34567",
+      "sha256": "bd232ca688c3354efb8166e83810cf13cb59ac334a3a944c50b0c7e91cb11748"
+    },
+    {
+      "branch": "B",
+      "budget": 128,
+      "seed": 12345,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N128_seed12345.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N128_seed12345",
+      "sha256": "24648ea647fd9b1674ccd6285e8db6321707d37ee3c87e7903fd727380f65bf7"
+    },
+    {
+      "branch": "B",
+      "budget": 128,
+      "seed": 23456,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N128_seed23456.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N128_seed23456",
+      "sha256": "a9eaba924892fe3d9c9f06c0ba0b6c20e50a8b8860e6ae82d867ffc808cf2ef2"
+    },
+    {
+      "branch": "B",
+      "budget": 128,
+      "seed": 34567,
+      "config": "subsonic/configs/learning/jet_global_v1/P4/jet_global_B_N128_seed34567.json",
+      "output_dir": "results/learning/jet_global_v1/P4/B_N128_seed34567",
+      "sha256": "1d96710961303b220e6e3f0ff9eec788b1a1386ca5cf5259a3492f619d44a95e"
+    }
+  ]
+}

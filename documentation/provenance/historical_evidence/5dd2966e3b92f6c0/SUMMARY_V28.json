@@ -1,0 +1,79 @@
+{
+  "campaign": "C31_V28_A42_ABLATIONS_EVAL_V1",
+  "checkpoint": "results/learning/global_pinn/C31_V28_A42_ABLATIONS_V1/V28_1_COLL/A_N042_seed34567_steps2000_joint/checkpoint.pt",
+  "checkpoint_sha256": "282f25a6bf205f3fd7f3b0e44f5bad8fa8dd3fc21db6c234cbac142cd413c8be",
+  "metrics": {
+    "branch": "A",
+    "checkpoint_sha256": "282f25a6bf205f3fd7f3b0e44f5bad8fa8dd3fc21db6c234cbac142cd413c8be",
+    "ci_absolute_error": {
+      "max": 0.004019932971768447,
+      "mean": 0.0007929071044694706,
+      "p50": 0.0005606697602076327,
+      "p95": 0.002133188604385328
+    },
+    "cr_absolute_error": {
+      "max": 0.005795187529283041,
+      "mean": 0.001062895922983015,
+      "p50": 0.0007011140426664286,
+      "p95": 0.003194875773744726
+    },
+    "global_accepted": false,
+    "modal_overlap": {
+      "max": 0.9999975368006443,
+      "mean": 0.9998513295756937,
+      "p50": 0.9999766206886649,
+      "p95": 0.9999955455245427
+    },
+    "modal_phase_relative_l2": {
+      "max": 0.13728102294503647,
+      "mean": 0.013700539017852745,
+      "p50": 0.007179777025422674,
+      "p95": 0.05399961017384226
+    },
+    "n_ci_clipped": 0,
+    "n_finite": 2000,
+    "n_modal_phase_l2_below_5pct": 1886,
+    "n_nonfinite": 0,
+    "n_spectral_relative_below_2pct": 1999,
+    "n_strict_reference_match": 0,
+    "n_total": 2000,
+    "per_point_full_p50_ms": {
+      "max": 6.932798999999999,
+      "mean": 6.0354878764999995,
+      "p50": 5.7762625,
+      "p95": 6.5244972
+    },
+    "per_point_full_p95_ms": {
+      "max": 9.2385427,
+      "mean": 6.096366665625,
+      "p50": 5.8245081,
+      "p95": 6.63060817
+    },
+    "per_point_spectrum_p50_ms": {
+      "max": 0.381895,
+      "mean": 0.29505573474999996,
+      "p50": 0.27893475,
+      "p95": 0.330676325
+    },
+    "per_point_spectrum_p95_ms": {
+      "max": 0.48352165,
+      "mean": 0.30689726535,
+      "p50": 0.289032825,
+      "p95": 0.3459657375
+    },
+    "seed": 34567,
+    "spectral_relative_error": {
+      "max": 0.020247243218958898,
+      "mean": 0.004394809671718356,
+      "p50": 0.004014605929153515,
+      "p95": 0.009252246210830739
+    },
+    "timing_definition": "warm CPU, torch float64, one thread, checkpoint loaded once/branch; per-point 3 unmeasured warmups, alternating spectrum/full timings; spectrum includes PyTorch overhead/input creation; full is historical V2 predict_full: 376-node model forward + separate spectrum call; reference reading/scoring excluded",
+    "variant": "V28_1_COLL"
+  },
+  "score_sha256": "83ab54a8c3bc98a78d6a2fb597fd76b637a73bd952ff06c89344f29b2509333a",
+  "seed": 34567,
+  "source": "V20 original inference/scoring",
+  "test": "V19 independent original; now DIAGNOSTIC for V28 because V28 targets V19-discovered weakness",
+  "variant": "V28_1_COLL"
+}

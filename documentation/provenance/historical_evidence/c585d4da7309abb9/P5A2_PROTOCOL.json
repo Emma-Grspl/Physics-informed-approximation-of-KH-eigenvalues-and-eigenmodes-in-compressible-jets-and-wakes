@@ -1,0 +1,46 @@
+{
+  "stage": "P5-A2",
+  "branch": "A",
+  "budget": 32,
+  "baseline": "P5-A1",
+  "purpose": "test whether the residual low-alpha and transition-band error is due to insufficient physics-collocation coverage rather than to a limitation of the single global architecture",
+
+  "unchanged": {
+    "architecture": true,
+    "anchor_set": "A_N032",
+    "spectral_objective": "P5-A1 equal-per-anchor objective with global cr/ci scales",
+    "training_steps": true,
+    "learning_rates": true,
+    "Mach_sampling": "uniform over the original domain"
+  },
+
+  "changed": {
+    "physics_alpha_sampling": {
+      "global": {
+        "fraction": 0.65,
+        "interval": [0.001, 1.998]
+      },
+      "ultra_low": {
+        "fraction": 0.15,
+        "interval": [0.001, 0.01]
+      },
+      "transition": {
+        "fraction": 0.20,
+        "interval": [0.01, 0.05]
+      },
+      "applied_to": [
+        "interior physics collocation",
+        "boundary physics sampling"
+      ]
+    }
+  },
+
+  "seeds": [
+    12345,
+    23456,
+    34567
+  ],
+
+  "validation_adaptive_diagnostic": true,
+  "sealed_test_used": false
+}

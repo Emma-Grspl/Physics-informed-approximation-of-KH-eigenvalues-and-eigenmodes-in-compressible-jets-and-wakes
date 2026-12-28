@@ -1,0 +1,71 @@
+{
+  "stage": "P3",
+  "version": "jet_global_v1",
+  "source": {
+    "classical_freeze": "assets/classical/final_reference",
+    "branch_A": "assets/classical/final_reference/reference_jet_branchA_full.csv",
+    "branch_B": "assets/classical/final_reference/reference_jet_branchB_full.csv",
+    "c9_status_required": "CLOSED / PASS"
+  },
+
+  "split_unit": "entire_Mach_slice",
+  "random_row_split": false,
+
+  "branch_A": {
+    "validation_Mach": [
+      0.15,
+      0.65,
+      0.95,
+      1.05,
+      1.40,
+      1.70
+    ],
+    "sealed_test_Mach": [
+      0.35,
+      0.85,
+      1.25,
+      1.55,
+      1.80
+    ],
+    "development_Mach": "all remaining certified Mach slices"
+  },
+
+  "branch_B": {
+    "validation_Mach": [
+      0.15,
+      0.65,
+      0.95,
+      1.05,
+      1.35,
+      1.46,
+      1.49
+    ],
+    "sealed_test_Mach": [
+      0.35,
+      0.85,
+      1.25,
+      1.45,
+      1.48
+    ],
+    "development_Mach": "all remaining certified Mach slices"
+  },
+
+  "sealed_test_policy": {
+    "test_not_used_for_anchor_budget_selection": true,
+    "test_not_used_for_hyperparameter_selection": true,
+    "test_not_used_for_seed_selection": true,
+    "open_only_after_final_budget_and_training_protocol_are_frozen": true
+  },
+
+  "reporting_policy": {
+    "pointwise_metrics": true,
+    "Mach_balanced_metrics": true,
+    "reason": "The canonical references have strongly nonuniform point density, especially branch B near the terminal resolved region."
+  },
+
+  "cross_M1_policy": {
+    "validation_contains_Mach_0p95": true,
+    "validation_contains_Mach_1p05": true,
+    "dedicated_P5_ablation_may_be_performed_without_accessing_sealed_test": true
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "campaign": "C31_V57_PINN_DIRECT_AB_V1",
+  "branch": "B",
+  "source_geometry_sha256": "2b4ec3f3fa2810b63ec45a414927b773c9113f2a7f055bd60173827c86f93d57",
+  "reference_status": "PROVISIONAL_QC_NOT_INDEPENDENTLY_CERTIFIED",
+  "benchmark_status": "PROVISIONAL_CONTINUITY_REVIEW_PENDING",
+  "checkpoint": "results/learning/global_pinn/C26_B34_wcr08_v1_train/B_N034_seed34567_steps10000/checkpoint.pt",
+  "checkpoint_sha256": "b2e3dd84fc87d323463e05f2c2fb3fc645a2a0eba36d52f35f86a9bbc5ae3509",
+  "model": "B34",
+  "device": "cpu",
+  "dtype": "float64",
+  "torch_num_threads": 1,
+  "n_predicted": 2000,
+  "n_negative_ci": 1,
+  "timing_definition": "single-point forward calls after CPU warm-up, input preparation excluded; spectral and full 376-mode separately",
+  "modal_metric_definition": "phase-aligned L2, scale-and-phase-aligned L2 and absolute overlap vs V55 fixed-mode gauge",
+  "stats": {
+    "cr_abs_err": {
+      "n": 2000,
+      "mean": 0.00694023277881592,
+      "p50": 0.005344420401957983,
+      "p95": 0.01777623991832355,
+      "p99": 0.027527657213930728,
+      "max": 0.03864207064662717
+    },
+    "ci_abs_err": {
+      "n": 2000,
+      "mean": 0.008103341239579698,
+      "p50": 0.006639411874368461,
+      "p95": 0.02124404874698039,
+      "p99": 0.025097287489611174,
+      "max": 0.02713779323755364
+    },
+    "complex_abs_err": {
+      "n": 2000,
+      "mean": 0.012270486693690266,
+      "p50": 0.011956682832083,
+      "p95": 0.02374560586247489,
+      "p99": 0.03078038541492354,
+      "max": 0.041710777211844276
+    },
+    "complex_rel_err": {
+      "n": 2000,
+      "mean": 0.014550282460080492,
+      "p50": 0.014478800564030676,
+      "p95": 0.025419317550562318,
+      "p99": 0.03269669046345786,
+      "max": 0.04238647263255423
+    },
+    "mode_phase_relative_l2": {
+      "n": 2000,
+      "mean": 0.02566707280687715,
+      "p50": 0.024639777246751114,
+      "p95": 0.03982064125317757,
+      "p99": 0.04324946171322403,
+      "max": 0.049594655488088016
+    },
+    "mode_scaled_relative_l2": {
+      "n": 2000,
+      "mean": 0.016009337901524468,
+      "p50": 0.014710241930709043,
+      "p95": 0.031063952284560787,
+      "p99": 0.03602018348326404,
+      "max": 0.04099454967913232
+    },
+    "modal_overlap": {
+      "n": 2000,
+      "mean": 0.9998495007890085,
+      "p50": 0.9998917985290385,
+      "p95": 0.9999688886973146,
+      "p99": 0.9999760220609741,
+      "max": 0.9999811449996976
+    },
+    "spectrum_forward_ms": {
+      "n": 2000,
+      "mean": 0.358410195,
+      "p50": 0.371054,
+      "p95": 0.4793724,
+      "p99": 0.52673021,
+      "max": 0.579782
+    },
+    "full_forward_ms": {
+      "n": 2000,
+      "mean": 5.821697749,
+      "p50": 5.835124,
+      "p95": 6.221111499999999,
+      "p99": 6.356719389999999,
+      "max": 73.430523
+    }
+  },
+  "artifacts_sha256": {
+    "PINN_DIRECT_B_2000.csv": "5362d6e91b38ecfdd332c915c8b10c81c0c3e6791534353674169f08a705d093",
+    "PINN_MODES_B_2000.npz": "eaccf951c46c4daa9b0cc038b0f901e70203fed6b2a3638157ae41e45018ceac"
+  }
+}

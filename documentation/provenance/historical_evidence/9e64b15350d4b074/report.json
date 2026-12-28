@@ -1,0 +1,60 @@
+{
+  "branch": "A",
+  "campaign": "C31_V33_V19_PINN_SEEDED_4000_V1",
+  "chunk": 0,
+  "ids": [
+    0
+  ],
+  "input": "V22_GEOMETRY_V22.csv + V20_PINN_PREDICTIONS_A_2000.csv",
+  "method": "PINN-seeded one starting pair + classical solver fallbacks + modal QC",
+  "modes_sha256": "b167854cc1f04f5bf395fc41e5b2c0551c3f3571a52cd4a69acf412c9a94e213",
+  "n_points": 1,
+  "numeric_source_sha256": {
+    "code/scripts/analysis/c31_onepoint_common_v2.py": "4126261b4b10a08dc3bdd3ccb81276f5d2fc5c0aba1243bd6d696e8744461dcf",
+    "code/scripts/analysis/c31_onepoint_run_v2.py": "d1ce4940036e282be8f25deefbf5373ec22a4bbba6209e5547c91db324495df7",
+    "code/scripts/classical/c11a_produce_pressure_modes.py": "309003189410bc370c64f5b7156045d569bd6c75701360bbdcb1520fa9d5a706",
+    "code/scripts/classical/c30j42_solve_and_reconstruct_v1.py": "a9c97d82d117ce5f02285c6c08448a3b2ff0190729a2d8deee0717365c3f7cfe",
+    "code/src/base_flows/profiles.py": "3a1c02059fb6fb47af74470467753289b7fdea09a870ef9aa3efa5c4e92122f2",
+    "code/src/classical_solver/modal_reconstruction.py": "2a0851b451025accfbfb233f4d97c64d975910da014b933b7a50a1fbbac72724",
+    "code/src/classical_solver/mode_symmetry.py": "73046b8c7ccfbf9e0ef82d5fbd8a280f3a79659a88bfe9010820dcca93d5c95f",
+    "code/src/classical_solver/riccati_shooting.py": "bf1585dffe600c20cd7ae243d1de3e0fa6ad2b8f4ddc6685e3e6622203301298"
+  },
+  "original_solver_sha256": "d1ce4940036e282be8f25deefbf5373ec22a4bbba6209e5547c91db324495df7",
+  "pilot": true,
+  "pointwise": [
+    {
+      "Mach": 0.9021699164,
+      "alpha": 0.0558021521,
+      "branch": "A",
+      "ci": 0.17418814789157439,
+      "cr": 0.05536410234866419,
+      "exception": null,
+      "independent_residual": 5.519372435795117e-10,
+      "n_fallback_attempts": 1,
+      "numeric_qc": false,
+      "objective_calls_total": 21,
+      "qc": {
+        "boundary": false,
+        "center": true,
+        "matching": true,
+        "parity": true,
+        "phase": true,
+        "symmetry": true
+      },
+      "reason": "PARITY_OR_MODAL_QC_FAILED",
+      "root_residual": 5.596738638633987e-13,
+      "sample_id": 0,
+      "seed_ci": 0.1752617664409104,
+      "seed_cr": 0.056631160266259487,
+      "seed_inference_p50_ms_from_V20": 0.2928095,
+      "shooting_elapsed_ms": 4467.647491,
+      "total_combined_ms": 4467.9403004999995,
+      "traceback": null
+    }
+  ],
+  "reference_never_used_as_seed": true,
+  "status": "TIMED_REFERENCE_BLIND",
+  "timing": "CPU 1 thread: root+independent residual+modal+QC; V20 perpoint spectrum p50 separately added",
+  "v20_predictions_sha256": "81067b7d12026661e19b1d1bc2a48e38c07919b24b46434756888821431fa9d2",
+  "v22_geometry_sha256": "09c9600b3b29686865390507211ed1ee029d53c1e4929f1f5f8988c1d559f088"
+}

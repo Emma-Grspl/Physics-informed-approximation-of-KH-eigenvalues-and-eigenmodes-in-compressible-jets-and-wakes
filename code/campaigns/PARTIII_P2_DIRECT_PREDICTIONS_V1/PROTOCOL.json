@@ -1,0 +1,221 @@
+{
+  "controls": {
+    "automatic_differentiation": "Record AD pressure derivative when supported by the frozen model implementation; compare with the stored reference derivative and FD4. Never substitute derivatives based on observed scores.",
+    "common_grid": {
+      "alignment": "Recomputed from pressure on this grid and reused for its derivative.",
+      "grid": {
+        "interval": [
+          -12.0,
+          12.0
+        ],
+        "points": 241
+      },
+      "interpolation": "Piecewise linear interpolation of real and imaginary components from native-grid pressure and derivatives; AD and FD4 native derivatives interpolated as separately labelled diagnostics.",
+      "mask": "Reference pressure on the 241-point grid above 0.02*the maximum native reference-pressure amplitude; minimum 32 points.",
+      "name": "COMMON241_EXACT_Q_CONTROL",
+      "role": "Spatial harmonization control; distinguish this exact-reference-derivative metric from historical grid241 scores using an FD reference derivative."
+    },
+    "sensitivity": {
+      "canonical": {
+        "c_abs_max": 0.01,
+        "c_regularized_max": 0.1,
+        "omega_i_abs_max": 0.002,
+        "p_overlap_min": 0.9,
+        "p_relative_error_max": 0.35,
+        "q_overlap_min": 0.8
+      },
+      "permissive": {
+        "c_abs_max": 0.02,
+        "c_regularized_max": 0.2,
+        "omega_i_abs_max": 0.004,
+        "p_overlap_min": 0.9,
+        "p_relative_error_max": 0.5,
+        "q_overlap_min": 0.7
+      },
+      "policy": "Canonical result remains primary; sensitivity is reported without changing models or thresholds.",
+      "strict": {
+        "c_abs_max": 0.005,
+        "c_regularized_max": 0.05,
+        "omega_i_abs_max": 0.001,
+        "p_overlap_min": 0.9,
+        "p_relative_error_max": 0.1,
+        "q_overlap_min": 0.95
+      }
+    }
+  },
+  "date": "2026-12-18",
+  "deterministic_baselines": {
+    "distance": "d2=((M-M_anchor)/scale_M)^2+((alpha-alpha_anchor)/scale_alpha)^2.",
+    "distance_scales": {
+      "A": [
+        1.9,
+        1.997
+      ],
+      "B": [
+        1.493,
+        0.998
+      ]
+    },
+    "idw": "All routed local anchors; weight=max(d2,1e-18)^-2; nearest-anchor value if min(d2)<1e-20.",
+    "information": "Only the same paired TRAIN eigenvalues and expert-local assignments used in the frozen historical P1 baselines; no P2 reference labels.",
+    "methods": [
+      "NEAREST",
+      "IDW"
+    ],
+    "nearest_tie": "Lowest integer anchor ID.",
+    "raw_predictions": "Store and score the raw interpolated eigenvalues separately from subsequent seeded-shooting outputs; no clipping.",
+    "training_seed_reuse": "One initialization per model/method/coordinate after existing seed-invariant TRAIN and assignment identities have been checked."
+  },
+  "execution_order": [
+    "Verify the reference archive and committed coordinate table.",
+    "Resolve the nine already-selected models and bind checkpoint, source, TRAIN and router hashes. This is a read-only runtime preflight, not a new model-selection campaign.",
+    "Separate coordinate-only inference inputs from the reference bank.",
+    "Create all direct predictions and deterministic baseline initializations, retaining invalid outputs and their diagnostics.",
+    "Seal predictions and initializations with a numerical-output manifest before reference scoring.",
+    "Open the certified reference bank only in the scorer and emit every expected pointwise row.",
+    "Freeze subsequent shooting task list, random initialization arrays and common solver/certification settings before running shooting; score only after sealing all numerical outputs."
+  ],
+  "model_policy": {
+    "allowed_parameter_updates": 0,
+    "postprocessing": "Preserve the complete canonical inference implementation, including existing branch-B spectral transformations; no holdout-informed adaptation.",
+    "reference_information_in_predictor": "Only sample_id, branch, Mach, alpha and a fixed spatial grid; no reference eigenvalues, modes, masks or region outcomes.",
+    "routing": "A expert 0; B alpha <= 0.1 expert 0, otherwise expert 1.",
+    "selection_after_holdout_observation": false,
+    "weights": "Same previously selected checkpoints as historical direct evaluation; bind exact paths and SHA256 against the existing sealed registry before execution."
+  },
+  "models": [
+    {
+      "branch": "A",
+      "n_experts": 1,
+      "n_unique_training_coordinates": 27,
+      "name": "A27",
+      "seeds": [
+        12345,
+        23456,
+        34567
+      ]
+    },
+    {
+      "branch": "B",
+      "local_anchor_assignments": [
+        25,
+        28
+      ],
+      "n_experts": 2,
+      "n_unique_training_coordinates": 46,
+      "name": "B46",
+      "seeds": [
+        12345,
+        34567,
+        54321
+      ]
+    },
+    {
+      "branch": "B",
+      "local_anchor_assignments": [
+        29,
+        30
+      ],
+      "n_experts": 2,
+      "n_unique_training_coordinates": 50,
+      "name": "B50",
+      "seeds": [
+        12345,
+        34567,
+        54321
+      ]
+    }
+  ],
+  "name": "PARTIII_P2_INDEPENDENT_EVALUATION_PROTOCOL_V1",
+  "not_done": [
+    "No neural evaluation was executed in this review.",
+    "No new classical solve or training was executed.",
+    "Checkpoint/code runtime freeze and shooting task arrays remain implementation work."
+  ],
+  "populations": {
+    "A_primary_sample_ids": [
+      10000,
+      10999
+    ],
+    "B_primary_sample_ids": [
+      11200,
+      12199
+    ],
+    "coordinates_per_branch": 1000,
+    "coordinates_per_model_seed": 1000,
+    "direct_predictions_per_model": 3000,
+    "direct_predictions_total": 9000,
+    "raw_deterministic_initializations_per_method": 3000,
+    "raw_deterministic_initializations_total": 6000,
+    "reserve_substitution": false
+  },
+  "primary_scoring": {
+    "alignment": "a=vdot(p_pred[mask],p_ref[mask])/vdot(p_pred[mask],p_pred[mask]); apply this same complex factor to pressure and derivative.",
+    "joint": "All five error inequalities and positivity, all three modal conditions, valid finite output and mask support; any missing or invalid output fails.",
+    "minimum_mask_points": 32,
+    "modal_mask": "abs(y)<=12+1e-12 and abs(p_ref)>0.02*max(abs(p_ref)) on the full native grid.",
+    "modal_thresholds": {
+      "p_overlap_min": 0.9,
+      "p_relative_error_max": 0.35,
+      "q_overlap_min": 0.8
+    },
+    "name": "C54_COMPATIBLE_FD4_EXACT_REFERENCE",
+    "native_grid": {
+      "interval": [
+        -15.0,
+        15.0
+      ],
+      "points": 751,
+      "use": "Reference-bank y array; prediction on the same grid."
+    },
+    "predicted_primary_derivative": "Centered FD4 on the full native pressure grid, spacing 0.04, before masking.",
+    "q_relative_error": "Mandatory reported diagnostic with the pressure-derived alignment; no additional acceptance threshold.",
+    "reference_derivative": "Stored fixed-eigenvalue ODE derivative from the certified reference bank.",
+    "spectral_thresholds": {
+      "ci_abs_max": 0.01,
+      "ci_positive": true,
+      "ci_regularized_max": 0.1,
+      "cr_abs_max": 0.01,
+      "cr_regularized_max": 0.1,
+      "omega_i_abs_max": 0.002,
+      "regularization_floor": 0.05
+    }
+  },
+  "reference_bindings": {
+    "artifacts": {
+      "DIAGNOSTICS.jsonl": "8304e7f6cdfef1d42d28e3464b99c013306d06c79d14c1cd624d89f170ce6a58",
+      "MODES_A_1000.npz": "b88744c72ed013eec4ad1ca9b232d935d268211817ee49274820ea40122471fa",
+      "MODES_B_1000.npz": "3a7034b97f5e735a509763cf69d19cd5503c68c70cd81ecbc90b44ac124fa39c",
+      "REVIEW.csv": "628a5f8c9aad1972258451479e458d1b2d51abcebe69ba3268c806a20844cc18",
+      "SPECTRUM_CERTIFIED.csv": "5bacbebefb0d61f01623245e24d0accba440282e077e89d852464458e70de94b",
+      "SUMMARY.csv": "631824bdf17bd09d1f1616c1efc645a085cdbf30e6a34901e2243918c4106249"
+    },
+    "geometry_manifest_sha256": "92b066fc33732aae079a350b50d7b4fca45a5414b6fa68addc53db46cbcd8139",
+    "primary_coordinates_sha256": "c24c96db2b4802b3853523c7ddbcbe1718bea1d8d62b6b03c92ad3a64cf53197",
+    "reference_manifest_sha256": "90001970822b0ebd88f86546d2193a11455013aecbfc15137f9ae6acf46b4922",
+    "review_archive_sha256": "896a28facea8cb0092f161ead86f9cca782574e1f0610841999268f4b0a62099"
+  },
+  "reporting": {
+    "denominators": "1000 coordinates per model/seed; failures remain in denominators. A pooled 3000-row result contains repeated coordinates across three seeds.",
+    "paired_comparisons": "Within branch and identical coordinate IDs; B46 versus B50 is paired, A versus B uses different physical populations.",
+    "regions": "Predefined Mach bins [0,1), [1,1.4), [1.4,infinity) crossed with alpha<=0.1 or alpha>0.1; report denominators, including sparse bins.",
+    "scope": "Generalization on the frozen sampled support, not global branch uniqueness, neutral-boundary determination or unrestricted rectangular-domain extrapolation.",
+    "timing": "One CPU thread; initialization, neural inference, spectral search, modal reconstruction and certification separately; retain failed-attempt times and avoid counting aliased observations as independent timings.",
+    "uncertainty_unit": "Coordinate, keeping its seed realizations together; never treat 3000 repeated-seed rows as 3000 independent coordinates."
+  },
+  "scope": "9000 direct predictions, 6000 TRAIN-only baseline initializations, output sealing and scoring. Shooting is a separate subsequent campaign.",
+  "status": "IMPLEMENTED_DIRECT_AND_RAW_BASELINES_RUNTIME_FREEZE_AT_PREPARE",
+  "subsequent_shooting": {
+    "alias_policy": "Reuse only exactly identical effective numerical inputs; retain all logical rows and mark shared timings.",
+    "families": [
+      "PINN_SEEDED",
+      "NEAREST",
+      "IDW",
+      "RANDOM",
+      "RANDOM_LOGUNIFORM_V1"
+    ],
+    "policy": "Preserve the historical P1 initialization definitions and common numerical pipeline. No P2 reference root may initialize, repair, choose or stop a shooting attempt.",
+    "primary_pipeline": "Common certified augmented pipeline from P1, retaining raw/original and original-certified views as diagnostics.",
+    "runtime_binding": "Full initialization arrays, random seeds/bounds, source-code hashes and expected logical rows must be sealed before execution; this draft does not claim that runtime seal already exists."
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "stage": "P4",
+  "version": "jet_global_v1",
+  "source": "assets/learning/jet_global_v1/splits/development_pool_{branch}.csv",
+
+  "budgets": [
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+
+  "selection": {
+    "method": "deterministic_normalized_farthest_point",
+    "coordinates": [
+      "Mach",
+      "alpha"
+    ],
+    "normalization": "branchwise_minmax",
+    "nested": true,
+    "use_validation": false,
+    "use_sealed_test": false
+  },
+
+  "mandatory_seeds": {
+    "description": "Geometric extremes of the certified development domain plus sonic coverage when available",
+    "include_min_Mach": true,
+    "include_max_Mach": true,
+    "include_min_alpha": true,
+    "include_max_alpha": true,
+    "include_Mach_1p0": true
+  },
+
+  "training_seeds": [
+    12345,
+    23456,
+    34567
+  ],
+
+  "selection_criterion": {
+    "description": "smallest nested anchor budget giving robust target-branch recovery on validation",
+    "requires_all_three_training_seeds": true,
+    "requires_both_branches": true
+  },
+
+  "sealed_test_policy": {
+    "sealed_test_remains_closed_during_P4": true
+  }
+}

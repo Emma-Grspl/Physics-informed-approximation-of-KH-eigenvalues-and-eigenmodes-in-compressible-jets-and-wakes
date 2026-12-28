@@ -1,0 +1,35 @@
+{
+  "batch": 32,
+  "certification": "Unmodified P1 C53 original/refined certificate, branch parity enforced; preserve all three pipeline views.",
+  "deduplication": "Exact branch, sample_id, Mach, alpha, seed_cr, seed_ci; model/method/seed labels are retained as logical aliases.",
+  "independence": "Repeated model and RNG seeds are grouped by coordinate for statistical analysis. Sampling support/density differs from historical REF2000.",
+  "initializations": {
+    "IDW": 3000,
+    "NEAREST": 3000,
+    "PINN_SEEDED": 9000,
+    "RANDOM": 6000,
+    "RANDOM_LOGUNIFORM_V1": 6000
+  },
+  "metric_source_worker_sha256": "cffe4855b704370ae7e98d3a1a2854bad8a0671a0de9dede3d107018aff1289b",
+  "model_inference": 0,
+  "n_logical": 27000,
+  "n_primary": 2000,
+  "name": "PARTIII_P2_SHOOTING_V1",
+  "pilot": "Two geometry-selected initializations per model/method/seed group, preferentially one alpha<=0.1 and one alpha>0.1. Reused in the full campaign. Gate checks execution/provenance, never a success-rate threshold.",
+  "primary_metric": "Native FD4 predicted pressure derivative versus fixed-eigenvalue reference ODE derivative; common241 and stored-ODE-derivative controls separately.",
+  "primary_pipeline": "augmented",
+  "random_generation": "Canonical NumPy environment at prepare; freeze the full seed arrays before solving.",
+  "random_masters": [
+    20261126,
+    20261127,
+    20261128
+  ],
+  "random_scheme": "numpy.SeedSequence([master,sample_id]); uniform cr in [-0.3,1.3], ci uniform in [1e-4,0.4] or exp(uniform(log(1e-4),log(0.4))). Same real draw and ci quantile for the two distributions.",
+  "reference_labels_in_worker_inputs": false,
+  "reference_manifest_sha256": "90001970822b0ebd88f86546d2193a11455013aecbfc15137f9ae6acf46b4922",
+  "reserve_used": false,
+  "scope": "All 2000 frozen primary coordinates; same initialized shooting and certification as P1.",
+  "solver": "Unmodified P1 c31_final_ab_benchmark_fix1 kernel, only external-seed substitution used by P1.",
+  "timing": "Numerical solver, modal reconstruction and certification. External initialization generation and neural inference excluded; exact aliases share one timing observation.",
+  "training_updates": 0
+}

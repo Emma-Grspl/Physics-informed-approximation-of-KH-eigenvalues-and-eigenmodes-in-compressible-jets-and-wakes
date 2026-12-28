@@ -1,0 +1,5 @@
+step,target,action,precondition,command_after_authorization,risk,status
+1,old local directories,do not delete now,remote reports reviewed and user approval,rm -rf -- /Users/emma.grospellier/Documents/Part_III /Users/emma.grospellier/Documents/Part_III_JEAN_ZAY_20261223,irreversible source loss,WAITING_FOR_USER_AUTHORIZATION
+2,duplicate local artifacts,no deletion in this phase,exact SHA and link-count review,none,loss of lineage evidence,DEFERRED
+3,remote archives,no remote deletion requested,none,none,remote data loss,NOT_REQUESTED
+4,OLD-only unresolved items,stage minimal archive and transfer to Jean Zay,remote hash and member inventory returned,scp /private/tmp/jet_sillage_old_only_20261225.tar <jean-zay>:<verified-path> ; shasum -a 256 -c jet_sillage_old_only_20261225.tar.sha256,loss of 75 historical items,WAITING_FOR_REMOTE_BACKUP

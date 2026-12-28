@@ -1,0 +1,167 @@
+{
+  "campaign": "C31_V58_PINN_SEEDED_SHOOTING_V1",
+  "reference_geometry_sha256": "2b4ec3f3fa2810b63ec45a414927b773c9113f2a7f055bd60173827c86f93d57",
+  "benchmark_status": "PROVISIONAL_UNTIL_CONTINUITY_REVIEW",
+  "input_predictions": "V57 frozen PINN direct, CPU float64, 4000 TEST",
+  "seed_policy": "one PINN spectral seed per point, no clipping of negative ci; same classical fallback config as future V59 random",
+  "solve_policy": "C30J42_NUM_CONFIG_C11_MODAL_L15_VERIFY_L40",
+  "num_config": {
+    "root_tolerance": 1e-09,
+    "ci_upper": 0.4,
+    "cr_global_lower": -0.3,
+    "cr_global_upper": 1.3,
+    "cr_half_width": 0.075,
+    "ci_factor": 30,
+    "max_nfev": 100,
+    "method": "DOP853"
+  },
+  "score_policy": "numeric_qc or correct eigenpair+phase L2; truth used after timing only",
+  "timing_policy": "root+L40 independent QC+L15 modal QC; add V57 measured spectrum_forward_ms; checkpoint load excluded",
+  "random_comparison_note": "V59 must retain exactly NUM_CONFIG and QC logic for fairness; random multi-start attempt budget is separate and must be reported",
+  "branches": {
+    "A": {
+      "n": 2000,
+      "n_numeric_qc": 1710,
+      "n_target_match": 1710,
+      "n_invalid_seed": 0,
+      "statuses": {
+        "NUMERIC_QC_PASS": 1710,
+        "MODAL_QC_FAILED": 290
+      },
+      "numeric_qc_rate": 0.855,
+      "target_match_rate": 0.855,
+      "metrics": {
+        "complex_abs_err": {
+          "n": 1710,
+          "mean": 5.15690755995262e-12,
+          "p50": 2.6414470991579893e-12,
+          "p95": 1.2066956976485294e-11,
+          "p99": 3.184521171357334e-11,
+          "maximum": 6.786592178850773e-10
+        },
+        "complex_rel_err": {
+          "n": 1710,
+          "mean": 9.078733029221968e-12,
+          "p50": 4.958218829230341e-12,
+          "p95": 2.1572940849798025e-11,
+          "p99": 5.792278622425976e-11,
+          "maximum": 1.019696039971707e-09
+        },
+        "mode_phase_relative_l2": {
+          "n": 1710,
+          "mean": 3.3406279541206263e-09,
+          "p50": 5.437049609060373e-12,
+          "p95": 2.0081291157011883e-08,
+          "p99": 4.0920713002410164e-08,
+          "maximum": 1.9765738795221902e-07
+        },
+        "shooting_root_mode_qc_ms": {
+          "n": 2000,
+          "mean": 3857.1152195905,
+          "p50": 3272.1863439999997,
+          "p95": 5829.062490549999,
+          "p99": 7813.46228007,
+          "maximum": 92351.433611
+        },
+        "pinn_seed_forward_ms": {
+          "n": 2000,
+          "mean": 0.33732470950000004,
+          "p50": 0.3152155,
+          "p95": 0.42963880000000004,
+          "p99": 0.47830218,
+          "maximum": 0.551695
+        },
+        "end_to_end_estimated_ms": {
+          "n": 2000,
+          "mean": 3857.4525443,
+          "p50": 3272.536236,
+          "p95": 5829.355209799999,
+          "p99": 7813.76277077,
+          "maximum": 92351.726326
+        },
+        "objective_calls_total": {
+          "n": 2000,
+          "mean": 25.143,
+          "p50": 21.0,
+          "p95": 37.0,
+          "p99": 47.0,
+          "maximum": 414.0
+        }
+      }
+    },
+    "B": {
+      "n": 2000,
+      "n_numeric_qc": 301,
+      "n_target_match": 301,
+      "n_invalid_seed": 1,
+      "statuses": {
+        "NUMERIC_QC_PASS": 301,
+        "MODAL_QC_FAILED": 1618,
+        "INDEPENDENT_L40_QC_FAILED": 70,
+        "NO_ACCEPTED_ROOT": 10,
+        "INVALID_PINN_SEED": 1
+      },
+      "numeric_qc_rate": 0.1505,
+      "target_match_rate": 0.1505,
+      "metrics": {
+        "complex_abs_err": {
+          "n": 301,
+          "mean": 4.499729947914628e-10,
+          "p50": 2.6992178105207576e-11,
+          "p95": 5.676840065806013e-10,
+          "p99": 1.2891496435023072e-08,
+          "maximum": 3.2623807967031294e-08
+        },
+        "complex_rel_err": {
+          "n": 301,
+          "mean": 6.748704600281792e-10,
+          "p50": 4.0474829624303884e-11,
+          "p95": 8.514845730981279e-10,
+          "p99": 1.9335135633310118e-08,
+          "maximum": 4.8933161715783684e-08
+        },
+        "mode_phase_relative_l2": {
+          "n": 301,
+          "mean": 3.002313357277135e-10,
+          "p50": 1.8064301137557003e-11,
+          "p95": 3.84846791898491e-10,
+          "p99": 8.896162423742732e-09,
+          "maximum": 2.0533471570298747e-08
+        },
+        "shooting_root_mode_qc_ms": {
+          "n": 2000,
+          "mean": 5040.662467740501,
+          "p50": 1795.7081155,
+          "p95": 22014.143141599998,
+          "p99": 42708.239456289986,
+          "maximum": 107857.092294
+        },
+        "pinn_seed_forward_ms": {
+          "n": 2000,
+          "mean": 0.358410195,
+          "p50": 0.371054,
+          "p95": 0.4793724,
+          "p99": 0.52673021,
+          "maximum": 0.579782
+        },
+        "end_to_end_estimated_ms": {
+          "n": 2000,
+          "mean": 5041.0208779355,
+          "p50": 1796.1211374999998,
+          "p95": 22014.64150485,
+          "p99": 42708.606365429994,
+          "maximum": 107857.474132
+        },
+        "objective_calls_total": {
+          "n": 1999,
+          "mean": 64.65482741370685,
+          "p50": 32.0,
+          "p95": 239.19999999999982,
+          "p99": 413.05999999999995,
+          "maximum": 795.0
+        }
+      }
+    }
+  },
+  "pointwise_csv_sha256": "184ca75c7da07266b9d74fbca977fd218347c1924dcb814492d97a3c7c519ae7"
+}

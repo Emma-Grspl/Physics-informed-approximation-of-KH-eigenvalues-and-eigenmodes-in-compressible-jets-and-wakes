@@ -1,0 +1,78 @@
+{
+  "artifacts": {
+    "ALL_COORDINATES.csv": "f4da9754618a483fd32d0fb34aa292ffb4f4c3ce8592d769d2909ae79a603520",
+    "PRIMARY.csv": "c24c96db2b4802b3853523c7ddbcbe1718bea1d8d62b6b03c92ad3a64cf53197",
+    "RESERVE.csv": "661e4c29ce1eb0ad0734a4090beca8b97e61560170dce6deea28b74905fd163a"
+  },
+  "historical_min_normalized_distance": 0.001,
+  "input_sha256": {
+    "C11_A_COORDINATES.csv": "2c40f84363f24bf140c9d7c89d30453328c65f4b71cd07b82ca05e7bef548232",
+    "C11_B_COORDINATES.csv": "dfac5cc5557a64b70fffa4012a0225bb661984f47985ca553e5ea2b75883f6a1",
+    "EXCLUSION.csv": "90931d9884ba6eb2dc4affad585ccc544bec835f7a3545cb34e946a37cea90a1",
+    "SOURCE_PROVENANCE.json": "0d619bd8067b54e7e8f3ab39a9256963188ef734d94726311a26f379080617ac",
+    "generate.py": "aeb9abdab3c76f84d81651953b6266fe7c438303f1a1d243607b813e134cd1be"
+  },
+  "limits": "Independent coordinates, not proof of total historical archive closure; not same sampling density as REF2000.",
+  "n_primary": 2000,
+  "n_reserve": 400,
+  "new_point_separation": "at least 0.001 in current branch metric at acceptance, exact global uniqueness",
+  "no_model_or_solver_used": true,
+  "numpy": "2.3.5",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "reserve_policy": "Separate fixed reserve cohort; no substitution for numerical failures or poor PINN scores in primary denominator.",
+  "scipy": "1.17.0",
+  "statistics": {
+    "A": {
+      "bounds": [
+        [
+          0.0,
+          0.001
+        ],
+        [
+          1.9,
+          1.998
+        ]
+      ],
+      "min_historical_distance": 0.0010144728802957653,
+      "normalized_support_area": 0.769562238093983,
+      "primary": 1000,
+      "primary_alpha_le_0_1": 46,
+      "primary_mach_1_to_1_4": 147,
+      "primary_mach_ge_1": 330,
+      "rejected_mutual_before_completion": 0,
+      "reserve": 200,
+      "sobol_last_index": 1610,
+      "sobol_seed": 20261216,
+      "support_points": 3809,
+      "triangles_retained": 7281,
+      "triangles_total": 7392
+    },
+    "B": {
+      "bounds": [
+        [
+          0.0,
+          0.001
+        ],
+        [
+          1.493,
+          0.999
+        ]
+      ],
+      "min_historical_distance": 0.001008143295621336,
+      "normalized_support_area": 0.7132416205485317,
+      "primary": 1000,
+      "primary_alpha_le_0_1": 108,
+      "primary_mach_1_to_1_4": 158,
+      "primary_mach_ge_1": 165,
+      "rejected_mutual_before_completion": 2,
+      "reserve": 200,
+      "sobol_last_index": 1725,
+      "sobol_seed": 20261217,
+      "support_points": 5403,
+      "triangles_retained": 10644,
+      "triangles_total": 10671
+    }
+  },
+  "status": "GEOMETRY_PRECOMMITTED_NO_SOLVE",
+  "support_rule": "Delaunay triangles on C11 coordinate-only branch support, maximum normalized edge 0.075; uniform scrambled Sobol rejection in supported area; not proof of instability"
+}

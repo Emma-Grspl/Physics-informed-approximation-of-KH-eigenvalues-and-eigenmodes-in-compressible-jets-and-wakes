@@ -1,0 +1,269 @@
+====================================================================================================
+BICKLEY JET
+====================================================================================================
+BickleyJet = (name: 'str' = 'bickley_jet') -> None
+
+====================================================================================================
+RICCATI SHOOTING API
+====================================================================================================
+BaseFlowProtocol(*args, **kwargs)
+RootObjective(*, Mach: 'float', alpha: 'float', settings: 'SolverSettings', method: 'str', parameterization: 'str', direct_ci_scale: 'float', base_flow: 'BaseFlowProtocol') -> 'None'
+SolverSettings(name: 'str', extent: 'float', matching_y: 'float', max_step: 'float', rtol: 'float', atol: 'float') -> None
+asymptotic_gamma(*, side: 'str', Mach: 'float', alpha: 'float', c: 'complex', base_flow: 'BaseFlowProtocol') -> 'complex'
+coefficients(y: 'float | np.ndarray', *, Mach: 'float', c: 'complex', base_flow: 'BaseFlowProtocol') -> 'tuple[np.ndarray | complex, np.ndarray | complex]'
+endpoint_gamma(*, side: 'str', Mach: 'float', alpha: 'float', c: 'complex', settings: 'SolverSettings', method: 'str', base_flow: 'BaseFlowProtocol') -> 'dict[str, Any]'
+fallback_settings(config: 'dict[str, Any]') -> 'list[SolverSettings]'
+gamma_rhs(y: 'float', state: 'np.ndarray', *, Mach: 'float', alpha: 'float', c: 'complex', base_flow: 'BaseFlowProtocol') -> 'np.ndarray'
+matching_residual(*, Mach: 'float', alpha: 'float', c: 'complex', base_flow: 'BaseFlowProtocol', settings: 'SolverSettings' = SolverSettings(name='nominal', extent=20.0, matching_y=1.0, max_step=0.5, rtol=1e-09, atol=1e-11), method: 'str' = 'DOP853') -> 'dict[str, float]'
+solve_once(*, Mach: 'float', alpha: 'float', seed_cr: 'float', seed_ci: 'float', settings: 'SolverSettings', config: 'dict[str, Any]', base_flow: 'BaseFlowProtocol', parameterization: 'str | None' = None) -> 'dict[str, Any]'
+solve_with_fallbacks(*, Mach: 'float', alpha: 'float', seed_cr: 'float', seed_ci: 'float', config: 'dict[str, Any]', base_flow: 'BaseFlowProtocol') -> 'tuple[dict[str, Any] | None, list[dict[str, Any]]]'
+solver_parameterization(seed_ci: 'float', config: 'dict[str, Any]') -> 'str'
+
+====================================================================================================
+MODAL RECONSTRUCTION API
+====================================================================================================
+integrate_branch(*, side: 'str', Mach: 'float', alpha: 'float', c: 'complex', settings: 'SolverSettings', output_dy: 'float', method: 'str', base_flow: 'BaseFlowProtocol') -> 'dict[str, Any]'
+make_eval_grid(start: 'float', stop: 'float', dy: 'float') -> 'np.ndarray'
+parity_diagnostics(frame: 'pd.DataFrame', *, core_y: 'float' = 10.0, n_samples: 'int' = 2001) -> 'dict[str, float | str]'
+reconstruct_mode(left: 'dict[str, Any]', right: 'dict[str, Any]') -> 'tuple[pd.DataFrame, dict[str, float]]'
+rhs_kappa_q_modulus(y: 'float', state: 'np.ndarray', *, Mach: 'float', alpha: 'float', c: 'complex', base_flow: 'BaseFlowProtocol') -> 'np.ndarray'
+
+====================================================================================================
+MODE SYMMETRY API
+====================================================================================================
+classify_pressure_parity_from_center(frame: 'pd.DataFrame') -> 'dict[str, float | str]'
+symmetrize_mode_from_positive_half(frame: 'pd.DataFrame', *, parity: 'str') -> 'pd.DataFrame'
+
+====================================================================================================
+RECONSTRUCT_MODE SOURCE
+====================================================================================================
+def reconstruct_mode(
+    left: dict[str, Any],
+    right: dict[str, Any],
+) -> tuple[
+    pd.DataFrame,
+    dict[str, float],
+]:
+
+    y_left = left["y"]
+
+    k_left = left["kappa"]
+    q_left = left["q"]
+    a_left = left["modulus"]
+
+    # Right branch was integrated from +L down to the matching point.
+    y_right = right["y"][::-1]
+    k_right = right["kappa"][::-1]
+    q_right = right["q"][::-1]
+    a_right = right["modulus"][::-1]
+
+    delta_kappa = float(
+        k_left[-1]
+        - k_right[0]
+    )
+
+    delta_q = float(
+        q_left[-1]
+        - q_right[0]
+    )
+
+    if (
+        not np.isfinite(a_right[0])
+        or abs(a_right[0]) < 1.0e-300
+    ):
+
+        raise RuntimeError(
+            "Right modulus cannot be rescaled "
+            "at the matching point."
+        )
+
+    # Enforce pressure-amplitude continuity at the matching point.
+    amplitude_scale_right = float(
+        a_left[-1]
+        / a_right[0]
+    )
+
+    a_right = (
+        amplitude_scale_right
+        * a_right
+    )
+
+    # -------------------------------------------------------------------------
+    # Reconstruct phase from q = phi'
+    #
+    # Global phase is arbitrary. We impose phi(y_match)=0.
+    # -------------------------------------------------------------------------
+
+    phi_left = cumulative_trapezoid(
+        q_left,
+        y_left,
+        initial=0.0,
+    )
+
+    phi_left = (
+        phi_left
+        - phi_left[-1]
+    )
+
+    phi_right = cumulative_trapezoid(
+        q_right,
+        y_right,
+        initial=0.0,
+    )
+
+    # Avoid duplication of matching point.
+    y = np.concatenate(
+        [
+            y_left,
+            y_right[1:],
+        ]
+    )
+
+    kappa = np.concatenate(
+        [
+            k_left,
+            k_right[1:],
+        ]
+    )
+
+    q = np.concatenate(
+        [
+            q_left,
+            q_right[1:],
+        ]
+    )
+
+    modulus_raw = np.concatenate(
+        [
+            a_left,
+            a_right[1:],
+        ]
+    )
+
+    phi = np.concatenate(
+        [
+            phi_left,
+            phi_right[1:],
+        ]
+    )
+
+    branch = np.concatenate(
+        [
+            np.full(
+                y_left.size,
+                "left",
+                dtype=object,
+            ),
+            np.full(
+                y_right.size - 1,
+                "right",
+                dtype=object,
+            ),
+        ]
+    )
+
+    if np.any(
+        modulus_raw <= 0.0
+    ):
+
+        minimum = float(
+            np.min(
+                modulus_raw
+            )
+        )
+
+        raise RuntimeError(
+            "The directly integrated modulus "
+            "became non-positive "
+            f"(min={minimum:.3e})."
+        )
+
+    normalization = float(
+        np.max(
+            modulus_raw
+        )
+    )
+
+    if (
+        not np.isfinite(normalization)
+        or normalization <= 0.0
+    ):
+
+        raise RuntimeError(
+            "Invalid global modulus normalization."
+        )
+
+    modulus = (
+        modulus_raw
+        / normalization
+    )
+
+    pressure = (
+        modulus
+        * np.exp(
+            1j * phi
+        )
+    )
+
+    gamma = (
+        kappa
+        + 1j * q
+    )
+
+    pressure_prime = (
+        gamma
+        * pressure
+    )
+
+    frame = pd.DataFrame(
+        {
+            "y": y,
+            "branch": branch,
+
+            "kappa": kappa,
+            "q": q,
+
+            "modulus_raw": modulus_raw,
+            "modulus": modulus,
+
+            "phi": phi,
+
+            "p_real": pressure.real,
+            "p_imag": pressure.imag,
+
+            "pprime_real": (
+                pressure_prime.real
+            ),
+
+            "pprime_imag": (
+                pressure_prime.imag
+            ),
+        }
+    )
+
+    diagnostics = {
+        "delta_kappa_at_match": delta_kappa,
+
+        "delta_q_at_match": delta_q,
+
+        "complex_gamma_mismatch_at_match": float(
+            np.hypot(
+                delta_kappa,
+                delta_q,
+            )
+        ),
+
+        "amplitude_scale_right": (
+            amplitude_scale_right
+        ),
+
+        "global_modulus_normalization": (
+            normalization
+        ),
+    }
+
+    return (
+        frame,
+        diagnostics,
+    )
+

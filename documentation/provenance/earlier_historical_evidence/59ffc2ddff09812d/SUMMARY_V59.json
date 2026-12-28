@@ -1,0 +1,159 @@
+{
+  "campaign": "C31_V59_RANDOM_SHOOTING_ONE_SEED_V1",
+  "benchmark_status": "PROVISIONAL_UNTIL_CONTINUITY_REVIEW",
+  "geometry_sha256": "2b4ec3f3fa2810b63ec45a414927b773c9113f2a7f055bd60173827c86f93d57",
+  "V58_solver_QC_sha256": "f670519dfcd6f6a6e2e5b1e27d4a5f8af3a3f8edc7ae2192671d30add6a9407f",
+  "solver_config": {
+    "root_tolerance": 1e-09,
+    "ci_upper": 0.4,
+    "cr_global_lower": -0.3,
+    "cr_global_upper": 1.3,
+    "cr_half_width": 0.075,
+    "ci_factor": 30,
+    "max_nfev": 100,
+    "method": "DOP853"
+  },
+  "solver_policy": "C30J42_NUM_CONFIG_C11_MODAL_L15_VERIFY_L40",
+  "seed_policy": "one independently SHA256-keyed uniform random (cr,ci) seed per point",
+  "random_master_seed": 20261120,
+  "random_box": {
+    "cr_lower": -0.3,
+    "cr_upper": 1.3,
+    "ci_lower": 0.0001,
+    "ci_upper": 0.4
+  },
+  "timing_policy": "one random start + the same internal V58 solver fallbacks + L40 check + modal QC; no PINN forward",
+  "V58_reference_rates": {
+    "A": 1710,
+    "B": 301
+  },
+  "branches": {
+    "A": {
+      "n": 2000,
+      "n_successful_root": 199,
+      "n_pass_L40": 199,
+      "n_numeric_qc": 143,
+      "n_spectral_target": 158,
+      "n_target_match": 143,
+      "statuses": {
+        "NUMERIC_QC_PASS": 143,
+        "NO_ACCEPTED_ROOT": 1801,
+        "MODAL_QC_FAILED": 56
+      },
+      "metrics": {
+        "complex_abs_err": {
+          "n": 199,
+          "mean": 0.10934129252251402,
+          "p50": 5.107517810703851e-12,
+          "p95": 0.6624796668105948,
+          "p99": 0.9109304635848263,
+          "maximum": 0.9426022967003169
+        },
+        "complex_rel_err": {
+          "n": 199,
+          "mean": 0.4133614413758298,
+          "p50": 9.215245955247539e-12,
+          "p95": 2.1911038077306824,
+          "p99": 6.299663506225536,
+          "maximum": 9.857505957228241
+        },
+        "mode_phase_relative_l2": {
+          "n": 143,
+          "mean": 1.5977294690486709e-07,
+          "p50": 9.414045473177138e-12,
+          "p95": 8.042553039345111e-07,
+          "p99": 1.7530019049280827e-06,
+          "maximum": 3.667297952015308e-06
+        },
+        "shooting_root_mode_qc_ms": {
+          "n": 2000,
+          "mean": 40327.317533499,
+          "p50": 34251.538599,
+          "p95": 90309.20833209998,
+          "p99": 137572.30865330997,
+          "maximum": 278717.731016
+        },
+        "objective_calls_total": {
+          "n": 2000,
+          "mean": 362.269,
+          "p50": 300.0,
+          "p95": 794.05,
+          "p99": 1337.1299999999999,
+          "maximum": 2165.0
+        },
+        "independent_L40_residual": {
+          "n": 199,
+          "mean": 3.117875719541711e-10,
+          "p50": 1.0255473035025737e-10,
+          "p95": 6.68033021294813e-10,
+          "p99": 1.0965324960035024e-09,
+          "maximum": 2.6254574098910544e-08
+        }
+      }
+    },
+    "B": {
+      "n": 2000,
+      "n_successful_root": 191,
+      "n_pass_L40": 191,
+      "n_numeric_qc": 4,
+      "n_spectral_target": 100,
+      "n_target_match": 4,
+      "statuses": {
+        "NO_ACCEPTED_ROOT": 1809,
+        "MODAL_QC_FAILED": 187,
+        "NUMERIC_QC_PASS": 4
+      },
+      "metrics": {
+        "complex_abs_err": {
+          "n": 191,
+          "mean": 0.23157519770065113,
+          "p50": 1.1799411525791362e-07,
+          "p95": 0.8132538171638755,
+          "p99": 0.9901192017448252,
+          "maximum": 0.9924396922646701
+        },
+        "complex_rel_err": {
+          "n": 191,
+          "mean": 0.31999011668601307,
+          "p50": 1.2102152203444237e-07,
+          "p95": 0.9830995287100356,
+          "p99": 0.9984647447649416,
+          "maximum": 0.9986680874702757
+        },
+        "mode_phase_relative_l2": {
+          "n": 4,
+          "mean": 4.000553506274778e-12,
+          "p50": 2.3354679253811234e-12,
+          "p95": 9.88524088862275e-12,
+          "p99": 1.0705159995616488e-11,
+          "maximum": 1.0910139772364924e-11
+        },
+        "shooting_root_mode_qc_ms": {
+          "n": 2000,
+          "mean": 39945.3441201005,
+          "p50": 34020.634600000005,
+          "p95": 87561.5692487,
+          "p99": 150296.22749512995,
+          "maximum": 265929.362035
+        },
+        "objective_calls_total": {
+          "n": 2000,
+          "mean": 371.5085,
+          "p50": 310.0,
+          "p95": 775.0,
+          "p99": 1408.02,
+          "maximum": 1951.0
+        },
+        "independent_L40_residual": {
+          "n": 191,
+          "mean": 1.6070920857012061e-09,
+          "p50": 4.3169758922883036e-10,
+          "p95": 5.6230529071108925e-09,
+          "p99": 1.560752112736705e-08,
+          "maximum": 6.227117699632922e-08
+        }
+      }
+    }
+  },
+  "pointwise_csv_sha256": "51aa0c36059dbe0d229ae73248521b16ba5f17c67a72a3525026eb874914419d"
+}

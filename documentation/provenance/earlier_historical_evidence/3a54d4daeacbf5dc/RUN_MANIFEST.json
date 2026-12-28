@@ -1,0 +1,865 @@
+{
+  "action": "train",
+  "baseline_checkpoint_sha256": "b2e3dd84fc87d323463e05f2c2fb3fc645a2a0eba36d52f35f86a9bbc5ae3509",
+  "best_rank": null,
+  "best_step": null,
+  "checkpoint_best_sha256": null,
+  "checkpoint_latest_sha256": "c8f6c64f90caffcc5d01b85ebaef80f3440b5890c86c45a3d8e5d266ae706ae9",
+  "data_source_sha256": {
+    "anchors": "9a62744095dc9adafbc31315568e4192db0d4321bb434cd89f16c023eacbb449",
+    "c11_nonanchor": "b868c20ed9f1933d006d845b9978c6ea7f243d51d2a99a65c12bc402b1274c7e",
+    "c11_spectral": "48b23a7dcefc7b2374cdacba4764d5823f915e9eb845169fb9924180899d8871",
+    "modal_index": "5af98018b9cecbd7c93f5f286bbf2b348aa988dd095a7a151a58e8143b4ff0bc",
+    "v55_test": "1e4f23404ce26acf5a96c13254151d2c8d3b98033f3064eb462539a9c42380ee"
+  },
+  "eval_every": 250,
+  "extra_modal_supervision_count": 0,
+  "extra_spectral_anchor_fraction": 0.0,
+  "gradient_clip_l2": 2.0,
+  "history": [
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": true,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.330602401040566,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 3.967594399167107
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 1,
+          "p95_spectral_pct": 2.942989465840513,
+          "spectral_pass": 135,
+          "spectral_pct": 58.951965065502186
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 4,
+          "p95_spectral_pct": 2.656597707929566,
+          "spectral_pass": 771,
+          "spectral_pct": 71.7877094972067
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 134,
+          "pass_positive": 133,
+          "pct": 58.51528384279476,
+          "pct_positive": 58.07860262008734
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.4218259578769646e-05,
+          "robin_mse": 1.655970377544291e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 2,
+          "p95_spectral_pct": 2.904338513315775,
+          "spectral_pass": 23,
+          "spectral_pct": 67.64705882352942
+        }
+      },
+      "step": 0
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.3942621083004125,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 4.031588388982998
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.9295129033100684,
+          "spectral_pass": 127,
+          "spectral_pct": 55.45851528384279
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.743376165313103,
+          "spectral_pass": 694,
+          "spectral_pct": 64.61824953445065
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 126,
+          "pass_positive": 126,
+          "pct": 55.02183406113537,
+          "pct_positive": 55.02183406113537
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.5743251874779532e-05,
+          "robin_mse": 1.1790218333278386e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.7974872880401898,
+          "spectral_pass": 23,
+          "spectral_pct": 67.64705882352942
+        }
+      },
+      "step": 1
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.202526230151905,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 3.9921004913610907
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 1,
+          "p95_spectral_pct": 2.7980508413980747,
+          "spectral_pass": 123,
+          "spectral_pct": 53.7117903930131
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 1,
+          "p95_spectral_pct": 2.7168005500287182,
+          "spectral_pass": 699,
+          "spectral_pct": 65.08379888268156
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 122,
+          "pass_positive": 121,
+          "pct": 53.275109170305676,
+          "pct_positive": 52.838427947598255
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.5846475999731042e-05,
+          "robin_mse": 1.149263266295367e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 1,
+          "p95_spectral_pct": 2.9679457208360853,
+          "spectral_pass": 23,
+          "spectral_pct": 67.64705882352942
+        }
+      },
+      "step": 250
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.0848795239933535,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 3.9485327963742156
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.900549801081641,
+          "spectral_pass": 121,
+          "spectral_pct": 52.838427947598255
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.8656093230422446,
+          "spectral_pass": 648,
+          "spectral_pct": 60.33519553072626
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 120,
+          "pass_positive": 120,
+          "pct": 52.40174672489083,
+          "pct_positive": 52.40174672489083
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 9.365430845971568e-06,
+          "robin_mse": 1.0171255257856496e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.9867282869002163,
+          "spectral_pass": 21,
+          "spectral_pct": 61.76470588235294
+        }
+      },
+      "step": 500
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.107981287210011,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 3.9449266084594736
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.9255517614997473,
+          "spectral_pass": 122,
+          "spectral_pct": 53.275109170305676
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.7666059623151513,
+          "spectral_pass": 671,
+          "spectral_pct": 62.47672253258846
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 121,
+          "pass_positive": 121,
+          "pct": 52.838427947598255,
+          "pct_positive": 52.838427947598255
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.5631209103210065e-05,
+          "robin_mse": 1.0430841415692678e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 3.0026840638339842,
+          "spectral_pass": 21,
+          "spectral_pct": 61.76470588235294
+        }
+      },
+      "step": 750
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.329435272405244,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 3.8474011915147974
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.917561294321441,
+          "spectral_pass": 119,
+          "spectral_pct": 51.96506550218341
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.750847235974123,
+          "spectral_pass": 664,
+          "spectral_pct": 61.82495344506518
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 118,
+          "pass_positive": 118,
+          "pct": 51.52838427947598,
+          "pct_positive": 51.52838427947598
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.2655356861806978e-05,
+          "robin_mse": 1.2469356322168784e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.8762746216617785,
+          "spectral_pass": 21,
+          "spectral_pct": 61.76470588235294
+        }
+      },
+      "step": 1000
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 4.942509835011812,
+          "modal_pass": 229,
+          "modal_pct": 100.0,
+          "n": 229,
+          "p95_modal_pct": 4.100182212147805
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 1,
+          "p95_spectral_pct": 3.0850601904175385,
+          "spectral_pass": 118,
+          "spectral_pct": 51.52838427947598
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 2,
+          "p95_spectral_pct": 2.9057590468555654,
+          "spectral_pass": 708,
+          "spectral_pct": 65.92178770949721
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 118,
+          "pass_positive": 117,
+          "pct": 51.52838427947598,
+          "pct_positive": 51.09170305676856
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.3047966403392348e-05,
+          "robin_mse": 1.3420888085717348e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 2,
+          "p95_spectral_pct": 3.04921819706044,
+          "spectral_pass": 20,
+          "spectral_pct": 58.82352941176471
+        }
+      },
+      "step": 1250
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 4.924635689927646,
+          "modal_pass": 229,
+          "modal_pct": 100.0,
+          "n": 229,
+          "p95_modal_pct": 4.02778746558365
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 1,
+          "p95_spectral_pct": 2.917911093163129,
+          "spectral_pass": 124,
+          "spectral_pct": 54.14847161572053
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 2,
+          "p95_spectral_pct": 2.8821462335919446,
+          "spectral_pass": 626,
+          "spectral_pct": 58.28677839851024
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 124,
+          "pass_positive": 123,
+          "pct": 54.148471615720524,
+          "pct_positive": 53.7117903930131
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 8.58763635214864e-06,
+          "robin_mse": 1.0070729201936513e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 2,
+          "p95_spectral_pct": 2.891102845941404,
+          "spectral_pass": 23,
+          "spectral_pct": 67.64705882352942
+        }
+      },
+      "step": 1500
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.06627976740345,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 4.012462717005367
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.9114397178460085,
+          "spectral_pass": 127,
+          "spectral_pct": 55.45851528384279
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.7361789776264525,
+          "spectral_pass": 694,
+          "spectral_pct": 64.61824953445065
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 126,
+          "pass_positive": 126,
+          "pct": 55.02183406113537,
+          "pct_positive": 55.02183406113537
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 9.664530048587505e-06,
+          "robin_mse": 1.0579755117640994e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.9511793875588612,
+          "spectral_pass": 23,
+          "spectral_pct": 67.64705882352942
+        }
+      },
+      "step": 1750
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.113316732167074,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 3.869809630117023
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 1,
+          "p95_spectral_pct": 2.7551850268758087,
+          "spectral_pass": 133,
+          "spectral_pct": 58.07860262008734
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 1,
+          "p95_spectral_pct": 2.629900491863229,
+          "spectral_pass": 740,
+          "spectral_pct": 68.90130353817506
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 132,
+          "pass_positive": 131,
+          "pct": 57.64192139737991,
+          "pct_positive": 57.20524017467249
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.1503744811997865e-05,
+          "robin_mse": 1.1745874075698048e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 1,
+          "p95_spectral_pct": 2.819879480932858,
+          "spectral_pass": 24,
+          "spectral_pct": 70.58823529411765
+        }
+      },
+      "step": 2000
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.23165629508237,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 3.8546797430430493
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.876420017212434,
+          "spectral_pass": 126,
+          "spectral_pct": 55.021834061135365
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.8021498431811795,
+          "spectral_pass": 644,
+          "spectral_pct": 59.96275605214153
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 125,
+          "pass_positive": 125,
+          "pct": 54.585152838427945,
+          "pct_positive": 54.585152838427945
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.1629338721025012e-05,
+          "robin_mse": 1.1871136624464031e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.9192631661933572,
+          "spectral_pass": 23,
+          "spectral_pct": 67.64705882352942
+        }
+      },
+      "step": 2250
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 4.971423137290694,
+          "modal_pass": 229,
+          "modal_pct": 100.0,
+          "n": 229,
+          "p95_modal_pct": 3.8307317070644222
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.8849102942393583,
+          "spectral_pass": 128,
+          "spectral_pct": 55.895196506550214
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 2,
+          "p95_spectral_pct": 2.7098935882541153,
+          "spectral_pass": 658,
+          "spectral_pct": 61.26629422718808
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 128,
+          "pass_positive": 128,
+          "pct": 55.89519650655022,
+          "pct_positive": 55.89519650655022
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.2932289748281264e-05,
+          "robin_mse": 1.0508702271157993e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.899033097159067,
+          "spectral_pass": 23,
+          "spectral_pct": 67.64705882352942
+        }
+      },
+      "step": 2500
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": false
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 5.000860917203593,
+          "modal_pass": 228,
+          "modal_pct": 99.56331877729258,
+          "n": 229,
+          "p95_modal_pct": 3.957609673655768
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.818683056347179,
+          "spectral_pass": 134,
+          "spectral_pct": 58.515283842794766
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.6972464467767288,
+          "spectral_pass": 672,
+          "spectral_pct": 62.56983240223464
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 133,
+          "pass_positive": 133,
+          "pct": 58.07860262008734,
+          "pct_positive": 58.07860262008734
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.4719017802622702e-05,
+          "robin_mse": 1.010263138444806e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 3.024692557934935,
+          "spectral_pass": 23,
+          "spectral_pct": 67.64705882352942
+        }
+      },
+      "step": 2750
+    },
+    {
+      "eligibility_checks": {
+        "ci_negative_not_worse": true,
+        "modal_no_more_than_two_losses": true,
+        "pde_within_diagnostic_guardrail": true,
+        "robin_within_diagnostic_guardrail": true,
+        "spectral_ge_baseline": false,
+        "strict_improvement_over_B34": true
+      },
+      "eligible": false,
+      "physical_guardrails": {
+        "pde_mse_max": 0.0001,
+        "robin_mse_max": 0.0001
+      },
+      "scores": {
+        "c11_modal_phase_full": {
+          "max_modal_pct": 4.999852824476725,
+          "modal_pass": 229,
+          "modal_pct": 100.0,
+          "n": 229,
+          "p95_modal_pct": 3.8267035571585923
+        },
+        "c11_modal_subset_spectral": {
+          "n": 229,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.7460989821944723,
+          "spectral_pass": 135,
+          "spectral_pct": 58.951965065502186
+        },
+        "c11_validation": {
+          "n": 1074,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.5815821973891717,
+          "spectral_pass": 744,
+          "spectral_pct": 69.27374301675978
+        },
+        "joint_phase_full": {
+          "n": 229,
+          "pass": 135,
+          "pass_positive": 135,
+          "pct": 58.951965065502186,
+          "pct_positive": 58.951965065502186
+        },
+        "physics": {
+          "n_fixed": 128,
+          "pde_mse": 1.77635093929858e-05,
+          "robin_mse": 1.1326657300304557e-05
+        },
+        "train34": {
+          "n": 34,
+          "negative_ci": 0,
+          "p95_spectral_pct": 2.7202732310523188,
+          "spectral_pass": 25,
+          "spectral_pct": 73.52941176470588
+        }
+      },
+      "step": 3000
+    }
+  ],
+  "lr": 5e-06,
+  "original_modal_supervision_count": 34,
+  "original_spectral_anchor_fraction": 1.0,
+  "partition_sha256": {
+    "phys": "308ab0cfbf6be0ca44bd210f99fb6dbeaf603f659c8472b7288d632f0f3d8a72",
+    "spectral_extra": "a3d1d40cf8e551fce203f1ac7365918134a3fba0210f907a646cb522a7c672e3",
+    "validation": "636dfc6cdf94f2c4f1955682c2c64aca26ed4eb7fdb39f3710b6f6372bea620a"
+  },
+  "physical_audit": "fixed 128 C11 nonvalidation collocation coordinates/y; PDE and Robin sampled MSE, NOT formal certification",
+  "positivity_definition": "mean((max(0,-ci))^2 over negative train collocation+anchor+extra predictions; zero if no negatives)",
+  "seed": 20261122,
+  "selection": "Only accept strict B34 improvement: positive joint on 229 higher (or tied with improved 1074 spectral); rank by max positive joint on 229, then 1074 spectral, then fewer negative ci; guardrail: spectral >= B34, modal >= B34-2, neg ci <= B34, PDE/Robin <= max(3x B34,1e-4)",
+  "source_sha256": {
+    "b34_trainer": "c61ff3b51e6168f809c2f196fd8e17da2188e63ce5cd6d3e25fc9a34cb515933",
+    "b35": "be4194a0247699c9a43b22252e39d211c55c17badba0e19699307e5b0fe61b2f",
+    "b36": "ac376c7e0db5a44fe9a53f849eaefa6dda04cecbdc3d918dba8d2491ab6683e4",
+    "model": "d0fba3e49b1eea5ca3277c6cf05bfaf5f6c97421d0da83c099db3987e1ed7765"
+  },
+  "status": "COMPLETE",
+  "steps_requested": 3000,
+  "v55_test": "coordinate overlap exclusion only, absolutely no V55 labels/scoring for B36",
+  "validation": "C11 label holdout only (NOT blind physics test)",
+  "variant": "stable34",
+  "version": "C31_B36_V1",
+  "weights": {
+    "ci_anchor": 6.0,
+    "ci_negative": 100.0,
+    "cr_anchor": 8.0,
+    "mode_anchor": 0.6,
+    "pde": 100.0,
+    "robin": 3.0
+  }
+}

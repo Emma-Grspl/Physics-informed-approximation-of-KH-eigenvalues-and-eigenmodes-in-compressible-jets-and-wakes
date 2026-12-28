@@ -1,0 +1,17 @@
+Loading pytorch-gpu/py3/2.1.1
+  Loading requirement: cuda/11.8.0 nccl/2.18.5-1-cuda cudnn/8.7.0.84-cuda
+    gcc/8.5.0 openmpi/4.1.5-cuda intel-mkl/2020.4 magma/2.7.1-cuda sox/14.4.2
+    sparsehash/2.0.3 libjpeg-turbo/2.1.3 ffmpeg/4.4.4
+Traceback (most recent call last):
+  File "/linkhome/rech/gencph01/usv13rn/c48_ab_random_loguniform_v1.py", line 139, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/linkhome/rech/gencph01/usv13rn/c48_ab_random_loguniform_v1.py", line 135, in main
+    elif q.mode=='chunk': need(q.task is not None,'task required'); r.run_task(q.task)
+                                                                    ^^^^^^^^^^^^^^^^^^
+  File "/lustre/fshomisc/home/rech/gencph01/usv13rn/c47_ab_random_shooting_3seeds_v1.py", line 155, in run_task
+    tmp=Path(tempfile.mkdtemp(prefix=f'.task{task}_',dir=RUN/'chunks'))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/gpfslocalsup/pub/anaconda-py3/2023.09/envs/pytorch-gpu-2.1.1+py3.11.5/lib/python3.11/tempfile.py", line 368, in mkdtemp
+    _os.mkdir(file, 0o700)
+OSError: [Errno 122] Disk quota exceeded: 'results/analysis/C47_AB_A27_B46_SHOOTING_3SEEDS_V1/RANDOM_LOGUNIFORM_V1/chunks/.task189_3_85p58_'

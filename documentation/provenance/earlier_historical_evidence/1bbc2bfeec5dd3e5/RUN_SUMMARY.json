@@ -1,0 +1,95 @@
+{
+  "campaign": "C31_V57_PINN_DIRECT_AB_V1",
+  "branch": "A",
+  "source_geometry_sha256": "2b4ec3f3fa2810b63ec45a414927b773c9113f2a7f055bd60173827c86f93d57",
+  "reference_status": "PROVISIONAL_QC_NOT_INDEPENDENTLY_CERTIFIED",
+  "benchmark_status": "PROVISIONAL_CONTINUITY_REVIEW_PENDING",
+  "checkpoint": "results/learning/global_pinn/C30J42_joint_v1/A_N042_seed12345_steps2000_joint/checkpoint.pt",
+  "checkpoint_sha256": "d96c4de8f13bbe527963b363ad91d091bf5eef4de700c73b56e15918b2e3adaa",
+  "model": "A42",
+  "device": "cpu",
+  "dtype": "float64",
+  "torch_num_threads": 1,
+  "n_predicted": 2000,
+  "n_negative_ci": 0,
+  "timing_definition": "single-point forward calls after CPU warm-up, input preparation excluded; spectral and full 376-mode separately",
+  "modal_metric_definition": "phase-aligned L2, scale-and-phase-aligned L2 and absolute overlap vs V55 fixed-mode gauge",
+  "stats": {
+    "cr_abs_err": {
+      "n": 2000,
+      "mean": 0.0019942077236404002,
+      "p50": 0.0013158381420242116,
+      "p95": 0.007015059291724584,
+      "p99": 0.008790886092784634,
+      "max": 0.009444430092180434
+    },
+    "ci_abs_err": {
+      "n": 2000,
+      "mean": 0.0011083568975838853,
+      "p50": 0.0008851750913906609,
+      "p95": 0.002604008721682663,
+      "p99": 0.0031135640643822583,
+      "max": 0.0037343862059909085
+    },
+    "complex_abs_err": {
+      "n": 2000,
+      "mean": 0.0024761375453750496,
+      "p50": 0.001948399289137123,
+      "p95": 0.007181921792790319,
+      "p99": 0.009061060433127122,
+      "max": 0.01002305657030703
+    },
+    "complex_rel_err": {
+      "n": 2000,
+      "mean": 0.005085416327121095,
+      "p50": 0.004340853079134474,
+      "p95": 0.01218686116688293,
+      "p99": 0.014493941193091765,
+      "max": 0.018759065443676327
+    },
+    "mode_phase_relative_l2": {
+      "n": 2000,
+      "mean": 0.00970168966221082,
+      "p50": 0.007448702149930703,
+      "p95": 0.023579704026175985,
+      "p99": 0.03221776493585459,
+      "max": 0.053129465407313226
+    },
+    "mode_scaled_relative_l2": {
+      "n": 2000,
+      "mean": 0.009167869666996075,
+      "p50": 0.0068989509883211515,
+      "p95": 0.02268828187142878,
+      "p99": 0.029096651416097886,
+      "max": 0.04688316892175114
+    },
+    "modal_overlap": {
+      "n": 2000,
+      "mean": 0.999939285212455,
+      "p50": 0.9999762019542011,
+      "p95": 0.9999919010956912,
+      "p99": 0.9999945559641585,
+      "max": 0.9999957861150612
+    },
+    "spectrum_forward_ms": {
+      "n": 2000,
+      "mean": 0.33732470950000004,
+      "p50": 0.3152155,
+      "p95": 0.42963880000000004,
+      "p99": 0.47830218,
+      "max": 0.551695
+    },
+    "full_forward_ms": {
+      "n": 2000,
+      "mean": 5.791007206500001,
+      "p50": 5.692132,
+      "p95": 6.347588099999999,
+      "p99": 6.494069489999999,
+      "max": 68.409258
+    }
+  },
+  "artifacts_sha256": {
+    "PINN_DIRECT_A_2000.csv": "37e73beb8464b860444eb58348671ba27f3e3bcd8268aeefa7c9de4ca64e4bc7",
+    "PINN_MODES_A_2000.npz": "ced726a298470f4d5d7073c39137b8ec421af5fa55ed80505a16f4664c10454a"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "version": "jet_v1",
+  "branch_A": {
+    "parity": "odd",
+    "n_reference": 418,
+    "n_Mach": 19,
+    "n_alpha": 22,
+    "Mach_min": 1.0,
+    "Mach_max": 1.9,
+    "alpha_min": 0.05,
+    "alpha_max": 1.1,
+    "ci_min": 0.0701625395774046,
+    "ci_max": 0.2596806649932135
+  },
+  "branch_B": {
+    "parity": "even",
+    "n_reference_unstable": 84,
+    "n_alpha": 13,
+    "Mach_min": 1.0,
+    "Mach_max": 1.45,
+    "alpha_min": 0.05,
+    "alpha_max": 0.65,
+    "ci_min": 0.0007302284775562,
+    "ci_max": 0.0938167863671876,
+    "n_front_points": 13
+  },
+  "wake_validation": {
+    "n_cases": 10,
+    "max_symmetry_error": 1.3877787807814457e-17,
+    "max_residual": 1.4502835423691976e-10
+  },
+  "policy": {
+    "full_classical_reference_used_for_training": false,
+    "branch_models": [
+      "A",
+      "B"
+    ],
+    "wake_training": false,
+    "wake_role": "independent validation",
+    "branch_B_neutral_values_are_exact": false
+  }
+}

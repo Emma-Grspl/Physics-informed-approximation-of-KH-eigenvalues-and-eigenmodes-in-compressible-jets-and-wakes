@@ -1,0 +1,38 @@
+{
+  "stage": "C26_B34_wcr08_v1_train_anchor_budget_training",
+  "status": "PASS",
+  "branch": "B",
+  "anchor_budget": 34,
+  "seed": 12345,
+  "requested_steps": 10000,
+  "completed_steps": 10000,
+  "device": "cuda",
+  "dtype": "torch.float64",
+  "learning_rate_schedule": {
+    "1-2000": 0.001,
+    "2001-5000": 0.0003,
+    "5001-8000": 0.0001,
+    "8001-10000": 3e-05
+  },
+  "weights": {
+    "pde": 100.0,
+    "robin": 3.0,
+    "cr_anchor": 8.0,
+    "ci_anchor": 6.0,
+    "mode_anchor": 0.6,
+    "ci_negative": 100.0
+  },
+  "numerical_failure": null,
+  "anchor_metrics": {
+    "cr_mae": 0.012643859020489182,
+    "ci_mae": 0.01061328742592024,
+    "p_rel_l2_mean": 0.023234023995580097,
+    "p_rel_l2_max": 0.07213926718845197,
+    "overlap_mean": 0.9998111192270787,
+    "overlap_min": 0.9988727599576588
+  },
+  "holdout_spectral_metrics": {
+    "status": "NOT_READ_DURING_TRAINING"
+  },
+  "performance_threshold_selected": false
+}

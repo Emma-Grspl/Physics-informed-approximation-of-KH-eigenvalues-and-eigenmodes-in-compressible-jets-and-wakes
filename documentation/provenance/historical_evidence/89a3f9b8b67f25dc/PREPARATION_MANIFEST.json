@@ -1,0 +1,3421 @@
+{
+  "status": "DIMENSION_TEMPLATES_PREPARED",
+  "budgets": [
+    38,
+    34,
+    30,
+    26,
+    22
+  ],
+  "seeds": [
+    34567,
+    12345,
+    54321
+  ],
+  "training_performed": false,
+  "historical_weights_loaded": false,
+  "reference_labels_loaded": false,
+  "ablation_manifest_sha256": "087549963fae26f2875e02280313a9b77c5d39fe3008524d4a0e6f7a908fa226",
+  "adapter_sha256": "ba9107f76059fae50b23c169396085f1ea81cbdb07a70a3d771b358b87d7dd1e",
+  "pretraining_physics_count": 5403,
+  "pretraining_physics_sha256": "c12186f3dc1822f856fc3c6c165a74fc5bcae8ff7ee3744c4e895e3a9a54e40e",
+  "templates": {
+    "38": {
+      "pretrain": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c26_train_v1.py",
+        "sha256": "52579a907f80e79806eee2834860e91f5c090a3c0a73e2ab69a9c65484332c1b",
+        "historical_sha256": "c61ff3b51e6168f809c2f196fd8e17da2188e63ce5cd6d3e25fc9a34cb515933",
+        "diff_sha256": "a1a01d05ce47ede50c9de9d0b348a33963dc0b7d3c27dd89edd6724c5ce8e8bc",
+        "changes": [
+          {
+            "kind": "pretrain_budget",
+            "new": 31
+          },
+          {
+            "kind": "remove_post_training_holdout",
+            "removed_statement_count": 9
+          }
+        ]
+      },
+      "strict": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c31_b42_strict_joint_v1.py",
+        "sha256": "cea0ec5fe2dc577f732a158145f9ee89dbd54ec228cd7ce5a3d6ec526b86622f",
+        "historical_sha256": "fe29f7d0db1b7b090938b6d9962c9d2e6a9dab087de9cc7fe446ec0fc3dc61da",
+        "diff_sha256": "73c2fa6afb5dbe16e27220c9002f301f391be8e3afbaae4e0e562e74f248c587",
+        "changes": [
+          {
+            "line": 114,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 128,
+            "old": "TRAIN_B_42_MODES.npz",
+            "new": "TRAIN_B_38_MODES.npz",
+            "kind": "dataset_filename"
+          },
+          {
+            "line": 143,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 145,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 148,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 152,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 165,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 665,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 684,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 695,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 696,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 835,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 836,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 837,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "kind": "parent_budget_guard",
+            "new": 31
+          },
+          {
+            "kind": "identity_based_cohort_metrics",
+            "pretrain": 31,
+            "added": 7
+          }
+        ]
+      },
+      "sup": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c31_b42_supervised_curriculum_v1.py",
+        "sha256": "17e2156b9211de423983418fc83faa52288affd955ea441a5beafa08a5bd5622",
+        "historical_sha256": "5ae3138ae27c7cc494b472f79f22c4836969c5a04ad3ab10926d5674273e437b",
+        "diff_sha256": "e7a582b6f95cd52369e2206daf2e8e013857f26db0edeeed7ec3200dd205c604",
+        "changes": [
+          {
+            "line": 141,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 270,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 305,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 315,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 316,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 368,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 475,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 476,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 477,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "lbfgs": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c31_b42_lbfgs_capacity_v1.py",
+        "sha256": "5cb5ccac924b589a988e42171edb0f76fc30554bb22bb2157ebff873adbce217",
+        "historical_sha256": "3f38025c7b8ca4a74c9f93b9c8883b9c8c611893fd1cc87d154b7f7cc1b7bac5",
+        "diff_sha256": "d0efd00e5b3ec0648cad2b53fb0b8df3fe9bae2ea9db590164893da67dc0cfc8",
+        "changes": [
+          {
+            "line": 54,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 55,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 56,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 158,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 246,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 249,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 263,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 282,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 445,
+            "old": 126,
+            "new": 114,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 556,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 570,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 571,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "feas": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c31_b42_feasibility_v1.py",
+        "sha256": "bc60968b52809e13bdbcd1708a58874de8de9ef820610047d06c87a18146ddd5",
+        "historical_sha256": "aff5bbc67334d8a214d847b33d12d716865bbb29ddece6dffe396552ff763d24",
+        "diff_sha256": "b47606e41c6efed1b958bba854fe186c4d392e5aa2563895f0c579eea186c9a6",
+        "changes": [
+          {
+            "line": 52,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 53,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 54,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 192,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 193,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 207,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 222,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 385,
+            "old": 126,
+            "new": 114,
+            "kind": "dimension"
+          },
+          {
+            "line": 393,
+            "old": 126,
+            "new": 114,
+            "kind": "dimension"
+          },
+          {
+            "line": 473,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 511,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 521,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "local": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c31_b42_atlas_c2_local_v1.py",
+        "sha256": "55bb6c3189b456c3833920abbaab52998ce71c54bf80f9531a55b3d002caae2d",
+        "historical_sha256": "038f8cd19ee78081b3be78b9ff1c22be603ee8c9619f81ce5244f6b38e8d25af",
+        "diff_sha256": "12cb0d6f3a41a92ad17f5dc956fb434dc7a8848b5015d3a6078fa0ae0a7b5856",
+        "changes": [
+          {
+            "line": 99,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 135,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 136,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 209,
+            "old": 21,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 210,
+            "old": 27,
+            "new": 24,
+            "kind": "dimension"
+          },
+          {
+            "line": 212,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 264,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 265,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 21,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 27,
+            "new": 24,
+            "kind": "dimension"
+          },
+          {
+            "line": 286,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 21,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 27,
+            "new": 24,
+            "kind": "dimension"
+          },
+          {
+            "line": 634,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 702,
+            "old": 27,
+            "new": 24,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "kind": "shared_anchor_guard",
+            "old": "need(int((a0 & a1).sum()) == 6, 'wrong overlap')",
+            "new": "need(int((a0 & a1).sum()) == 6, 'wrong overlap')",
+            "expected_shared_count": 6
+          }
+        ]
+      },
+      "physics": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c31_b42_atlas_c2_physics_v1.py",
+        "sha256": "cb634414bddc2bec5b5d9f4f8f16547995b9596faac19df23e576199d779bb7c",
+        "historical_sha256": "345e0fb82d658f1d3ed7fe2404c667446a0a1b1b7c0b28d41f76948e6d19b555",
+        "diff_sha256": "7bf29af71b6389e0c6d38ba2e81df69ed50beeb8575cf40ba33c4826b2afcc29",
+        "changes": [
+          {
+            "line": 136,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 137,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 21,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 27,
+            "new": 24,
+            "kind": "dimension"
+          },
+          {
+            "line": 175,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 862,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 869,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 870,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 21,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 27,
+            "new": 24,
+            "kind": "dimension"
+          },
+          {
+            "line": 1089,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 1090,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 1091,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "ref": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c31_b42_c2_direct_ref2000_v2.py",
+        "sha256": "341434f4c1e1847ffc24ae60b53ee052e9f4d0f7c54b5234d527a35f4145e2af",
+        "historical_sha256": "6c9fa56f7035f172eb1eeda8396ca4ad9cefce4848cfa528e19703d03f8a728c",
+        "diff_sha256": "2496ea0e1f85f392be0bd89f95bd3f3da0292470f95976955f06f9e6ea06bd89",
+        "changes": [
+          {
+            "line": 148,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 151,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 160,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 167,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 758,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 760,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "modal": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N038/c31_b42_c2_modal_refinement_v1.py",
+        "sha256": "2f62d3faa18f7b60e42552017e80341e439c0715b0a5f612bb370afa2e296fe0",
+        "historical_sha256": "970d38549b24db99621aded137b8eba89199d23ca601ee982a28febc7872c561",
+        "diff_sha256": "31d534dd2f257ff12053570e3ae7184bc2684beefe182b43ff05a02826f43155",
+        "changes": [
+          {
+            "line": 38,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 39,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 40,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 302,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 317,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 321,
+            "old": 42,
+            "new": 38,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 21,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 27,
+            "new": 24,
+            "kind": "dimension"
+          }
+        ]
+      }
+    },
+    "34": {
+      "pretrain": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c26_train_v1.py",
+        "sha256": "0393267bebadbca9e109937ecfe3187e309868fd410c29b942f553d6586dc950",
+        "historical_sha256": "c61ff3b51e6168f809c2f196fd8e17da2188e63ce5cd6d3e25fc9a34cb515933",
+        "diff_sha256": "143f2639c61af476ece26613c98f79d7b7fe5828cf5bbcdc7d54b8c5377d5553",
+        "changes": [
+          {
+            "kind": "pretrain_budget",
+            "new": 28
+          },
+          {
+            "kind": "remove_post_training_holdout",
+            "removed_statement_count": 9
+          }
+        ]
+      },
+      "strict": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c31_b42_strict_joint_v1.py",
+        "sha256": "5ec9a7a4b39aae55d9d46eea0a2fa7740372e154623227a6bb030dc0c1ce7b8a",
+        "historical_sha256": "fe29f7d0db1b7b090938b6d9962c9d2e6a9dab087de9cc7fe446ec0fc3dc61da",
+        "diff_sha256": "2dd5421807bad2fb0481cecd9813fda5f789c3f01967d78e333bdf24711c8f2b",
+        "changes": [
+          {
+            "line": 114,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 128,
+            "old": "TRAIN_B_42_MODES.npz",
+            "new": "TRAIN_B_34_MODES.npz",
+            "kind": "dataset_filename"
+          },
+          {
+            "line": 143,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 145,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 148,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 152,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 165,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 665,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 684,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 695,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 696,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 835,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 836,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 837,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "kind": "parent_budget_guard",
+            "new": 28
+          },
+          {
+            "kind": "identity_based_cohort_metrics",
+            "pretrain": 28,
+            "added": 6
+          }
+        ]
+      },
+      "sup": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c31_b42_supervised_curriculum_v1.py",
+        "sha256": "8d1b729bdc19fbf0b3722e3404d4a2c4a8f28e27e04b0d84a52d5d001bf290e3",
+        "historical_sha256": "5ae3138ae27c7cc494b472f79f22c4836969c5a04ad3ab10926d5674273e437b",
+        "diff_sha256": "c8b8068769791767680f9da884853675c957b6aa769805b3e1b94ad0b1e9dc7a",
+        "changes": [
+          {
+            "line": 141,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 270,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 305,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 315,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 316,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 368,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 475,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 476,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 477,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "lbfgs": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c31_b42_lbfgs_capacity_v1.py",
+        "sha256": "4b08948fe9423afa96e28c29305adf4729c964b62334b00d197f3e63c04abf86",
+        "historical_sha256": "3f38025c7b8ca4a74c9f93b9c8883b9c8c611893fd1cc87d154b7f7cc1b7bac5",
+        "diff_sha256": "4ae2a083ebe032b91ad6653821605c35abcc39b58939d567c96416fe6ce4cb61",
+        "changes": [
+          {
+            "line": 54,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 55,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 56,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 158,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 246,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 249,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 263,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 282,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 445,
+            "old": 126,
+            "new": 102,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 556,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 570,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 571,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "feas": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c31_b42_feasibility_v1.py",
+        "sha256": "009d9043fdb0a266aaab08febce23ee27b34bad8580e105da4e80347370b6579",
+        "historical_sha256": "aff5bbc67334d8a214d847b33d12d716865bbb29ddece6dffe396552ff763d24",
+        "diff_sha256": "a6589bad131e02673aa4622e6b6df15a60344dd031acafcff607e6a4db462819",
+        "changes": [
+          {
+            "line": 52,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 53,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 54,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 192,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 193,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 207,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 222,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 385,
+            "old": 126,
+            "new": 102,
+            "kind": "dimension"
+          },
+          {
+            "line": 393,
+            "old": 126,
+            "new": 102,
+            "kind": "dimension"
+          },
+          {
+            "line": 473,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 511,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 521,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "local": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c31_b42_atlas_c2_local_v1.py",
+        "sha256": "1a56e839911f856ce2bd1af17096b229426aa51e131487da0558922fcf6e020c",
+        "historical_sha256": "038f8cd19ee78081b3be78b9ff1c22be603ee8c9619f81ce5244f6b38e8d25af",
+        "diff_sha256": "127eb27ace7e0fa914e504fa14ca28e0cc7d855ee5770689acf024aa8fbca8b6",
+        "changes": [
+          {
+            "line": 99,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 135,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 136,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 209,
+            "old": 21,
+            "new": 19,
+            "kind": "dimension"
+          },
+          {
+            "line": 210,
+            "old": 27,
+            "new": 21,
+            "kind": "dimension"
+          },
+          {
+            "line": 212,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 264,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 265,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 21,
+            "new": 19,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 27,
+            "new": 21,
+            "kind": "dimension"
+          },
+          {
+            "line": 286,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 21,
+            "new": 19,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 27,
+            "new": 21,
+            "kind": "dimension"
+          },
+          {
+            "line": 634,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 702,
+            "old": 27,
+            "new": 21,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "kind": "shared_anchor_guard",
+            "old": "need(int((a0 & a1).sum()) == 6, 'wrong overlap')",
+            "new": "need(int((a0 & a1).sum()) == 6, 'wrong overlap')",
+            "expected_shared_count": 6
+          }
+        ]
+      },
+      "physics": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c31_b42_atlas_c2_physics_v1.py",
+        "sha256": "f55f045fc5c503919f11ced52508ddbc94de88d2eca86e82142ab90a8cd67c78",
+        "historical_sha256": "345e0fb82d658f1d3ed7fe2404c667446a0a1b1b7c0b28d41f76948e6d19b555",
+        "diff_sha256": "3522dbd7fc2ade5bed37ade0765d0a0b782987bc0a7e3f587893f214a7a6730b",
+        "changes": [
+          {
+            "line": 136,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 137,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 21,
+            "new": 19,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 27,
+            "new": 21,
+            "kind": "dimension"
+          },
+          {
+            "line": 175,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 862,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 869,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 870,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 21,
+            "new": 19,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 27,
+            "new": 21,
+            "kind": "dimension"
+          },
+          {
+            "line": 1089,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 1090,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 1091,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "ref": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c31_b42_c2_direct_ref2000_v2.py",
+        "sha256": "95491bdd76264c06cacf547c231d8e86ade7e38576a8264ee5edff0a7cc3e31a",
+        "historical_sha256": "6c9fa56f7035f172eb1eeda8396ca4ad9cefce4848cfa528e19703d03f8a728c",
+        "diff_sha256": "6409d6d3d314eb0df418c4f41d47ac8c6558ba9d76426b3861ede511c4357fef",
+        "changes": [
+          {
+            "line": 148,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 151,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 160,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 167,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 758,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 760,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "modal": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N034/c31_b42_c2_modal_refinement_v1.py",
+        "sha256": "97803d42bb60af06df5f58cfc9e4fa269ce45025b53bdde2cf82f17ca7811cf4",
+        "historical_sha256": "970d38549b24db99621aded137b8eba89199d23ca601ee982a28febc7872c561",
+        "diff_sha256": "0d9ab17883b1a96ab4d813c171b23a8ee7e609362b81a57577f8184de4df1467",
+        "changes": [
+          {
+            "line": 38,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 39,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 40,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 302,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 317,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 321,
+            "old": 42,
+            "new": 34,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 21,
+            "new": 19,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 27,
+            "new": 21,
+            "kind": "dimension"
+          }
+        ]
+      }
+    },
+    "30": {
+      "pretrain": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c26_train_v1.py",
+        "sha256": "1586c69b5725ce4d925059d01ffe3b0399f9fc0fa50ba4d61bf169c9a50cbe4f",
+        "historical_sha256": "c61ff3b51e6168f809c2f196fd8e17da2188e63ce5cd6d3e25fc9a34cb515933",
+        "diff_sha256": "c4c61a09cbc26149b9b2a18fb0b954d63e7b41585eba95a7fe98d66626526404",
+        "changes": [
+          {
+            "kind": "pretrain_budget",
+            "new": 24
+          },
+          {
+            "kind": "remove_post_training_holdout",
+            "removed_statement_count": 9
+          }
+        ]
+      },
+      "strict": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c31_b42_strict_joint_v1.py",
+        "sha256": "e39401abf6d358f3e650b7d79d7bd80dee0a55ad9ea4988a1826135057501b63",
+        "historical_sha256": "fe29f7d0db1b7b090938b6d9962c9d2e6a9dab087de9cc7fe446ec0fc3dc61da",
+        "diff_sha256": "63d56d0ec771f5db4ccaee48c4c0030435a7ca9a7157307f8857f0c0804591f2",
+        "changes": [
+          {
+            "line": 114,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 128,
+            "old": "TRAIN_B_42_MODES.npz",
+            "new": "TRAIN_B_30_MODES.npz",
+            "kind": "dataset_filename"
+          },
+          {
+            "line": 143,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 145,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 148,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 152,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 165,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 665,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 684,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 695,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 696,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 835,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 836,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 837,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "kind": "parent_budget_guard",
+            "new": 24
+          },
+          {
+            "kind": "identity_based_cohort_metrics",
+            "pretrain": 24,
+            "added": 6
+          }
+        ]
+      },
+      "sup": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c31_b42_supervised_curriculum_v1.py",
+        "sha256": "aec7e31211f1387f338de946aaa781c89d170312226c68ba0fc515dab3e71423",
+        "historical_sha256": "5ae3138ae27c7cc494b472f79f22c4836969c5a04ad3ab10926d5674273e437b",
+        "diff_sha256": "d8cd4b03f03ed20a9f4b2d59f33ef97d4f3ac50afdcc3fb6130ed63aa5d8331c",
+        "changes": [
+          {
+            "line": 141,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 270,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 305,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 315,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 316,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 368,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 475,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 476,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 477,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "lbfgs": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c31_b42_lbfgs_capacity_v1.py",
+        "sha256": "dec1633d122ecc8872696cc6aa77081c6da75c031ffcf19539d598d10b507865",
+        "historical_sha256": "3f38025c7b8ca4a74c9f93b9c8883b9c8c611893fd1cc87d154b7f7cc1b7bac5",
+        "diff_sha256": "2a2afd7fce978ae0a9a8e28f50f63b24aeb3715808f84479109cd3d2b48810a2",
+        "changes": [
+          {
+            "line": 54,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 55,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 56,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 158,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 246,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 249,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 263,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 282,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 445,
+            "old": 126,
+            "new": 90,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 556,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 570,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 571,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "feas": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c31_b42_feasibility_v1.py",
+        "sha256": "f44d0a1d1d8ec4743ce9cd7d52a1f1b1ac89a7783ccfb2ea43e7a718acf2412b",
+        "historical_sha256": "aff5bbc67334d8a214d847b33d12d716865bbb29ddece6dffe396552ff763d24",
+        "diff_sha256": "188592188e516d5d063b075bbf0c01b1cacfed318111a925df49aa3215659585",
+        "changes": [
+          {
+            "line": 52,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 53,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 54,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 192,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 193,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 207,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 222,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 385,
+            "old": 126,
+            "new": 90,
+            "kind": "dimension"
+          },
+          {
+            "line": 393,
+            "old": 126,
+            "new": 90,
+            "kind": "dimension"
+          },
+          {
+            "line": 473,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 511,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 521,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "local": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c31_b42_atlas_c2_local_v1.py",
+        "sha256": "242782194ee9948c08f24e6584f26ac7e7d4afc43bd660e6b42b5840866caf4d",
+        "historical_sha256": "038f8cd19ee78081b3be78b9ff1c22be603ee8c9619f81ce5244f6b38e8d25af",
+        "diff_sha256": "17be4d6d97c8351945cf26342e80edcc94bcf75c8dfa7a6a1341c7a0e4ef33ff",
+        "changes": [
+          {
+            "line": 99,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 135,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 136,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 209,
+            "old": 21,
+            "new": 16,
+            "kind": "dimension"
+          },
+          {
+            "line": 210,
+            "old": 27,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 212,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 264,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 265,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 21,
+            "new": 16,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 27,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 286,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 21,
+            "new": 16,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 27,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 634,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 702,
+            "old": 27,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "kind": "shared_anchor_guard",
+            "old": "need(int((a0 & a1).sum()) == 6, 'wrong overlap')",
+            "new": "need(int((a0 & a1).sum()) == 6, 'wrong overlap')",
+            "expected_shared_count": 6
+          }
+        ]
+      },
+      "physics": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c31_b42_atlas_c2_physics_v1.py",
+        "sha256": "830e3545d4f5a43577a9ca2f9122d0172ddb42006d9e7840c22aca1646ec1324",
+        "historical_sha256": "345e0fb82d658f1d3ed7fe2404c667446a0a1b1b7c0b28d41f76948e6d19b555",
+        "diff_sha256": "a71150512bfd645f079ecd9e92d60846bb260330e37a4ad99b211a42f09164c9",
+        "changes": [
+          {
+            "line": 136,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 137,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 21,
+            "new": 16,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 27,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 175,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 862,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 869,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 870,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 21,
+            "new": 16,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 27,
+            "new": 20,
+            "kind": "dimension"
+          },
+          {
+            "line": 1089,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 1090,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 1091,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "ref": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c31_b42_c2_direct_ref2000_v2.py",
+        "sha256": "aa24c8afa2718fc01c91d4634fcf6a90178c2f181ae62af29a8ca42945347900",
+        "historical_sha256": "6c9fa56f7035f172eb1eeda8396ca4ad9cefce4848cfa528e19703d03f8a728c",
+        "diff_sha256": "d9001c4327153d10ad239214b195dd2e74a3829eca56668cc40a7a774739d511",
+        "changes": [
+          {
+            "line": 148,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 151,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 160,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 167,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 758,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 760,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "modal": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N030/c31_b42_c2_modal_refinement_v1.py",
+        "sha256": "1dc4c050eb10e60b53b8ec4f52e7cff8125533bb58121880653da275ec48e6b8",
+        "historical_sha256": "970d38549b24db99621aded137b8eba89199d23ca601ee982a28febc7872c561",
+        "diff_sha256": "56f6fabaec3244bcd4d036147f9f696cb7dc60fba6dad57d164e70493f98a55b",
+        "changes": [
+          {
+            "line": 38,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 39,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 40,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 302,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 317,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 321,
+            "old": 42,
+            "new": 30,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 21,
+            "new": 16,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 27,
+            "new": 20,
+            "kind": "dimension"
+          }
+        ]
+      }
+    },
+    "26": {
+      "pretrain": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c26_train_v1.py",
+        "sha256": "d400e23281247432e6ae85f201cf6948a95d8d9c05497b2a16e553568d0605e8",
+        "historical_sha256": "c61ff3b51e6168f809c2f196fd8e17da2188e63ce5cd6d3e25fc9a34cb515933",
+        "diff_sha256": "09b9b530e2b89d795cbea6ef1ee36f6837dc61039a210bd230de2b73bff8919a",
+        "changes": [
+          {
+            "kind": "pretrain_budget",
+            "new": 21
+          },
+          {
+            "kind": "remove_post_training_holdout",
+            "removed_statement_count": 9
+          }
+        ]
+      },
+      "strict": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c31_b42_strict_joint_v1.py",
+        "sha256": "e9608ce7d13b3b2f6bd125f86668965b3602e4502d06f2b38bcbed6d0eb3b4f8",
+        "historical_sha256": "fe29f7d0db1b7b090938b6d9962c9d2e6a9dab087de9cc7fe446ec0fc3dc61da",
+        "diff_sha256": "8b5ddfe1618421cd52cb9fdca3d30630baa11c5b9c9dca4be0d21ca445db7e02",
+        "changes": [
+          {
+            "line": 114,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 128,
+            "old": "TRAIN_B_42_MODES.npz",
+            "new": "TRAIN_B_26_MODES.npz",
+            "kind": "dataset_filename"
+          },
+          {
+            "line": 143,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 145,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 148,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 152,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 165,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 665,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 684,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 695,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 696,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 835,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 836,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 837,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "kind": "parent_budget_guard",
+            "new": 21
+          },
+          {
+            "kind": "identity_based_cohort_metrics",
+            "pretrain": 21,
+            "added": 5
+          }
+        ]
+      },
+      "sup": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c31_b42_supervised_curriculum_v1.py",
+        "sha256": "3c2afb11e5412edf7e2a127d4172e7aea18c98e2a7ec4982c148bcb68afaf0f4",
+        "historical_sha256": "5ae3138ae27c7cc494b472f79f22c4836969c5a04ad3ab10926d5674273e437b",
+        "diff_sha256": "fbe18a4bd74bf9002794a4370f6786fd62a6f0ec983b0cb67bbbad8c997b9d8c",
+        "changes": [
+          {
+            "line": 141,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 270,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 305,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 315,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 316,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 368,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 475,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 476,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 477,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "lbfgs": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c31_b42_lbfgs_capacity_v1.py",
+        "sha256": "472bf5bd6d510023213e17bd44fd3b63f6a8f00e2067119f2cb052fc38d179a3",
+        "historical_sha256": "3f38025c7b8ca4a74c9f93b9c8883b9c8c611893fd1cc87d154b7f7cc1b7bac5",
+        "diff_sha256": "b760e217a636e48845016ad582725179090211b9e88efcb1a85de2a993b4fec3",
+        "changes": [
+          {
+            "line": 54,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 55,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 56,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 158,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 246,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 249,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 263,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 282,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 445,
+            "old": 126,
+            "new": 78,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 556,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 570,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 571,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "feas": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c31_b42_feasibility_v1.py",
+        "sha256": "b9fa2ecf53196b47e1bb2bace2dcc416f5e62392daef28c2440ecd15e090ca91",
+        "historical_sha256": "aff5bbc67334d8a214d847b33d12d716865bbb29ddece6dffe396552ff763d24",
+        "diff_sha256": "eac5059968cdfd9869fe58a0f49dbca2812d75a9d9d10fe547558354bdb6f69a",
+        "changes": [
+          {
+            "line": 52,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 53,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 54,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 192,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 193,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 207,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 222,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 385,
+            "old": 126,
+            "new": 78,
+            "kind": "dimension"
+          },
+          {
+            "line": 393,
+            "old": 126,
+            "new": 78,
+            "kind": "dimension"
+          },
+          {
+            "line": 473,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 511,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 521,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "local": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c31_b42_atlas_c2_local_v1.py",
+        "sha256": "13b27ebb215e0b40e22705bca6e50c79af1e01db4ef6f1d6dea8bea881ad0f60",
+        "historical_sha256": "038f8cd19ee78081b3be78b9ff1c22be603ee8c9619f81ce5244f6b38e8d25af",
+        "diff_sha256": "012d7cd74dfc5f48f09919274f1c17c7bab04956d947ad3648e9041467db4539",
+        "changes": [
+          {
+            "line": 99,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 135,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 136,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 209,
+            "old": 21,
+            "new": 13,
+            "kind": "dimension"
+          },
+          {
+            "line": 210,
+            "old": 27,
+            "new": 18,
+            "kind": "dimension"
+          },
+          {
+            "line": 212,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 264,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 265,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 21,
+            "new": 13,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 27,
+            "new": 18,
+            "kind": "dimension"
+          },
+          {
+            "line": 286,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 21,
+            "new": 13,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 27,
+            "new": 18,
+            "kind": "dimension"
+          },
+          {
+            "line": 634,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 702,
+            "old": 27,
+            "new": 18,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "kind": "shared_anchor_guard",
+            "old": "need(int((a0 & a1).sum()) == 6, 'wrong overlap')",
+            "new": "need(int((a0 & a1).sum()) == 5, 'wrong overlap')",
+            "expected_shared_count": 5
+          }
+        ]
+      },
+      "physics": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c31_b42_atlas_c2_physics_v1.py",
+        "sha256": "a7ebe960b5a227116fbf7d8beb06bac9b81ebeea10db3348e4b771f1d2b1ff20",
+        "historical_sha256": "345e0fb82d658f1d3ed7fe2404c667446a0a1b1b7c0b28d41f76948e6d19b555",
+        "diff_sha256": "0dcebb38447276134f0e1c2f1728c3d08965977c9c94362d182eeaf43ff2e236",
+        "changes": [
+          {
+            "line": 136,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 137,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 21,
+            "new": 13,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 27,
+            "new": 18,
+            "kind": "dimension"
+          },
+          {
+            "line": 175,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 862,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 869,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 870,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 21,
+            "new": 13,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 27,
+            "new": 18,
+            "kind": "dimension"
+          },
+          {
+            "line": 1089,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 1090,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 1091,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "ref": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c31_b42_c2_direct_ref2000_v2.py",
+        "sha256": "139a6444e4869b421645e4b4f2abf6096af4887738605f62b19d4da1dbb71449",
+        "historical_sha256": "6c9fa56f7035f172eb1eeda8396ca4ad9cefce4848cfa528e19703d03f8a728c",
+        "diff_sha256": "3721309ebd23f575f0fee73d1fe892d36ac07ad848a7324dfb979efae4117fce",
+        "changes": [
+          {
+            "line": 148,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 151,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 160,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 167,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 758,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 760,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "modal": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N026/c31_b42_c2_modal_refinement_v1.py",
+        "sha256": "ad551ada3cde6b7b5244305aa8dc3ea80d4f6c8006c2aeb96aeb4128c98342c7",
+        "historical_sha256": "970d38549b24db99621aded137b8eba89199d23ca601ee982a28febc7872c561",
+        "diff_sha256": "436db8e540eb1525b2407085cabad938509eac1660ff3a60c8137ec831ac7622",
+        "changes": [
+          {
+            "line": 38,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 39,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 40,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 302,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 317,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 321,
+            "old": 42,
+            "new": 26,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 21,
+            "new": 13,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 27,
+            "new": 18,
+            "kind": "dimension"
+          }
+        ]
+      }
+    },
+    "22": {
+      "pretrain": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c26_train_v1.py",
+        "sha256": "fa05817088fd0c93a2501936e08450510cc229cfba96e8ab8584c6246c87d137",
+        "historical_sha256": "c61ff3b51e6168f809c2f196fd8e17da2188e63ce5cd6d3e25fc9a34cb515933",
+        "diff_sha256": "2c609fd892a5d51d068dc64bdd9600541f735c94510aa5d4ca50c1530f162686",
+        "changes": [
+          {
+            "kind": "pretrain_budget",
+            "new": 18
+          },
+          {
+            "kind": "remove_post_training_holdout",
+            "removed_statement_count": 9
+          }
+        ]
+      },
+      "strict": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c31_b42_strict_joint_v1.py",
+        "sha256": "18c3b7e463596f157b96b4166c1d874f0762ea0334937f09dc15bdb65c948a6d",
+        "historical_sha256": "fe29f7d0db1b7b090938b6d9962c9d2e6a9dab087de9cc7fe446ec0fc3dc61da",
+        "diff_sha256": "ad0e0e3158048570cf5fa5e05cae30def3c68434796db464b4bed1264689eb0c",
+        "changes": [
+          {
+            "line": 114,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 128,
+            "old": "TRAIN_B_42_MODES.npz",
+            "new": "TRAIN_B_22_MODES.npz",
+            "kind": "dataset_filename"
+          },
+          {
+            "line": 143,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 145,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 148,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 152,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 165,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 665,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 684,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 695,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 696,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 835,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 836,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 837,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "kind": "parent_budget_guard",
+            "new": 18
+          },
+          {
+            "kind": "identity_based_cohort_metrics",
+            "pretrain": 18,
+            "added": 4
+          }
+        ]
+      },
+      "sup": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c31_b42_supervised_curriculum_v1.py",
+        "sha256": "3a50f1af325af90a3ca91802538339cebad6a67a724b94ec75b6e8773da0d3b6",
+        "historical_sha256": "5ae3138ae27c7cc494b472f79f22c4836969c5a04ad3ab10926d5674273e437b",
+        "diff_sha256": "84cf7317f8e51b59672b9b9d56b60263d31c8d7f311172df07b374ffc9932d83",
+        "changes": [
+          {
+            "line": 141,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 144,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 270,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 305,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 315,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 316,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 368,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 475,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 476,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 477,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "lbfgs": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c31_b42_lbfgs_capacity_v1.py",
+        "sha256": "a83ef9ea2c342dd476af25741e9822eeca973bdd79d25904798ad8bb54d0ee4c",
+        "historical_sha256": "3f38025c7b8ca4a74c9f93b9c8883b9c8c611893fd1cc87d154b7f7cc1b7bac5",
+        "diff_sha256": "547bb2cacd535b1362f7bebd7db6bfa9a1d88dd3e131bb4dc8ffb8eb80f78cd9",
+        "changes": [
+          {
+            "line": 54,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 55,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 56,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 158,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 246,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 249,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 263,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 282,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 445,
+            "old": 126,
+            "new": 66,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 556,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 570,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 571,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "feas": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c31_b42_feasibility_v1.py",
+        "sha256": "4b3862d4160d760223a9a646f1872490fbf6e0c2569c19ed031deaa6ef48038b",
+        "historical_sha256": "aff5bbc67334d8a214d847b33d12d716865bbb29ddece6dffe396552ff763d24",
+        "diff_sha256": "c65998beae9a9d51f2ef57449699d6b4494bf217476689ba45bb2a8151fe53dc",
+        "changes": [
+          {
+            "line": 52,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 53,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 54,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 192,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 193,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 207,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 222,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 385,
+            "old": 126,
+            "new": 66,
+            "kind": "dimension"
+          },
+          {
+            "line": 393,
+            "old": 126,
+            "new": 66,
+            "kind": "dimension"
+          },
+          {
+            "line": 473,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 511,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 521,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 522,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "local": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c31_b42_atlas_c2_local_v1.py",
+        "sha256": "cf41fb82397eadeaf0f5284171ecfff8ebf5cc0341e39094367b8409eaf570be",
+        "historical_sha256": "038f8cd19ee78081b3be78b9ff1c22be603ee8c9619f81ce5244f6b38e8d25af",
+        "diff_sha256": "bdeacbc2fdfc287f640e7e46d6d2fc889a4ffff228890f65196f62920575ec2e",
+        "changes": [
+          {
+            "line": 99,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 135,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 136,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 209,
+            "old": 21,
+            "new": 12,
+            "kind": "dimension"
+          },
+          {
+            "line": 210,
+            "old": 27,
+            "new": 15,
+            "kind": "dimension"
+          },
+          {
+            "line": 212,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 264,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 265,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 21,
+            "new": 12,
+            "kind": "dimension"
+          },
+          {
+            "line": 267,
+            "old": 27,
+            "new": 15,
+            "kind": "dimension"
+          },
+          {
+            "line": 286,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 21,
+            "new": 12,
+            "kind": "dimension"
+          },
+          {
+            "line": 383,
+            "old": 27,
+            "new": 15,
+            "kind": "dimension"
+          },
+          {
+            "line": 634,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 702,
+            "old": 27,
+            "new": 15,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "kind": "shared_anchor_guard",
+            "old": "need(int((a0 & a1).sum()) == 6, 'wrong overlap')",
+            "new": "need(int((a0 & a1).sum()) == 5, 'wrong overlap')",
+            "expected_shared_count": 5
+          }
+        ]
+      },
+      "physics": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c31_b42_atlas_c2_physics_v1.py",
+        "sha256": "12505bccd4bad926a10626fa2bfda32c3094d874e2a6208fc3190082115d397a",
+        "historical_sha256": "345e0fb82d658f1d3ed7fe2404c667446a0a1b1b7c0b28d41f76948e6d19b555",
+        "diff_sha256": "e51a4fb3943ce02519ce570ec0d3a6c0118e287f7946156b179c6b5eeeaa352e",
+        "changes": [
+          {
+            "line": 136,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 137,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 21,
+            "new": 12,
+            "kind": "dimension"
+          },
+          {
+            "line": 154,
+            "old": 27,
+            "new": 15,
+            "kind": "dimension"
+          },
+          {
+            "line": 175,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 862,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 869,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 870,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 21,
+            "new": 12,
+            "kind": "dimension"
+          },
+          {
+            "line": 911,
+            "old": 27,
+            "new": 15,
+            "kind": "dimension"
+          },
+          {
+            "line": 1089,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 1090,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 1091,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "ref": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c31_b42_c2_direct_ref2000_v2.py",
+        "sha256": "6276b6e5739a5d1d417706dc643d89c74e852589f2481bd6904796a6d86392ea",
+        "historical_sha256": "6c9fa56f7035f172eb1eeda8396ca4ad9cefce4848cfa528e19703d03f8a728c",
+        "diff_sha256": "639e6f80b63d9276298da5864928a60f314c2eec7a262177f458e6d1c7f4fdcc",
+        "changes": [
+          {
+            "line": 148,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 151,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 160,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 167,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 758,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 759,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 760,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          }
+        ]
+      },
+      "modal": {
+        "source": "results/learning/global_pinn/C31_B_C2_N_ABLATION_PREPARATION_V1/N022/c31_b42_c2_modal_refinement_v1.py",
+        "sha256": "b1700535fb4833b523003577741440439271ef5756517c6b4c64fdd5a896afd6",
+        "historical_sha256": "970d38549b24db99621aded137b8eba89199d23ca601ee982a28febc7872c561",
+        "diff_sha256": "3728e2c2da2375ab09a99dbea206b242203961487620e8fd88bf25922aee90bc",
+        "changes": [
+          {
+            "line": 38,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 39,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 40,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 301,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 302,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 317,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 321,
+            "old": 42,
+            "new": 22,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 21,
+            "new": 12,
+            "kind": "dimension"
+          },
+          {
+            "line": 725,
+            "old": 27,
+            "new": 15,
+            "kind": "dimension"
+          }
+        ]
+      }
+    }
+  },
+  "runtime_path_binding_complete": false,
+  "end_to_end_smoke_complete": false
+}

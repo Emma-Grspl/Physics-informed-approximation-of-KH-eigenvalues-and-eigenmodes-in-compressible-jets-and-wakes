@@ -1,0 +1,72 @@
+{
+  "stage": "ML-8",
+  "status": "FROZEN",
+  "Mach": 0.5,
+  "purpose": "Fixed-Mach spectral PINN pilot. Validation is used for model/budget selection. The sealed test set must not be accessed until all model choices are frozen.",
+  "classical_quality": {
+    "strict_accepted": true,
+    "parity_pass": true,
+    "max_strict_residual": 1e-08,
+    "duplicate_complex_root_tolerance": 1e-06
+  },
+  "anchor_budgets": [
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "anchor_policy": "Nested deterministic maximin sampling in physical alpha over the development pool. Domain endpoints are selected first.",
+  "holdout_policy": "Deterministic. Domain endpoints remain in development. Two low-alpha points per split are reserved explicitly; remaining validation/test points are interleaved and spread quasi-uniformly over physical alpha.",
+  "C6_ridge_tables_used": false,
+  "branches": {
+    "A": {
+      "reference": 164,
+      "development": 116,
+      "validation": 24,
+      "test": 24,
+      "alpha_min": 0.001,
+      "alpha_max": 1.976,
+      "test_sha256": "49a6f6ca1f360393a6dd1ff670f5174eec52796a78b37d9010b43eeab7a88f7e"
+    },
+    "B": {
+      "reference": 53,
+      "development": 37,
+      "validation": 8,
+      "test": 8,
+      "alpha_min": 0.001,
+      "alpha_max": 0.92,
+      "test_sha256": "8067ba7580722313926c1fe33b57460fae0a8a3fcb583f270419a3ca18c05488"
+    }
+  },
+  "source_hashes": {
+    "atlas": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III/subsonic/assets/classical/jet_atlas/coarse/table_jet_atlas_coarse_full_all.csv",
+      "sha256": "650acb426f14d218324c75a589878d1af6aaed5da139433f1f6b5c8c9c5c4eed"
+    },
+    "c4_scan_A": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III/subsonic/assets/classical/jet_domain/c4_scan/table_c4_scan_A_M050.csv",
+      "sha256": "637b06b4af6aead1545a77fb91fd490bb14129c87a4b40af698bcc4f3fd5bd46"
+    },
+    "c4_scan_B": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III/subsonic/assets/classical/jet_domain/c4_scan/table_c4_scan_B_M050.csv",
+      "sha256": "219accb6a90264dd190d9c9f1909c017e5e3769a4a93b56b154881cb7ac66a17"
+    },
+    "c4_lowalpha_A": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III/subsonic/assets/classical/jet_domain/c4_lowalpha/table_c4_lowalpha_A_M050.csv",
+      "sha256": "3174e28773a1976c039f15c92e1d34867a16c0cf7c923bb9d018a494041d83d5"
+    },
+    "c4_lowalpha_B": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III/subsonic/assets/classical/jet_domain/c4_lowalpha/table_c4_lowalpha_B_M050.csv",
+      "sha256": "a3e12316db6155e8da51c72b95c5ff489b63198021f656322438ee2f7dedc623"
+    },
+    "c4_refined_A": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III/subsonic/assets/classical/jet_domain/c4_refined/table_c4_refined_A_M050.csv",
+      "sha256": "06ebca4b67b2e1513e7c1aeefb313a0d9fcf7ea528d567fbfb2418d45c365750"
+    },
+    "c4_refined_B": {
+      "path": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III/subsonic/assets/classical/jet_domain/c4_refined/table_c4_refined_B_M050.csv",
+      "sha256": "822bca9484c39f91ff39896baf117451eba9ae4fbb17ec7de929364b6e99c4ce"
+    }
+  }
+}

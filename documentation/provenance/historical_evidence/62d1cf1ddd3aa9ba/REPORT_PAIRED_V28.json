@@ -1,0 +1,140 @@
+{
+  "campaign": "C31_V28_A42_ABLATIONS_EVAL_V1",
+  "reference": "V25 original A42 (23456,34567)",
+  "warning": "V19 TEST used in diagnosing issue: these are diagnostic results, not new blind validation",
+  "study_design": "paired-seed ablation: shared new C28S/F0 from scratch per seed, variants differ only in C30J42",
+  "criteria": {
+    "spec_mean": 0.02,
+    "spec_max": 0.05,
+    "modal_mean": 0.05,
+    "modal_max": 0.07
+  },
+  "results": [
+    {
+      "seed": 23456,
+      "variant": "V25_BASELINE",
+      "comparison": "REFERENCE",
+      "n": 2000,
+      "spec_mean": 0.0040916529561855165,
+      "spec_max": 0.01620033186215224,
+      "mode_mean": 0.014424236749811926,
+      "mode_max": 0.12117008287444564,
+      "n_modal_ge_7pct": 44,
+      "n_spec_ge_5pct": 0,
+      "all_finite": true,
+      "global_accepted": false
+    },
+    {
+      "seed": 23456,
+      "variant": "V28_1_COLL",
+      "comparison": "V19 diagnostic",
+      "n": 2000,
+      "spec_mean": 0.003945348872110939,
+      "spec_max": 0.016099677634482664,
+      "mode_mean": 0.014301325931493088,
+      "mode_max": 0.12034457732378065,
+      "n_modal_ge_7pct": 44,
+      "n_spec_ge_5pct": 0,
+      "all_finite": true,
+      "global_accepted": false
+    },
+    {
+      "seed": 23456,
+      "variant": "V28_2_ROBIN",
+      "comparison": "V19 diagnostic",
+      "n": 2000,
+      "spec_mean": 0.0040790367499731655,
+      "spec_max": 0.015998107063175223,
+      "mode_mean": 0.014063624527370438,
+      "mode_max": 0.11755088822033657,
+      "n_modal_ge_7pct": 39,
+      "n_spec_ge_5pct": 0,
+      "all_finite": true,
+      "global_accepted": false
+    },
+    {
+      "seed": 34567,
+      "variant": "V25_BASELINE",
+      "comparison": "REFERENCE",
+      "n": 2000,
+      "spec_mean": 0.0046253111634768675,
+      "spec_max": 0.02021423796529711,
+      "mode_mean": 0.014501161371686451,
+      "mode_max": 0.14453943700917798,
+      "n_modal_ge_7pct": 78,
+      "n_spec_ge_5pct": 0,
+      "all_finite": true,
+      "global_accepted": false
+    },
+    {
+      "seed": 34567,
+      "variant": "V28_1_COLL",
+      "comparison": "V19 diagnostic",
+      "n": 2000,
+      "spec_mean": 0.004394809671718356,
+      "spec_max": 0.020247243218958898,
+      "mode_mean": 0.013700539017852745,
+      "mode_max": 0.13728102294503647,
+      "n_modal_ge_7pct": 62,
+      "n_spec_ge_5pct": 0,
+      "all_finite": true,
+      "global_accepted": false
+    },
+    {
+      "seed": 34567,
+      "variant": "V28_2_ROBIN",
+      "comparison": "V19 diagnostic",
+      "n": 2000,
+      "spec_mean": 0.004582990929026547,
+      "spec_max": 0.019939492681512808,
+      "mode_mean": 0.013594872275314572,
+      "mode_max": 0.13202910352421285,
+      "n_modal_ge_7pct": 57,
+      "n_spec_ge_5pct": 0,
+      "all_finite": true,
+      "global_accepted": false
+    }
+  ],
+  "regional_effects": {
+    "V28_1_COLL_23456_rest": {
+      "n": 1904,
+      "mean_delta_modal": -0.00010030795753367126,
+      "n_improved": 1039
+    },
+    "V28_1_COLL_23456_low_box": {
+      "n": 96,
+      "mean_delta_modal": -0.0005712008905580131,
+      "n_improved": 81
+    },
+    "V28_1_COLL_34567_rest": {
+      "n": 1904,
+      "mean_delta_modal": -0.0005474770992616936,
+      "n_improved": 1325
+    },
+    "V28_1_COLL_34567_low_box": {
+      "n": 96,
+      "mean_delta_modal": -0.005821336569512006,
+      "n_improved": 96
+    },
+    "V28_2_ROBIN_23456_rest": {
+      "n": 1904,
+      "mean_delta_modal": -0.00020699018361470536,
+      "n_improved": 1002
+    },
+    "V28_2_ROBIN_23456_low_box": {
+      "n": 96,
+      "mean_delta_modal": -0.0034074493258393393,
+      "n_improved": 96
+    },
+    "V28_2_ROBIN_34567_rest": {
+      "n": 1904,
+      "mean_delta_modal": -0.0005278928077603819,
+      "n_improved": 1055
+    },
+    "V28_2_ROBIN_34567_low_box": {
+      "n": 96,
+      "mean_delta_modal": -0.008411148820499965,
+      "n_improved": 96
+    }
+  }
+}

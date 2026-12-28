@@ -1,0 +1,76 @@
+{
+  "accepted": true,
+  "campaign": "C31_V30_A42_REPEATABILITY_V1",
+  "checkpoint_sha256": "5d60ce1d20788e998d423cc55d47be98290a7f8239a6e434394e88687aaff54c",
+  "metrics": {
+    "branch": "A",
+    "checkpoint_sha256": "5d60ce1d20788e998d423cc55d47be98290a7f8239a6e434394e88687aaff54c",
+    "ci_absolute_error": {
+      "max": 0.0037753788355440274,
+      "mean": 0.0008745382414300449,
+      "p50": 0.0006157087391661844,
+      "p95": 0.0024423310210021677
+    },
+    "cr_absolute_error": {
+      "max": 0.009668782982574675,
+      "mean": 0.0012693832975455485,
+      "p50": 0.0006567278691752831,
+      "p95": 0.004727427109689758
+    },
+    "modal_overlap": {
+      "max": 0.9999957780357323,
+      "mean": 0.9999163585550739,
+      "p50": 0.9999806665846911,
+      "p95": 0.9999923019596685
+    },
+    "modal_phase_relative_l2": {
+      "max": 0.062187684000546334,
+      "mean": 0.010598411239904374,
+      "p50": 0.006749645680079307,
+      "p95": 0.03341384591128144
+    },
+    "n_ci_clipped": 0,
+    "n_finite": 2000,
+    "n_modal_phase_l2_below_5pct": 1979,
+    "n_nonfinite": 0,
+    "n_spectral_relative_below_2pct": 2000,
+    "n_strict_reference_match": 0,
+    "n_total": 2000,
+    "per_point_full_p50_ms": {
+      "max": 5.9857925000000005,
+      "mean": 5.8408842995,
+      "p50": 5.841511000000001,
+      "p95": 5.88113185
+    },
+    "per_point_full_p95_ms": {
+      "max": 6.45657635,
+      "mean": 5.9164980943,
+      "p50": 5.8980695999999995,
+      "p95": 6.091119032499999
+    },
+    "per_point_spectrum_p50_ms": {
+      "max": 0.3042675,
+      "mean": 0.2875866545,
+      "p50": 0.28704025,
+      "p95": 0.291825
+    },
+    "per_point_spectrum_p95_ms": {
+      "max": 0.34107189999999993,
+      "mean": 0.29840521102499995,
+      "p50": 0.29668570000000005,
+      "p95": 0.3106512425
+    },
+    "scored_csv_sha256": "f927f4c356f21b545c185007f49c9a4ec976c77841b7c9096319c12267921b47",
+    "spectral_relative_error": {
+      "max": 0.018812874743879528,
+      "mean": 0.004889287718544813,
+      "p50": 0.00445863538600315,
+      "p95": 0.011424830417539153
+    },
+    "timing_definition": "warm CPU, torch float64, one thread, checkpoint loaded once/branch; per-point 3 unmeasured warmups, alternating spectrum/full timings; spectrum includes PyTorch overhead/input creation; full is historical V2 predict_full: 376-node model forward + separate spectrum call; reference reading/scoring excluded"
+  },
+  "reference": "V19 originally independent; diagnostic for fixed selected seed",
+  "rep": 3,
+  "seed": 12345,
+  "source": "V20 immutable inference and scoring"
+}

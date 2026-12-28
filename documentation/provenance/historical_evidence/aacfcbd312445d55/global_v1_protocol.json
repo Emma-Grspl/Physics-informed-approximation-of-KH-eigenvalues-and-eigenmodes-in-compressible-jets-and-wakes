@@ -1,0 +1,97 @@
+{
+  "stage": "C10_global_classical_reference",
+  "status": "PREDECLARED",
+  "scientific_target": {
+    "profile": "bickley_jet",
+    "parameters": [
+      "Mach",
+      "alpha"
+    ],
+    "spectral_outputs": [
+      "cr",
+      "ci"
+    ],
+    "modal_output": "complex_pressure_mode_p_y",
+    "branch_A_pressure_parity": "odd",
+    "branch_B_pressure_parity": "even"
+  },
+  "spectral_source": {
+    "branch_A": "classical_ref/spectral/C9/reference_jet_branchA_full.csv",
+    "branch_B": "classical_ref/spectral/C9/reference_jet_branchB_full.csv",
+    "role": "certified_seed_and_regression_reference"
+  },
+  "production_rule": {
+    "recompute_spectrum": true,
+    "spectral_seed": "C9_cr_ci",
+    "reconstruct_pressure_from_recomputed_root": true,
+    "do_not_interpolate_reference_modes": true,
+    "float_precision": "float64"
+  },
+  "convergence_study": {
+    "half_box_candidates": [
+      15.0,
+      20.0,
+      30.0,
+      40.0,
+      60.0
+    ],
+    "tolerance_candidates": [
+      {
+        "rtol": 1e-08,
+        "atol": 1e-10
+      },
+      {
+        "rtol": 1e-10,
+        "atol": 1e-12
+      },
+      {
+        "rtol": 1e-12,
+        "atol": 1e-14
+      }
+    ],
+    "max_step_candidates": [
+      0.4,
+      0.2,
+      0.1,
+      0.05
+    ],
+    "output_dy_candidates": [
+      0.04,
+      0.02,
+      0.01,
+      0.005
+    ]
+  },
+  "comparison_metrics": {
+    "spectral_error": "abs(c_test-c_reference)",
+    "modal_overlap": "abs(<p_test,p_reference>)/(||p_test|| ||p_reference||)",
+    "aligned_modal_relative_L2": "phase_aligned_relative_L2",
+    "boundary_amplitude": "diagnostic_only: max(abs(p(-L)),abs(p(+L)))/max(abs(p)); not used as a pass criterion because long-wave modes can decay on scales much larger than L",
+    "pressure_parity": true,
+    "ODE_residual": true
+  },
+  "screening_thresholds": {
+    "spectral_delta_c": 1e-08,
+    "aligned_modal_relative_L2": 0.001,
+    "one_minus_modal_overlap": 1e-05,
+    "parity_error": 1e-06
+  },
+  "selection_rule": {
+    "box": "smallest half-box passing against the largest tested half-box on every calibration point",
+    "tolerances": "loosest tolerance pair passing against the next tighter pair on all calibration points",
+    "failure_policy": "no silent acceptance; every failing point is retained and audited",
+    "integration_refinement": "largest max_step passing against the smallest tested max_step on every calibration point",
+    "output_grid": "largest output_dy passing against the smallest tested output_dy on every calibration point"
+  },
+  "production_storage": {
+    "organization": "one compressed NPZ per branch and Mach slice",
+    "reason": "avoid thousands of individual files and inode pressure",
+    "index": "global CSV index with branch, Mach, alpha, cr, ci, slice_file, row_index"
+  },
+  "final_freeze": {
+    "requires_convergence_pass": true,
+    "requires_branch_parity_pass": true,
+    "requires_sonic_continuity_audit": true,
+    "requires_SHA256_manifest": true
+  }
+}

@@ -1,0 +1,5 @@
+# Review pack
+
+Read SUMMARY.json first. FILE_EVIDENCE_INDEX maps actual paths to SHA256-addressed exact bytes in EVIDENCE.zip. SOURCE_LOCATORS gives original line numbers, not conclusions. CSV_PROFILES, COORDINATE_SETS and COORDINATE_OVERLAPS are discovery tables, not verified training-budget or leakage conclusions. MANIFEST_REFERENCES lists SHA matches to local inventory, which does not establish semantic dependency roles. BINARY_HEADERS does not deserialize checkpoints. C54_GROUPS preserves observed denominators, duplicate sample IDs, flag distributions and numeric summaries; consult the actual scorer before treating a flag as the canonical metric. HARMONIZATION_MATRIX and ROADMAP_TEMPLATE are explicitly provisional review forms. The archive is local-only; no STORE history has been reopened.
+
+For the next analysis, provide REVIEW.zip and PRIORITY_EVIDENCE.zip first; EVIDENCE.zip contains the larger set of exact source/config bytes and selected numerical tables, accessible via the index.

@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_CPU_BENCHMARK_V1/bench.py", line 436, in <module>
+    {'smoke':lambda:smoke(o),'direct':lambda:direct_worker(o,a.task),'init':lambda:init_worker(o,a.task),'shooting':lambda:shooting_worker(o,a.task),'pilot-check':lambda:pilot_check(o),'report':lambda:report(o)}[a.mode]()
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_CPU_BENCHMARK_V1/bench.py", line 436, in <lambda>
+    {'smoke':lambda:smoke(o),'direct':lambda:direct_worker(o,a.task),'init':lambda:init_worker(o,a.task),'shooting':lambda:shooting_worker(o,a.task),'pilot-check':lambda:pilot_check(o),'report':lambda:report(o)}[a.mode]()
+                                                                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_CPU_BENCHMARK_V1/bench.py", line 351, in shooting_worker
+    compare_shooting(result,x,arrays,j)
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_CPU_BENCHMARK_V1/bench.py", line 316, in compare_shooting
+    if row['root_accepted']:need(abs(complex(row['cr_pred'],row['ci_pred'])-complex(s['cr_pred'],s['ci_pred']))<=1e-7,'raw root replay')
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_CPU_BENCHMARK_V1/bench.py", line 17, in need
+    if not bool(ok):raise RuntimeError('P3_STOP: '+str(msg))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: P3_STOP: raw root replay

@@ -1,0 +1,43 @@
+{
+  "protocol": "C31_B42_CLASSICAL_8_NEW_ANCHORS_V1",
+  "status": "CANDIDATES_SELECTED_PENDING_CLASSICAL_QC",
+  "branch": "B",
+  "n_historical_anchors": 34,
+  "n_new_candidates": 8,
+  "target_paired_anchor_budget": 42,
+  "target_spectral_only_anchors": 0,
+  "parent_checkpoint": "results/learning/global_pinn/C26_B34_wcr08_v1_train/B_N034_seed34567_steps10000/checkpoint.pt",
+  "parent_checkpoint_sha256": "b2e3dd84fc87d323463e05f2c2fb3fc645a2a0eba36d52f35f86a9bbc5ae3509",
+  "historical_anchors_sha256": "9a62744095dc9adafbc31315568e4192db0d4321bb434cd89f16c023eacbb449",
+  "candidate_csv_sha256": "a28402141dbd449275828865b2549863fa8e93ebd63e5265fe1e72cc9bd6a5ac",
+  "classical_source_sha256": "48b23a7dcefc7b2374cdacba4764d5823f915e9eb845169fb9924180899d8871",
+  "selection": {
+    "method": "regional geometric maximin",
+    "distance_coordinates": "normalized Mach and log(alpha)",
+    "region_quotas": {
+      "R1": 2,
+      "R2": 1,
+      "R3": 3,
+      "R4": 2
+    },
+    "R3_alpha_upper_bound": 0.03,
+    "PINN_predictions_used_for_ranking": false
+  },
+  "reference_sha256": {
+    "V16_B": "28028c3346503b54dea4b4d9885dd39516e06aa4b61f5fef2f5ce1ec967af28b",
+    "V18_B": "138aa559a265c695b475d05fc1d5b5208e7094440eaff792bf0d08829def30d0",
+    "V55_B": "1e4f23404ce26acf5a96c13254151d2c8d3b98033f3064eb462539a9c42380ee"
+  },
+  "exclusion_min_linf_distances": {
+    "B34": 0.001,
+    "V16_B": 0.0005691741,
+    "V18_B": 0.0005691741,
+    "V55_B": 0.0005933075999999815
+  },
+  "coordinate_tolerance": 1e-10,
+  "V19_exclusion": "Indirect via V18 geometry; historical V19 consolidation source preserves V18 coordinates.",
+  "V19_original_csv_available": false,
+  "previous_selection_audit": "EXTRA128 and both C11 validation partitions had zero overlap with the eight selected candidates.",
+  "classical_seeds_are_final_labels": false,
+  "training_authorized": false
+}

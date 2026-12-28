@@ -1,0 +1,73 @@
+{
+  "distance": "squared Euclidean in normalized branch coordinates",
+  "distance_scales": {
+    "A": [
+      1.9,
+      1.997
+    ],
+    "B": [
+      1.493,
+      0.998
+    ]
+  },
+  "idw": "all local anchors, max(d2,1e-18)^-2; nearest exact if min d2 < 1e-20",
+  "idw_policy": "Power 4 adopted from mixing-layer prefit documentation; exact P1 mixing-layer IDW convention not verified",
+  "nearest_tie": "lowest integer anchor ID",
+  "notes": "Coordinate-only construction; source C52 spectrum file contains labels, only coordinates are passed to predictor; no solver, no model execution; baseline seed-invariant once identity verified; direct is pooled over three seeds",
+  "raw_no_clipping": true,
+  "reference": "C52 historical development",
+  "route": "A expert 0; B alpha <= 0.1 expert 0, else 1",
+  "sources": {
+    "B46_12345": {
+      "path": "results/learning/global_pinn/C46_B_CANONICAL_BUDGET_ABLATION_V1/N046/seed12345/03_N46_ISOLATED/Part_III/results/learning/global_pinn/C41_B46_ROBUSTNESS_REPLAY_V1/N046_seed12345/C41/LINEAR/ANCHOR_ASSIGNMENT.csv",
+      "sha256": "fb05e3f6385c2a079c3fe1ab0c3d75c9db5607aafc9e1a7f37496bc67f0f0613"
+    },
+    "B46_34567": {
+      "path": "results/learning/global_pinn/C46_B_CANONICAL_BUDGET_ABLATION_V1/N046/seed34567/03_N46_ISOLATED/Part_III/results/learning/global_pinn/C41_B46_ROBUSTNESS_REPLAY_V1/N046_seed34567/C41/LINEAR/ANCHOR_ASSIGNMENT.csv",
+      "sha256": "fb05e3f6385c2a079c3fe1ab0c3d75c9db5607aafc9e1a7f37496bc67f0f0613"
+    },
+    "B46_54321": {
+      "path": "results/learning/global_pinn/C46_B_CANONICAL_BUDGET_ABLATION_V1/N046/seed54321/03_N46_ISOLATED/Part_III/results/learning/global_pinn/C41_B46_ROBUSTNESS_REPLAY_V1/N046_seed54321/C41/LINEAR/ANCHOR_ASSIGNMENT.csv",
+      "sha256": "fb05e3f6385c2a079c3fe1ab0c3d75c9db5607aafc9e1a7f37496bc67f0f0613"
+    },
+    "B50_12345": {
+      "path": "results/learning/global_pinn/B_CANONICAL_N050_REPLAY_V1/seed12345/03_N50_ISOLATED/Part_III/results/learning/global_pinn/C41_B50_ROBUSTNESS_REPLAY_V1/N050_seed12345/C41/LINEAR/ANCHOR_ASSIGNMENT.csv",
+      "sha256": "e29d2733499913ea62a4bb4ba5be8c1410e1485819c1ff4d665968f3868d2ceb"
+    },
+    "B50_34567": {
+      "path": "results/learning/global_pinn/B_CANONICAL_N050_REPLAY_V1/seed34567/03_N50_ISOLATED/Part_III/results/learning/global_pinn/C41_B50_ROBUSTNESS_REPLAY_V1/N050_seed34567/C41/LINEAR/ANCHOR_ASSIGNMENT.csv",
+      "sha256": "e29d2733499913ea62a4bb4ba5be8c1410e1485819c1ff4d665968f3868d2ceb"
+    },
+    "B50_54321": {
+      "path": "results/learning/global_pinn/B_CANONICAL_N050_REPLAY_V1/seed54321/03_N50_ISOLATED/Part_III/results/learning/global_pinn/C41_B50_ROBUSTNESS_REPLAY_V1/N050_seed54321/C41/LINEAR/ANCHOR_ASSIGNMENT.csv",
+      "sha256": "e29d2733499913ea62a4bb4ba5be8c1410e1485819c1ff4d665968f3868d2ceb"
+    },
+    "C52": {
+      "path": "results/analysis/C47_AB_A27_B46_SHOOTING_3SEEDS_V1/C52_NATIVE_REFERENCE_BANK_V1/BANK/SPECTRUM.csv",
+      "sha256": "d240a75d0275c78d17a84d13b01bc8678deaa63013c54802ef42de7a49b0ef93"
+    },
+    "C54": {
+      "path": "results/analysis/C47_AB_A27_B46_SHOOTING_3SEEDS_V1/C54_FINAL_SCORING_V2/POINTWISE.csv",
+      "sha256": "bb709fdd4faca3c5f034c22ded99896acec4098372f930cafc45c428c9f9223b"
+    },
+    "ROUTER": {
+      "path": "_release/home_sources/c47_ab_pinn_shooting_3seeds_v1.py",
+      "sha256": "005485d3145443977c99b54096e362fbe1d188ded61875a95beab074af3f58c1"
+    },
+    "SCORER": {
+      "path": "_release/home_sources/c54_final_scoring_v2.py",
+      "sha256": "8b40f0dde1909acdfcb1e98b52d4969615b16517c0ba052b9c59d8dac639a9ac"
+    }
+  },
+  "thresholds": {
+    "ci_abs": 0.01,
+    "ci_positive": true,
+    "ci_reg": 0.1,
+    "cr_abs": 0.01,
+    "cr_reg": 0.1,
+    "omega_i_abs": 0.002,
+    "regularization_floor": 0.05
+  },
+  "train_archive_sha256": "30c04120ea13093cb7b939e5c83672cff4827c557c4597bdf1540fd2de0a4e63",
+  "version": "V1"
+}
