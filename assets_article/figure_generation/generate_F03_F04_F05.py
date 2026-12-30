@@ -3,6 +3,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import json
+import os
 from collections import defaultdict
 from pathlib import Path
 
@@ -11,8 +12,8 @@ import matplotlib.patches as patches
 import matplotlib.pyplot as plt
 import numpy as np
 
-ROOT = Path('/Users/emma.grospellier/Documents/ARTICLE_JET_SILLAGE')
-OUT = ROOT / 'assets_article/generated'
+ROOT = Path(os.environ.get('ARTICLE_JET_SILLAGE_ROOT', Path(__file__).resolve().parents[2])).resolve()
+OUT = Path(os.environ.get('ARTICLE_JET_SILLAGE_OUTPUT', ROOT / 'assets_article/generated')).resolve()
 from jet_sillage_style import COLORS, add_panel_label, apply_publication_style, export_figure
 
 apply_publication_style()

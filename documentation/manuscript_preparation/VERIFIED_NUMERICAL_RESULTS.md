@@ -2,6 +2,8 @@
 
 This dossier records frozen values for manuscript writing. Historical C52/C54 values and independent P2 values are deliberately separated. Every rate below uses the denominator shown in its source table. No value below is a new calculation.
 
+The 4,000-coordinate value belongs only to the historical C52/C54 bank. Current P2 shooting uses 2,000 branch-specific coordinates; its 27,000 logical rows and 26,055 physical attempts are tracked separately in T02 rows P2-01/P2-02.
+
 ## Reference populations and model registry
 
 | population | unique coordinates | logical observations/attempts | seeds | source |
@@ -9,7 +11,7 @@ This dossier records frozen values for manuscript writing. Historical C52/C54 va
 | C52/C54 historical bank | 4,000 (2,000 A + 2,000 B) | 6,000 per canonical model/seed pool | 3 | `documentation/final_postprocessing/C54_DENOMINATOR_FREEZE.csv`, D01--D03 |
 | P2 classical test bank | 2,000 (1,000 A + 1,000 B) | 2,000 labels | n/a | P2 classical FINAL and `assets_article/generated/F04/PROVENANCE.md` |
 | P2 direct prediction | 2,000 | 1,000 per model/seed; 9,000 total | 3 per model | P2 `FINAL/SUMMARY.csv` |
-| P2 shooting | 4,000 across branches | 27,000 logical; 26,055 physical | method-specific | `documentation/scientific_protocol/SCIENTIFIC_CHRONOLOGY.md` and C54 freeze D04--D10 |
+| P2 shooting | 2,000 (1,000 A + 1,000 B) | 27,000 logical; 26,055 physical | method-specific | P2 shooting `FINAL/MANIFEST.json`, `POINTWISE.csv`, `ALIAS_MAP.csv` and `PHYSICAL_ATTEMPTS.csv` |
 
 A27 has 27 unique anchors and one expert. B46 has 46 unique anchors and two experts. B50 has 50 unique anchors and two experts. Retained seeds are A27 = 12345, 23456, 34567 and B46/B50 = 12345, 34567, 54321 (`T01_MODEL_REGISTRY.md`).
 

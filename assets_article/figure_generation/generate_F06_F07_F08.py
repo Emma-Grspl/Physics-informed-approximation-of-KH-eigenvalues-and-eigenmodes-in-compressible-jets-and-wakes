@@ -1,5 +1,5 @@
 from __future__ import annotations
-import csv, json, math
+import csv, json, math, os
 from collections import defaultdict
 from pathlib import Path
 import numpy as np
@@ -9,8 +9,8 @@ from matplotlib.patches import Patch
 from matplotlib.ticker import ScalarFormatter
 from jet_sillage_style import COLORS, add_panel_label, apply_publication_style, export_figure
 
-ROOT = Path('/Users/emma.grospellier/Documents/ARTICLE_JET_SILLAGE')
-OUT = ROOT / 'assets_article/generated'
+ROOT = Path(os.environ.get('ARTICLE_JET_SILLAGE_ROOT', Path(__file__).resolve().parents[2])).resolve()
+OUT = Path(os.environ.get('ARTICLE_JET_SILLAGE_OUTPUT', ROOT / 'assets_article/generated')).resolve()
 apply_publication_style()
 
 F06_DIR = ROOT/'results/shooting/PARTIII_P2_SHOOTING_RUN_V1_20261219/FINAL'

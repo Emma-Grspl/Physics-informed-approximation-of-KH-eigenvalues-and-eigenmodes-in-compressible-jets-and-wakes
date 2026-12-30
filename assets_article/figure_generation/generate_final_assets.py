@@ -1,5 +1,5 @@
 from __future__ import annotations
-import csv, json, math
+import csv, json, math, os
 from pathlib import Path
 from collections import defaultdict, Counter
 import numpy as np
@@ -8,7 +8,7 @@ import matplotlib.lines as mlines
 from matplotlib.patches import Patch
 from jet_sillage_style import COLORS, add_panel_label, apply_publication_style, export_figure
 
-ROOT=Path('/Users/emma.grospellier/Documents/ARTICLE_JET_SILLAGE'); OUT=ROOT/'assets_article/generated'; apply_publication_style()
+ROOT=Path(os.environ.get('ARTICLE_JET_SILLAGE_ROOT', Path(__file__).resolve().parents[2])).resolve(); OUT=Path(os.environ.get('ARTICLE_JET_SILLAGE_OUTPUT', ROOT/'assets_article/generated')).resolve(); apply_publication_style()
 F06=ROOT/'results/shooting/PARTIII_P2_SHOOTING_RUN_V1_20261219/FINAL'; F07=ROOT/'results/ablations/PARTIII_P9_MATCHED_ABLATION_RUN_V1_20261223/FINAL'; F08=ROOT/'results/benchmarks/PARTIII_P3_CPU_BENCHMARK_RUN_V1_20261220/FINAL'; P2=ROOT/'results/classical_references/PARTIII_P2_CLASSICAL_FULL_RUN_V1_20261216/FINAL'; R=ROOT/'results/robustness/PARTIII_P4_P5_P6_POSTPROCESS_RUN_V1_20261222/FINAL'; I=ROOT/'results/interface/PARTIII_P10_INTERFACE_RUN_V1_20261222/FINAL'; DOC=ROOT/'documentation/final_postprocessing'
 METHOD_COL={'PINN_SEEDED':COLORS['pinn_branch_a'],'NEAREST':COLORS['nearest_anchor_shooting'],'IDW':COLORS['idw_shooting'],'RANDOM':COLORS['random_shooting'],'RANDOM_LOGUNIFORM_V1':COLORS['random_shooting']}
 METHOD_LAB={'PINN_SEEDED':'PINN','NEAREST':'nearest','IDW':'IDW','RANDOM':'random U','RANDOM_LOGUNIFORM_V1':'random log-U'}
@@ -421,15 +421,29 @@ def s_panel(fid,i,t):
  fig.tight_layout();return fig
 
 # tables
+def canonical_seed_map():
+ with (ROOT/'code/campaigns/PARTIII_P2_DIRECT_PREDICTIONS_V1/CHECKPOINTS.json').open(encoding='utf-8') as f: entries=json.load(f)
+ out={}
+ for e in entries: out.setdefault(e['model'],set()).add(int(e['seed']))
+ return {k:sorted(v) for k,v in out.items()}
+
+def tex_escape(value):
+ s=str(value)
+ for old,new in [('\\',r'\\textbackslash{}'),('&',r'\\&'),('%',r'\\%'),('$',r'\\$'),('#',r'\\#'),('_',r'\\_'),('{',r'\\{'),('}',r'\\}'),('~',r'\\textasciitilde{}'),('^',r'\\textasciicircum{}')]: s=s.replace(old,new)
+ return s
+
 def write_table(name,headers,rows,source):
  d=OUT/'Tables';d.mkdir(parents=True,exist_ok=True);csvp=d/f'{name}.csv';mdp=d/f'{name}.md';texp=d/f'{name}.tex'
- with csvp.open('w',newline='',encoding='utf-8') as f:w=csv.DictWriter(f,fieldnames=headers);w.writeheader();w.writerows(rows)
+ with csvp.open('w',newline='',encoding='utf-8') as f:w=csv.DictWriter(f,fieldnames=headers,lineterminator='\n');w.writeheader();w.writerows(rows)
  with mdp.open('w',encoding='utf-8') as f:
   f.write(f'# {name}\n\nSource: `{source}`\n\n| '+' | '.join(headers)+' |\n|'+ '|'.join(['---']*len(headers))+'|\n');[f.write('| '+' | '.join(str(r.get(h,'')) for h in headers)+' |\n') for r in rows]
  with texp.open('w',encoding='utf-8') as f:
-  f.write('\\begin{tabular}{'+'l'*len(headers)+'}\n\\toprule\n'+' & '.join(headers)+' \\\\\n\\midrule\n');[f.write(' & '.join(str(r.get(h,'')) for h in headers)+' \\\\\n') for r in rows];f.write('\\bottomrule\n\\end{tabular}\n')
+  f.write('\\begin{tabular}{'+'l'*len(headers)+'}\n\\toprule\n'+' & '.join(tex_escape(h) for h in headers)+' \\\\n\\midrule\n')
+  for r in rows:
+   f.write(' & '.join(tex_escape(r.get(h,'')) for h in headers)+' \\\\n')
+  f.write('\\bottomrule\n\\end{tabular}\n')
 def tables():
- budgets=read(ROOT/'results/computational_cost/PARTIII_P11_COST_AUDIT_RUN_V1_2_20261222/FINAL/ANCHOR_BUDGETS.csv');write_table('T01_MODEL_REGISTRY',['model','branch','seeds','role','unique_anchors','experts'],[{'model':m,'branch':b,'seeds':'12345;23456;34567','role':'canonical','unique_anchors':next(r['paired_spectral_modal_unique'] for r in budgets if r['model']==m),'experts':'1' if m=='A27' else '2'} for m,b in [('A27','A'),('B46','B'),('B50','B')]],'MODEL_REGISTRY.csv and ANCHOR_BUDGETS.csv')
+ budgets=read(ROOT/'results/computational_cost/PARTIII_P11_COST_AUDIT_RUN_V1_2_20261222/FINAL/ANCHOR_BUDGETS.csv'); seeds=canonical_seed_map(); write_table('T01_MODEL_REGISTRY',['model','branch','seeds','role','unique_anchors','experts'],[{'model':m,'branch':b,'seeds':';'.join(map(str,seeds[m])),'role':'canonical','unique_anchors':next(r['paired_spectral_modal_unique'] for r in budgets if r['model']==m),'experts':'1' if m=='A27' else '2'} for m,b in [('A27','A'),('B46','B'),('B50','B')]],'CHECKPOINTS.json and ANCHOR_BUDGETS.csv')
  den=read(DOC/'C54_DENOMINATOR_FREEZE.csv');write_table('T02_DENOMINATORS',list(den[0]),den,'C54_DENOMINATOR_FREEZE.csv')
  cost=read(ROOT/'results/computational_cost/PARTIII_P11_COST_AUDIT_RUN_V1_2_20261222/FINAL/CONSTRUCTION_COST_REGISTER.csv');write_table('T03_COST_EVIDENCE',['model','seed','training_chain_complete','anchor_creation_cost_status','full_offline_construction_cost_status'],[{k:r[k] for k in ['model','seed','training_chain_complete','anchor_creation_cost_status','full_offline_construction_cost_status']} for r in cost],'CONSTRUCTION_COST_REGISTER.csv')
  write_table('T04_LIMITATIONS',['item','status','scope'],[{'item':'P3 sample_id=11805 strict replay','status':'failure retained; certified agreement disclosed','scope':'S07'}, {'item':'P7/P8','status':'INSUFFICIENT_EVIDENCE','scope':'no scientific conclusion'}, {'item':'P10 expert seam','status':'local diagnostics only','scope':'no global continuity claim'}],'FINAL_CLAIM_EVIDENCE_MATRIX.csv')

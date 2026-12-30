@@ -1,0 +1,42 @@
+name: publication-static
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  static-publication-checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Validate active metadata
+        run: python3 -B tests/validate_publication_metadata.py
+      - name: Parse maintained Python sources without imports
+        run: |
+          python3 -B - <<'PY'
+          import ast
+          from pathlib import Path
+          files = [
+              Path('assets_article/figure_generation/generate_F01_F02.py'),
+              Path('assets_article/figure_generation/generate_F03_F04_F05.py'),
+              Path('assets_article/figure_generation/generate_F06_F07_F08.py'),
+              Path('assets_article/figure_generation/generate_final_assets.py'),
+              Path('assets_article/figure_generation/run_publication_assets.py'),
+              Path('tests/validate_publication_metadata.py'),
+          ]
+          for path in files:
+              ast.parse(path.read_text(), filename=str(path))
+              print('AST_OK', path)
+          PY
+      - name: Validate active Markdown links
+        run: python3 -B tests/validate_publication_links.py
+      - name: Inspect portable asset plan
+        run: python3 assets_article/figure_generation/run_publication_assets.py --asset F06 --dry-run --output-dir /tmp/article_jet_sillage_figures

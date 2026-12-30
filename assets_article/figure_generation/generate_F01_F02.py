@@ -2,16 +2,18 @@ from __future__ import annotations
 
 import csv
 import json
+import os
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 import numpy as np
 
-ROOT = Path('/Users/emma.grospellier/Documents/ARTICLE_JET_SILLAGE')
-OUT = ROOT / 'assets_article/generated'
+ROOT = Path(os.environ.get('ARTICLE_JET_SILLAGE_ROOT', Path(__file__).resolve().parents[2])).resolve()
+OUT = Path(os.environ.get('ARTICLE_JET_SILLAGE_OUTPUT', ROOT / 'assets_article/generated')).resolve()
 SCRIPT_DIR = ROOT / 'assets_article/figure_generation'
 SCRIPT_DIR.mkdir(parents=True, exist_ok=True)
 OUT.mkdir(parents=True, exist_ok=True)
+WRITE_SHARED_STYLE = os.environ.get('ARTICLE_JET_SILLAGE_WRITE_SHARED_STYLE', '0') == '1'
 
 STYLE_PY = r'''"""Shared ARTICLE_JET_SILLAGE publication graphics contract."""
 from __future__ import annotations
@@ -73,7 +75,8 @@ def export_figure(figure, stem: Path) -> list[Path]:
     plt.close(figure)
     return paths
 '''
-(SCRIPT_DIR / 'jet_sillage_style.py').write_text(STYLE_PY, encoding='utf-8')
+if WRITE_SHARED_STYLE:
+    (SCRIPT_DIR / 'jet_sillage_style.py').write_text(STYLE_PY, encoding='utf-8')
 
 STYLE_GUIDE = '''# ARTICLE_JET_SILLAGE figure style guide
 
@@ -107,7 +110,8 @@ Continuous scalar fields use perceptually uniform scientific colormaps (`viridis
 
 `generated/F01/` and `generated/F02/` contain composite triplets and a `panels/` subdirectory with individual panel triplets. `figure_generation/generate_F01_F02.py` is the reproducible generator and `jet_sillage_style.py` centralizes all style constants.
 '''
-(ROOT / 'assets_article/FIGURE_STYLE_GUIDE.md').write_text(STYLE_GUIDE, encoding='utf-8')
+if WRITE_SHARED_STYLE:
+    (ROOT / 'assets_article/FIGURE_STYLE_GUIDE.md').write_text(STYLE_GUIDE, encoding='utf-8')
 
 from sys import path as sys_path
 sys_path.insert(0, str(SCRIPT_DIR))
