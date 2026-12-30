@@ -1,0 +1,55 @@
+{
+  "schema": "ARTICLE_JET_SILLAGE historical-to-public path registry",
+  "version": 1,
+  "rules": [
+    {
+      "historical_prefix": "/lustre/fswork/projects/rech/fdb/usv13rn/Part_III_FINAL_STAGING_V1",
+      "public_prefix": "reproduction/stage",
+      "kind": "sealed_stage",
+      "active_workflow": true,
+      "description": "Portable sealed release root retained for static publication checks."
+    },
+    {
+      "historical_prefix": "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P2_CLASSICAL_FULL_RUN_V1_20261216/FINAL",
+      "public_prefix": "results/classical_references/PARTIII_P2_CLASSICAL_FULL_RUN_V1_20261216/FINAL",
+      "kind": "historical_reference",
+      "active_workflow": true,
+      "description": "P2 classical reference artifacts retained as public result paths."
+    },
+    {
+      "historical_prefix": "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P2_DIRECT_PREDICTIONS_RUN_V1_20261218",
+      "public_prefix": "results/direct_predictions/PARTIII_P2_DIRECT_PREDICTIONS_RUN_V1_20261218",
+      "kind": "retained_result_root",
+      "active_workflow": true,
+      "description": "P2 direct-prediction result root retained in the public release."
+    },
+    {
+      "historical_prefix": "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P2_SHOOTING_RUN_V1_20261219",
+      "public_prefix": "results/shooting/PARTIII_P2_SHOOTING_RUN_V1_20261219",
+      "kind": "retained_result_root",
+      "active_workflow": true,
+      "description": "P2 shooting result root retained in the public release."
+    },
+    {
+      "historical_prefix": "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P3_CPU_BENCHMARK_RUN_V1_20261220",
+      "public_prefix": "results/benchmarks/PARTIII_P3_CPU_BENCHMARK_RUN_V1_20261220",
+      "kind": "retained_result_root",
+      "active_workflow": true,
+      "description": "P3 CPU benchmark metadata and retained timing results."
+    },
+    {
+      "historical_prefix": "/lustre/fswork/projects/rech/fdb/usv13rn/PARTIII_P2_CLASSICAL_PILOT_RUN_V1_20261216",
+      "public_prefix": "results/classical_references/PARTIII_P2_CLASSICAL_PILOT_RUN_V1_20261216",
+      "kind": "historical_reference",
+      "active_workflow": false,
+      "description": "Retained historical pilot plan and evidence; not an active publication workflow."
+    }
+  ],
+  "policy": {
+    "matching": "exact_full_prefix_longest_first",
+    "frozen_plans": "PLAN.json bytes are preserved; resolution is applied at verification time",
+    "unknown_historical_roots": "error",
+    "artifact_substitution": "forbidden",
+    "public_prefix": "repository_relative_without_parent_traversal"
+  }
+}

@@ -18,8 +18,19 @@ ORIGINAL_JSON_LOADS = json.loads
 
 def mappings(root=ROOT):
     config = ORIGINAL_JSON_LOADS((root / 'configs/relocation.json').read_text())
-    return sorted(((a, str(root / b)) for a, b in config['prefixes'].items()),
-                  key=lambda p: len(p[0]), reverse=True)
+    pairs = {a: str(root / b) for a, b in config['prefixes'].items()}
+    # Keep historical PLAN.json files frozen while making their retained
+    # public locations explicit.  The standalone public_paths module performs
+    # strict validation; this adapter consumes the same registry for the
+    # existing static verifier and path-only runtime wrapper.
+    registry_path = root / 'configs/public_path_registry.json'
+    if registry_path.is_file():
+        registry = ORIGINAL_JSON_LOADS(registry_path.read_text())
+        for rule in registry.get('rules', []):
+            old = rule['historical_prefix']
+            public = str(root / rule['public_prefix'])
+            pairs.setdefault(old, public)
+    return sorted(pairs.items(), key=lambda p: len(p[0]), reverse=True)
 
 
 def relocate_string(value, pairs):

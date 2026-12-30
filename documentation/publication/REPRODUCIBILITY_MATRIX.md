@@ -1,19 +1,27 @@
 # Reproducibility matrix
 
-Static checks below were executed locally on 2026-12-30 (Darwin, Python 3.14.0) from the repository root at HEAD `6a026263f83461cf3c9bbf51eadc55b694b809bf`. They consume retained metadata, manifests and text/CSV outputs; they do not load checkpoints or import scientific modules.
+Static checks below were executed in the repository checkout at HEAD
+`09eb86010db264b949c9a7f2a6891228cf1a2253` and, for the portability repair,
+in an isolated hydrated checkout with the candidate resolver files overlaid.
+They consume retained metadata, manifests and text/CSV outputs.  They do not
+load checkpoints or import scientific modules.
 
-| Level | Exact command or evidence | Status | Expected input / output | What it establishes | What it does not establish |
-|---|---|---|---|---|---|---|
-| Metadata consistency | `python3 -B tests/validate_publication_metadata.py` | PASS | `CHECKPOINTS.json` and retained P2 CSVs / seed and denominator JSON | Canonical seeds, P2 denominators and generator root portability | Scientific correctness or checkpoint loading |
-| Active navigation | `python3 -B tests/validate_publication_links.py` | PASS (22 files, 0 missing) | Active Markdown / zero missing relative targets | Local public navigation integrity | Network URL availability |
-| Maintained-source syntax | AST parse over four generators and two metadata tests | PASS | Maintained `.py` files / AST success without imports | Syntax validity without scientific execution | Runtime behavior or numerical equivalence |
-| Existing static verifier | `python3 -B tests/verify_publication.py` | PASS before edits and PASS after edits | Repository manifests, links, checkpoint CRCs / verifier JSON with zero failures | Hash/link/manifest/source compilation and CRC checks | Training, inference, shooting, benchmark or numerical replay |
-| Git LFS pointer inventory | `git lfs ls-files -l` | PASS for local inventory (8,799 paths) | Local Git index / pointer and OID inventory | Pointer/OID inventory | Hydrated object integrity for every LFS payload |
-| Full LFS fsck | `git lfs fsck` | PASS (`Git LFS fsck OK`) | Local hydrated LFS objects / fsck receipt | Local object integrity | Remote availability or scientific reproducibility |
-| Clean clone | clone and hydrate a fresh checkout | NOT_RUN; network unavailable | Remote repository / isolated checkout receipt | Portable checkout behavior | Numerical replay unless separately run |
-| Figure post-processing | `python3 assets_article/figure_generation/run_publication_assets.py --asset F06 --dry-run --output-dir /tmp/article_jet_sillage_figures_check2` | PASS for command planning | Frozen generator map / fresh-output plan | Root/output selection and overwrite guard | Figure byte identity or visual equivalence |
-| Figure regeneration | wrapper `--execute` in fresh output | NOT_RUN by task scope | Frozen results / derived assets | Rebuild from retained outputs | Training or numerical calculations |
-| Checkpoint load/inference | explicit approved canary | NOT_RUN | Trusted checkpoint / canary receipt | Model loading/replay | Full experiment replication |
-| Classical solve/shooting/training | scientific campaign commands | NOT_RUN by constraint | Scientific inputs / numerical outputs | None in this task | All numerical claims |
+| Level | Exact command or evidence | Status | What it establishes | What it does not establish |
+|---|---|---|---|---|
+| Public path regression | `python3 -B tests/test_public_path_resolution.py` | PASS (`PUBLIC_PATH_RESOLUTION_PASS`) | Strict historical-to-public mapping, boundary safety, recursive JSON handling and six reference SHA256 identities | Numerical correctness or checkpoint loading |
+| Publication verifier | `python3 -B tests/verify_publication.py` | PASS; zero failures; 10 plan roots and 12 plan references resolved | Manifest, hash, link, source-compilation, CRC and portable-plan integrity | Training, inference, shooting, benchmarking, classical replay or numerical equivalence |
+| Metadata consistency | `python3 -B tests/validate_publication_metadata.py` | PASS in the hydrated isolated checkout | Canonical seeds, P2 denominators and generator-root portability | Scientific correctness or checkpoint loading |
+| Markdown links | `python3 -B tests/validate_publication_links.py` | PASS in the hydrated isolated checkout; zero missing links | Local public navigation integrity | Network URL availability |
+| Maintained-source syntax | AST parse over maintained generators and metadata tests | PASS | Syntax validity without scientific execution | Runtime behavior or numerical equivalence |
+| Protected artifacts | `documentation/publication/PROTECTED_ARTIFACT_INTEGRITY.json` | PASS; zero unexpected protected changes | Raw-result and ARTICLE_KH protection receipt remains valid | Remote object comparison |
+| Git LFS inventory and fsck | `git lfs ls-files -l`; `git lfs fsck` after `git lfs install --local --force && git lfs checkout` | PASS in the hydrated isolated checkout; 8,799 paths, `Git LFS fsck OK` | Local pointer and hydrated-object integrity | Remote availability or scientific reproducibility |
+| Clean-clone public navigation | README, documentation navigation and expected F01-F08/S01-S08 composite inventory | PASS in the hydrated isolated checkout; 96 expected composites present | Public documentation and figure availability | Figure regeneration or visual identity |
+| Checkpoint load/inference | Approved canary | NOT_RUN | None | B46/B50 tensor lineage; investigation remains `UNRESOLVED` |
+| Classical solve/shooting/training | Scientific campaign commands | NOT_RUN by constraint | None | All numerical claims and end-to-end reproducibility |
 
-The prior release report is a historical receipt, not a current clean-clone receipt. No status in this matrix is a claim of end-to-end numerical reproducibility.
+The portability repair preserves every historical PLAN.json and resolves only
+the paths recorded in
+[`PORTABILITY_PATH_REGISTRY.csv`](PORTABILITY_PATH_REGISTRY.csv).  The 18
+previous clean-clone findings are now covered by strict registry resolution;
+no failed check was skipped or redefined.  No status here is a claim of full
+numerical reproducibility.
