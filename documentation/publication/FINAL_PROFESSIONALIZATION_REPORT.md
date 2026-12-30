@@ -1,6 +1,6 @@
 # Final professionalization report
 
-**Current status: `PROFESSIONALIZATION_PARTIAL_STATIC_PASS_CHECKPOINT_INSPECTION_BLOCKED`**
+**Current status: `PUBLISHED_PARTIAL_CLEAN_CLONE_STATIC_PASS_CHECKPOINT_INSPECTION_BLOCKED`**
 
 ## Completed
 
@@ -33,24 +33,24 @@ The maintained figure generators no longer require an author-specific root and t
 
 ## Repository state
 
-HEAD is `6a026263f83461cf3c9bbf51eadc55b694b809bf` on branch `main`. The complete local patch is uncommitted and unpushed. No files were moved or deleted. No Git history was rewritten. ARTICLE_KH retains its pre-existing local status and was not modified by this task.
+HEAD is `3ab83e2c61cf8a6e2b778d3a8fe36c431f963f10` on branch `main`, and `origin/main` matches it exactly. The reviewed patch is committed and published. No files were moved or deleted. No Git history was rewritten. ARTICLE_KH retains its pre-existing local status and was not modified by this task.
 
 ## Remaining approvals and work
 
 1. Retry the already-approved read-only checkpoint identity inspection after the automatic approval block is cleared.
-2. Approve the reviewed diff and a descriptive commit before any commit is created.
-3. Approve a non-force push only after local review.
-4. Provide network access if remote HEAD and clean-clone receipts are required; local LFS fsck already passed.
-5. Decide license, citation metadata, release naming and archival/DOI policy; no license, `CITATION.cff`, tag or DOI was created.
+2. Resolve the 18 clean-clone portability failures caused by historical `reproduction/work` references if a full clean-clone publication verifier PASS is required.
+3. Decide license, citation metadata, release naming and archival/DOI policy; no license, `CITATION.cff`, tag or DOI was created.
 
 No unexecuted check is marked as passed.
 
 ## Post-commit verification
 
-- The reviewed local commit was created with the requested subject; the working tree was clean immediately after creation.
+- The approved commit `3ab83e2c61cf8a6e2b778d3a8fe36c431f963f10` was pushed fast-forward to `origin/main`; local and remote HEAD agree exactly.
 - The protected-artifact receipt remains `PASS`: `unexpected_protected_changes=[]`, `raw_results_changed=false`, `scientific_execution=false` and `article_kh_touched=false`.
 - No scientific computation, checkpoint load, inference, training, shooting, benchmark or classical solve was performed.
-- The read-only remote HEAD check was attempted after the commit and failed with exit code 128 because `github.com` could not be resolved. No push was attempted.
+- The isolated clean clone is `/private/tmp/article_jet_sillage_clean_clone.hx0XSm`. README, documentation navigation and all 96 expected F01–F08/S01–S08 composite exports are present.
+- Git LFS was initialized in the disposable clone, 8,799 tracked paths were hydrated, and `git lfs fsck` returned `Git LFS fsck OK`.
+- Clean-clone metadata and Markdown-link checks passed. The publication verifier returned `FAIL` with 18 portability failures (6 `plan_root`, 12 `plan_references`) because historical `reproduction/work` directories referenced by PLAN.json files are not included in the public clone. It reported zero scientific executions, imports or checkpoint deserializations.
 - The B46/B50 tensor identity investigation remains `UNRESOLVED`; the approved inspection was blocked by the automatic approval reviewer before any checkpoint was loaded.
 
 ## Complete working-tree diff inventory

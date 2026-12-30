@@ -16,7 +16,42 @@
       "checkpoint_deserialization": false
     },
     "clean_clone": {
-      "status": "NOT_RUN_NETWORK_UNAVAILABLE"
+      "path": "/private/tmp/article_jet_sillage_clean_clone.hx0XSm",
+      "head": "3ab83e2c61cf8a6e2b778d3a8fe36c431f963f10",
+      "status": "PARTIAL_STATIC_PASS_PORTABILITY_GAP",
+      "publication_verifier": {
+        "status": "FAIL",
+        "failure_count": 18,
+        "failure_categories": {
+          "plan_root": 6,
+          "plan_references": 12
+        },
+        "scientific_executions": 0,
+        "scientific_modules_imported": false,
+        "checkpoint_deserialization": false,
+        "reason": "The published clean clone does not contain the historical reproduction/work directories referenced by several PLAN.json files."
+      },
+      "metadata_checker": {
+        "status": "PASS",
+        "canonical_seeds": "PASS",
+        "p2_unique_coordinates": 2000,
+        "p2_logical_rows": 27000,
+        "p2_physical_rows": 26055,
+        "p2_exact_aliases": 945
+      },
+      "active_markdown_links": {
+        "status": "PASS",
+        "active_markdown_files": 22,
+        "missing_links": 0
+      },
+      "readme_and_navigation": "PASS",
+      "figure_composites": {
+        "expected": 96,
+        "present": 96,
+        "missing": 0,
+        "generated_media_total": 474,
+        "png_total": 158
+      }
     },
     "figure_regeneration": {
       "status": "NOT_RUN_BY_SCOPE"
@@ -29,6 +64,14 @@
       "command": "git lfs fsck",
       "result": "Git LFS fsck OK",
       "status": "PASS_LOCAL_HYDRATED_OBJECTS"
+    },
+    "clean_clone_lfs": {
+      "command": "git lfs pull; git lfs install --local --force; git lfs checkout; git lfs fsck",
+      "status": "PASS",
+      "tracked_paths": 8799,
+      "objects_on_disk": 8435,
+      "object_store_size": "3.8G",
+      "result": "Git LFS fsck OK"
     },
     "maintained_python_ast": {
       "command": "python3 -B AST parser over six maintained scripts",
@@ -102,8 +145,10 @@
     },
     "remote_head_confirmation": {
       "command": "git ls-remote origin refs/heads/main",
-      "exit_code": 128,
-      "status": "NOT_RUN_DNS_FAILURE"
+      "exit_code": 0,
+      "local_head": "3ab83e2c61cf8a6e2b778d3a8fe36c431f963f10",
+      "remote_head": "3ab83e2c61cf8a6e2b778d3a8fe36c431f963f10",
+      "status": "PASS_EXACT_HEAD_AGREEMENT"
     },
     "training_shooting_benchmark_classical_solve": {
       "status": "NOT_RUN_BY_CONSTRAINT"
@@ -111,8 +156,8 @@
   },
   "claims_not_made": [
     "full numerical reproducibility",
-    "fresh-clone PASS",
-    "remote HEAD match",
+    "fresh-clone full publication verifier PASS",
+    "remote HEAD match before publication",
     "checkpoint tensor lineage explanation",
     "checkpoint tensor-only inspection after owner approval (blocked by automatic approval reviewer usage limit)"
   ],
@@ -120,9 +165,9 @@
     "platform": "Darwin",
     "python": "Python 3.14.0"
   },
-  "head": "6a026263f83461cf3c9bbf51eadc55b694b809bf",
+  "head": "3ab83e2c61cf8a6e2b778d3a8fe36c431f963f10",
   "origin": "https://github.com/Emma-Grspl/Physics-informed-approximation-of-KH-eigenvalues-and-eigenmodes-in-compressible-jets-and-wakes.git",
   "schema": "ARTICLE_JET_SILLAGE clean-clone verification receipt",
-  "status": "PARTIAL_LOCAL_STATIC_PASS_CHECKPOINT_INSPECTION_BLOCKED",
-  "updated_at": "2026-12-30T15:56:56.878842+00:00"
+  "status": "PUBLISHED_PARTIAL_CLEAN_CLONE_STATIC_PASS_CHECKPOINT_INSPECTION_BLOCKED",
+  "updated_at": "2026-12-30T20:18:31Z"
 }
